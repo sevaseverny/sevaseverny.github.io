@@ -17,7 +17,7 @@
      центрирования на 22vh: 1/2 - 1/3 = 1/6 высоты группы. */
   --fs: min(calc(1.1vh + 1vw), calc(16vh / var(--n, 5)));
   top: calc(22vh - var(--n, 5) * 1.1 * var(--fs) / 6);
-  left: 7vh;
+  left: 6vh;
   font-family: montserrat, sans-serif;
   font-size: var(--fs);
   line-height: 110%;
