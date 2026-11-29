@@ -489,6 +489,47 @@
 
     // Update scroll position for first time
     storeScroll();
+
+    // Геометрия шапочного логотипа берётся только из #logoblock.
+    // Каждый path сохраняет прежние transition и индивидуальную задержку --d.
+    (function () {
+      var block = document.getElementById('logoblock');
+      var svg = document.getElementById('logo');
+      var paths = svg.querySelectorAll('path');
+      var source = svg.viewBox.baseVal;
+      var width = source.width, height = source.height;
+      var lastTransform = '';
+
+      // Без viewBox единицы SVG равны CSS-пикселям viewport.
+      // Поэтому изменение размеров блока не масштабирует анимацию второй раз.
+      svg.removeAttribute('viewBox');
+
+      function update(initial) {
+        var rect = block.getBoundingClientRect();
+        var scale = Math.min(rect.width / width, rect.height / height);
+        var x = rect.left + (rect.width - width * scale) / 2;
+        var y = rect.top + (rect.height - height * scale) / 2;
+        var transform = 'matrix(' + scale + ',0,0,' + scale + ',' + x + ',' + y + ')';
+        if (transform === lastTransform) return;
+        lastTransform = transform;
+        for (var i = 0; i < paths.length; i++) {
+          if (initial) paths[i].style.transition = 'none';
+          paths[i].style.transform = transform;
+        }
+        if (initial) {
+          svg.getBoundingClientRect(); // фиксируем первое состояние без вступительной анимации
+          for (var j = 0; j < paths.length; j++) paths[j].style.removeProperty('transition');
+        }
+      }
+
+      update(true);
+      new MutationObserver(function () { update(false); }).observe(document.documentElement, {
+        attributes: true, attributeFilter: ['data-scroll', 'class', 'style']
+      });
+      new ResizeObserver(function () { update(false); }).observe(block);
+      window.addEventListener('resize', function () { update(false); });
+    })();
+
     // Анимация логотипа БАЗА: внизу экрана горизонтальный вариант; как только лого показалось внизу экрана и чуть отъехало от нижнего края,
     // логотип собирается в квадрат двумя шагами (и обратно при прокрутке вверх)
     //   шаг 1: «Б» и «Э» поднимаются вверх; шаг 2: «Б» уезжает вправо, вторая «А» с правой частью скобки влево, подпись встаёт на место

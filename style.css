@@ -3,7 +3,7 @@
   z-index: 100;
   position: fixed;
   width: 100%;
-  height: 44vh;
+  height: 39.6vh;
   align-items: center;
   background: rgba(0, 0, 0, 1);
   transition: all 0.5s ease-in-out;
@@ -13,10 +13,10 @@
   display: block;
   z-index: 200;
   position: fixed;
-  /* --n — число строк контактов (ставит tools/build_gallery.py); --fs — размер шрифта: относительный, но не больше, чем влезает в плашку по высоте
-     (плашка 44vh, до ~62% под текст, остальное воздух сверху и снизу; высота группы = n строк × 110%) — так текст не вылезает при низком окне; top ставит группу по середине плашки */
-  --fs: min(calc(1.1vh + 1vw), calc(25vh / var(--n, 5)));
-  top: calc(22vh - var(--n, 5) * 0.55 * var(--fs));
+  /* Начальная группа опущена на треть своей высоты относительно
+     центрирования на 22vh: 1/2 - 1/3 = 1/6 высоты группы. */
+  --fs: min(calc(1.1vh + 1vw), calc(16vh / var(--n, 5)));
+  top: calc(22vh - var(--n, 5) * 1.1 * var(--fs) / 6);
   left: 7vh;
   font-family: montserrat, sans-serif;
   font-size: var(--fs);
@@ -28,7 +28,8 @@
 
 @media (min-width: 80vh) {
   #contacts {
-    --fs: min(3vw, calc(25vh / var(--n, 5)));
+    --fs: min(3vw, calc(16vh / var(--n, 5)));
+    top: calc(19.8vh - var(--n, 5) * 0.55 * var(--fs));
     left: calc(var(--fs) * 7 / 3); /* как раньше 7vw при шрифте 3vw, но следует за шрифтом, когда он ужат по высоте */
     font-weight: 400;
   }
@@ -53,28 +54,34 @@ html:not([data-scroll='0']) body #contacts {
   display: block;
   z-index: 200;
   position: fixed;
-  width: 20vh;
-  height: 32vh;
-  top: 6vh;
+  width: 18vh;
+  height: 28.8vh;
+  top: 5.4vh;
   right: 5vh;
-  transition: all 0.5s ease-in-out;
+  /* Блок задаёт целевую геометрию. Анимируются только части SVG,
+     иначе движение блока складывается с движением частей. */
+  transition: none;
 }
 
 #logo {
   display: block;
   overflow: visible;
-  width: 20vh;
-  height: 32vh;
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
 }
 
 #logo path {
   transform-box: view-box;
-  transform-origin: 100% 0;
+  transform-origin: 0 0;
   transition: transform 0.5s cubic-bezier(0.35, 0, 0.2, 1) var(--d, 0s);
 }
 
 #first {
-  padding-top: 44vh;
+  padding-top: 39.6vh;
   transition: all 0.5s ease-in-out;
 }
 
@@ -121,8 +128,8 @@ html:not([data-scroll='0']) body #contacts {
 /* цвет отступов (--bg из админки) — это фон страницы */
 html.html { background-color: var(--bg, #000); }
 
-/* отступ от чёрной плашки до первого блока: к прежнему 44vh (после прокрутки 30vh) добавляется --g */
-#first { padding-top: calc(44vh + var(--g, 0px)); }
+/* отступ от чёрной плашки до первого блока: к прежнему 39.6vh (после прокрутки 30vh) добавляется --g */
+#first { padding-top: calc(39.6vh + var(--g, 0px)); }
 html:not([data-scroll='0']) body #first { padding-top: calc(30vh + var(--g, 0px)); }
 
 .vcontainer a {
