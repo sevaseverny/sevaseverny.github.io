@@ -53,21 +53,38 @@ def aspect(it):
         return 1.0 / sum(i['h'] / i['w'] for i in it['stack'])
     return it['w'] / it['h']
 
+def lin(a, b):
+    """ширина как calc(a% + b*отступ): отступ --g входит в расчёт, при --g:0 получается обычный процент"""
+    if abs(b) < 1e-9: return 'calc(%s%%)' % pct(a)
+    return 'calc(%s%% + %s * var(--g))' % (pct(a), ('%.4f' % b).rstrip('0').rstrip('.'))
+
 def row_html(items, first):
-    tot = sum(aspect(i) for i in items)
+    """Ряд с отступом g между колонками, внутри колонки и по краям (--g, на странице задаётся из админки).
+    Высота ряда H делает ширину W (содержимое контейнера) и отступы одинаковыми для всех колонок:
+      картинка: w = a*H;  стопка из m картинок: w = (H-(m-1)g)/t, t = сумма h/w в ней;
+      W = сумма w + (k-1)g  =>  H = (W + g*P)/S,  S = сумма a + сумма 1/t,  P = сумма (m-1)/t - (k-1)."""
+    k = len(items)
+    S = P = 0.0
+    for it in items:
+        if 'stack' in it:
+            t = sum(i['h'] / i['w'] for i in it['stack']); S += 1 / t; P += (len(it['stack']) - 1) / t
+        else:
+            S += it['w'] / it['h']
+    P -= (k - 1)
     out = ['  <div%s class="container">' % (' id="first"' if first else '')]
     for it in items:
-        w = 100.0 if len(items) == 1 else aspect(it) / tot * 100
-        ws = 'width:%s%%;max-width:%s%%' % (pct(w), pct(w))
         if 'stack' in it:
-            st = it['stack']; t = sum(i['h'] / i['w'] for i in st)
+            st = it['stack']; t = sum(i['h'] / i['w'] for i in st); m = len(st)
+            ws = 'width:' + lin(100 / (S * t), P / (S * t) - (m - 1) / t)
             out.append('    <div class="vcontainer" style="%s">' % ws)
             for i in st:
-                h = pct(i['h'] / i['w'] / t * 100)
-                out.append(img_html(i, 'height:%s%%;max-height:%s%%' % (h, h), '      '))
+                f = i['h'] / i['w'] / t
+                hs = 'height:calc((100%% - %d * var(--g)) * %s)' % (m - 1, ('%.5f' % f).rstrip('0').rstrip('.'))
+                out.append(img_html(i, hs, '      '))
             out.append('    </div>')
         else:
-            out.append(img_html(it, ws, '    '))
+            a = it['w'] / it['h']
+            out.append(img_html(it, 'width:' + lin(100 * a / S, a * P / S), '    '))
     out.append('  </div>')
     return out
 
@@ -92,6 +109,8 @@ def main():
     path = os.path.join(ROOT, 'index.html')
     s = open(path, encoding='utf-8', newline='').read()
     rows = []
+    gap = int(d.get('gap', 0)); bg = d.get('bg', '#000000')
+    rows.append('  <style>:root{--g:%dpx;--bg:%s}</style>' % (gap, bg))   # отступ и его цвет из админки
     for n, r in enumerate(d['rows']): rows += row_html(r, n == 0)
     def fb_gallery(s, block):
         a = s.index('<div id="first"'); b = s.index('<div id="other"')

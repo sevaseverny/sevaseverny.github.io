@@ -105,12 +105,25 @@ html:not([data-scroll='0']) body #contacts {
 .container {
   display: flex;
   width: 100%;
+  box-sizing: border-box;
+  /* --g — единый отступ галереи в пикселях (из админки): между колонками, по краям и между блоками */
+  gap: var(--g, 0px);
+  padding: 0 var(--g, 0px);
+  margin-bottom: var(--g, 0px);
 }
 
 .vcontainer {
   display: flex;
   flex-direction: column;
+  gap: var(--g, 0px);
 }
+
+/* цвет отступов (--bg из админки) — это фон страницы */
+html.html { background-color: var(--bg, #000); }
+
+/* отступ от чёрной плашки до первого блока: к прежнему 44vh (после прокрутки 30vh) добавляется --g */
+#first { padding-top: calc(44vh + var(--g, 0px)); }
+html:not([data-scroll='0']) body #first { padding-top: calc(30vh + var(--g, 0px)); }
 
 .vcontainer a {
   width: 100% !important;
