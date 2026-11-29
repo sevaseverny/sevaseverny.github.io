@@ -5,7 +5,7 @@ html:not([data-scroll='0']) #top {
 
 html:not([data-scroll='0']) #contacts {
   top: 5.5vh;
-  left: 5vh;
+  left: 7vw;
 }
 
 /* Логотип: блок остаётся большим, каждая часть сама "улетает" в маленькое
