@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" height="100%" overflow="visible" preserveAspectRatio="none" style="display: block;" viewBox="0 0 32 32" width="100%">
+<g clip-path="url(#clip0_0_201)" id="Envelope">
+<g id="Vector">
+</g>
+<path d="M28 7L16 18L4 7" id="Vector_2" stroke="var(--stroke-0, white)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4 7H28V24C28 24.2652 27.8946 24.5196 27.7071 24.7071C27.5196 24.8946 27.2652 25 27 25H5C4.73478 25 4.48043 24.8946 4.29289 24.7071C4.10536 24.5196 4 24.2652 4 24V7Z" id="Vector_3" stroke="var(--stroke-0, white)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M13.8188 16L4.30875 24.7175" id="Vector_4" stroke="var(--stroke-0, white)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M27.6912 24.7175L18.1812 16" id="Vector_5" stroke="var(--stroke-0, white)" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<defs>
+<clipPath id="clip0_0_201">
+<rect fill="white" height="32" width="32"/>
+</clipPath>
+</defs>
+</svg>

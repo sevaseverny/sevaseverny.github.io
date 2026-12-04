@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" height="100%" overflow="visible" preserveAspectRatio="none" style="display: block;" viewBox="0 0 60 60" width="100%">
+<g clip-path="url(#clip0_0_184)" id="ArrowDown">
+<g id="Vector">
+</g>
+<path d="M30 9.375V50.625" id="Vector_2" stroke="var(--stroke-0, white)" stroke-linejoin="round" stroke-width="4"/>
+<path d="M13.125 33.75L30 50.625L46.875 33.75" id="Vector_3" stroke="var(--stroke-0, white)" stroke-linejoin="round" stroke-width="4"/>
+</g>
+<defs>
+<clipPath id="clip0_0_184">
+<rect fill="white" height="60" width="60"/>
+</clipPath>
+</defs>
+</svg>

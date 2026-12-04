@@ -218,10 +218,9 @@
   ],
   [
    {
-    "src": "images/ff-1200x628.jpg",
-    "w": 1200,
-    "h": 628,
-    "id": "furanflex"
+    "src": "images/1796246051756-b1f5a199-58d9-40d5-a610-24c273537dbd-01a2389b-3070-75d0-93f6-fb3ad7487175.webp",
+    "w": 2000,
+    "h": 1040
    },
    {
     "src": "images/10265450_809013492477649_8511236792133163732_o-crop-u8852.jpg",
@@ -549,42 +548,48 @@
   ],
   [
    {
-    "stack": [
-     {
-      "src": "images/outside-building-ed.jpg",
-      "w": 1309,
-      "h": 982,
-      "id": "chinastraat-photo"
-     },
-     {
-      "src": "images/untitled9.jpg",
-      "w": 960,
-      "h": 600,
-      "id": "chinastraat-3d1"
-     }
-    ]
+    "src": "images/outside-building-ed.jpg",
+    "w": 1309,
+    "h": 982,
+    "id": "chinastraat-photo"
    },
    {
-    "stack": [
-     {
-      "src": "images/untitled8.jpg",
-      "w": 1000,
-      "h": 1000,
-      "id": "chinastraat-3d2"
-     },
-     {
-      "src": "images/untitled11.jpg",
-      "w": 1000,
-      "h": 1000,
-      "id": "chinastraat-3d3"
-     },
-     {
-      "src": "images/untitled92.jpg",
-      "w": 1000,
-      "h": 1000,
-      "id": "chinastraat-3d4"
-     }
-    ]
+    "src": "images/1796074424651-15f75602-b9f6-4091-aab8-1e9e98d7b848-image.jpg",
+    "w": 2400,
+    "h": 1792
+   }
+  ],
+  [
+   {
+    "src": "images/untitled9.jpg",
+    "w": 960,
+    "h": 600,
+    "id": "chinastraat-3d1"
+   },
+   {
+    "src": "images/1796074580937-615055a0-d816-4390-b5a6-35a205561a6e-01a22e60-d3a4-7fb0-9308-1fc6680ea8f1.webp",
+    "w": 1296,
+    "h": 816
+   }
+  ],
+  [
+   {
+    "src": "images/untitled92.jpg",
+    "w": 1000,
+    "h": 1000,
+    "id": "chinastraat-3d4"
+   },
+   {
+    "src": "images/untitled8.jpg",
+    "w": 1000,
+    "h": 1000,
+    "id": "chinastraat-3d2"
+   },
+   {
+    "src": "images/untitled11.jpg",
+    "w": 1000,
+    "h": 1000,
+    "id": "chinastraat-3d3"
    }
   ],
   [
@@ -616,7 +621,7 @@
   ],
   [
    {
-    "src": "images/1795345855405-ddaa4d54-7156-4020-ba0a-91eea83c0966-01a202f3-6531-7f3b-9bd3-e06219fcb858.webp",
+    "src": "images/1796047987234-0464e00a-018f-486c-9ce9-70e28af35aa4-01a22ccc-e749-7cad-b47e-56e782dbe845.webp",
     "w": 2269,
     "h": 1847
    },
@@ -864,10 +869,9 @@
   ],
   [
    {
-    "src": "images/616747_412696202109382_2138738832_o.jpg",
-    "w": 1100,
-    "h": 1100,
-    "id": "doutrart"
+    "src": "images/1796246342430-33562277-7f1d-4834-9e5a-42d40e632a72-01a235cf-0310-7c53-a675-1dd117c4df66.webp",
+    "w": 2048,
+    "h": 2048
    },
    {
     "src": "images/905779_911185268927137_1903487339777151687_o.jpg",
