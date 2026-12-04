@@ -13,6 +13,12 @@
   <meta property="og:description" content="We Create Branded Events" />
 
 <style>
+.hero-partners{display:flex;align-items:center;justify-content:center;gap:48px;margin-top:10px;padding:0 20px}
+.hero-partners img{display:block;object-fit:contain;height:auto;flex-shrink:0}
+.hero-partners .partner-rehydra{width:154px}
+.hero-partners .partner-network{width:174px}
+@media(max-width:800px){.hero-partners{gap:28px;margin-top:6px}.hero-partners .partner-rehydra{width:112px}.hero-partners .partner-network{width:148px}}
+@media(max-width:360px){.hero-partners{gap:22px}.hero-partners .partner-rehydra{width:98px}.hero-partners .partner-network{width:129px}}
 html{scroll-behavior:smooth}
 #rsvp{scroll-margin-top:24px}
 .motto{gap:28px;padding:0 20px}
@@ -49,6 +55,16 @@ html{scroll-behavior:smooth}
 @media(max-width:700px){.rsvp-section{padding:40px 26px}.rsvp-inner{grid-template-columns:1fr;gap:30px}.rsvp-heading{font-size:42px}.rsvp-description{max-width:360px}.rsvp-submit{margin-top:10px}}
 @media(max-width:420px){.rsvp-form{grid-template-columns:1fr}.rsvp-field{grid-column:1/-1}}
 .video{display:block;background:#111;max-height:90vh}
+.people-section{background:#580b1b url('img/reviews-background.webp') center/cover no-repeat;padding:80px 40px;color:#fff}
+.people-grid{max-width:1120px;margin:0 auto;display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:52px 24px;text-align:center}
+.person{grid-column:span 2;margin:0;min-width:0}
+.person:nth-child(1),.person:nth-child(8){grid-column:2/span 2}
+.person-portrait{width:min(100%,210px);aspect-ratio:1;margin:0 auto 20px;box-sizing:border-box;border:6px solid #fff;border-radius:50%;overflow:hidden;background:rgba(255,255,255,.1);display:grid;place-items:center}
+.person-portrait svg{width:80%;height:80%;color:rgba(255,255,255,.42);transform:translateY(12%)}
+.person-name{font-family:'Sweet Sans Pro:Bold',sans-serif;font-weight:400;font-size:25px;line-height:1.15;margin:0 0 8px}
+.person-role{font-family:'Sweet Sans Pro:Regular',sans-serif;font-size:19px;line-height:1.3;margin:0 auto;max-width:250px}
+@media(max-width:800px){.people-section{padding:48px 24px}.people-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 20px}.person,.person:nth-child(1),.person:nth-child(8){grid-column:auto}.person-portrait{border-width:4px;margin-bottom:16px}.person-name{font-size:20px}.person-role{font-size:15px}}
+@media(max-width:380px){.people-grid{column-gap:14px}.person-name{font-size:18px}.person-role{font-size:14px}}
 .media-viewer{padding:0;border:0;background:#580b1b;color:white;max-width:94vw;max-height:94vh;overflow:auto}
 .media-viewer::backdrop{background:rgba(0,0,0,.88)}
 .media-viewer img{display:block;max-width:90vw;max-height:80vh;object-fit:contain;margin:auto}
@@ -81,7 +97,7 @@ html{scroll-behavior:smooth}
 
   <div class="top">
 
-    <video class="video-background" autoplay loop muted playsinline poster="video/hero-poster-9s.jpg">
+    <video class="video-background" autoplay loop muted playsinline poster="video/hero-poster-first.jpg">
         <source src="video/hero.mp4" type="video/mp4" />
     </video>
 
@@ -98,6 +114,10 @@ html{scroll-behavior:smooth}
               <a href="https://t.me/agoryach" class="icon icon-tg" aria-label="Telegram"><img src="img/icon_tg.svg" width="48" height="48" alt="" /></a>
               <a href="https://wa.me/32491228645" class="icon icon-wa" aria-label="WhatsApp"><img src="img/icon_wapp.svg" width="48" height="48" alt="" /></a>
               <a href="#rsvp" class="icon invitation-link">Request an invitation</a>
+            </div>
+            <div class="hero-partners" aria-label="Event partners">
+              <img class="partner-rehydra" src="img/rehydra.png" alt="ReHydra" width="320" height="148" />
+              <img class="partner-network" src="img/256-network.svg" alt="256 Network" width="231" height="54" />
             </div>
           </div>
         </div>
@@ -134,31 +154,18 @@ html{scroll-behavior:smooth}
   </div>
 
 
-  <section class="rsvp-section" id="rsvp" aria-labelledby="rsvp-heading">
-    <div class="rsvp-inner">
-      <div class="rsvp-copy">
-        <h2 class="rsvp-heading" id="rsvp-heading">Your name,<br>on the list.</h2>
-        <p class="rsvp-description">Invited? Confirm your place here.<br>Not yet? Ask through someone<br>who knows us.</p>
-      </div>
-      <form class="rsvp-form" id="rsvp-form" aria-describedby="rsvp-status">
-        <label class="rsvp-field" for="rsvp-first">First Name *
-          <input id="rsvp-first" name="firstName" autocomplete="given-name" placeholder="John" required maxlength="100">
-        </label>
-        <label class="rsvp-field" for="rsvp-last">Last Name *
-          <input id="rsvp-last" name="lastName" autocomplete="family-name" placeholder="Doe" required maxlength="100">
-        </label>
-        <label class="rsvp-field" for="rsvp-email">Email *
-          <input id="rsvp-email" name="email" type="email" autocomplete="email" placeholder="jane@gmail.com" required maxlength="254">
-        </label>
-        <label class="rsvp-field" for="rsvp-phone">Phone number *
-          <input id="rsvp-phone" name="phone" type="tel" autocomplete="tel" placeholder="Phone number" required maxlength="40">
-        </label>
-        <label class="rsvp-field rsvp-field-wide" for="rsvp-company">Organization *
-          <input id="rsvp-company" name="organization" autocomplete="organization" placeholder="Name of your Company" required maxlength="200">
-        </label>
-        <button class="rsvp-submit" type="submit">Send my RSVP</button>
-        <p class="rsvp-status" id="rsvp-status" role="status">Preview only — submissions are not sent yet.</p>
-      </form>
+  <section class="people-section" aria-label="Event participants">
+    <div class="people-grid">
+        <article class="person"><div class="person-portrait" aria-label="Portrait placeholder"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="37" r="24" fill="currentColor"/><path d="M10 120v-12a50 43 0 0 1 100 0v12Z" fill="currentColor"/></svg></div><h2 class="person-name">First Last Name</h2><p class="person-role">Title / Position<br>Organization</p></article>
+        <article class="person"><div class="person-portrait" aria-label="Portrait placeholder"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="37" r="24" fill="currentColor"/><path d="M10 120v-12a50 43 0 0 1 100 0v12Z" fill="currentColor"/></svg></div><h2 class="person-name">First Last Name</h2><p class="person-role">Title / Position<br>Organization</p></article>
+        <article class="person"><div class="person-portrait" aria-label="Portrait placeholder"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="37" r="24" fill="currentColor"/><path d="M10 120v-12a50 43 0 0 1 100 0v12Z" fill="currentColor"/></svg></div><h2 class="person-name">First Last Name</h2><p class="person-role">Title / Position<br>Organization</p></article>
+        <article class="person"><div class="person-portrait" aria-label="Portrait placeholder"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="37" r="24" fill="currentColor"/><path d="M10 120v-12a50 43 0 0 1 100 0v12Z" fill="currentColor"/></svg></div><h2 class="person-name">First Last Name</h2><p class="person-role">Title / Position<br>Organization</p></article>
+        <article class="person"><div class="person-portrait" aria-label="Portrait placeholder"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="37" r="24" fill="currentColor"/><path d="M10 120v-12a50 43 0 0 1 100 0v12Z" fill="currentColor"/></svg></div><h2 class="person-name">First Last Name</h2><p class="person-role">Title / Position<br>Organization</p></article>
+        <article class="person"><div class="person-portrait" aria-label="Portrait placeholder"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="37" r="24" fill="currentColor"/><path d="M10 120v-12a50 43 0 0 1 100 0v12Z" fill="currentColor"/></svg></div><h2 class="person-name">First Last Name</h2><p class="person-role">Title / Position<br>Organization</p></article>
+        <article class="person"><div class="person-portrait" aria-label="Portrait placeholder"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="37" r="24" fill="currentColor"/><path d="M10 120v-12a50 43 0 0 1 100 0v12Z" fill="currentColor"/></svg></div><h2 class="person-name">First Last Name</h2><p class="person-role">Title / Position<br>Organization</p></article>
+        <article class="person"><div class="person-portrait" aria-label="Portrait placeholder"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="37" r="24" fill="currentColor"/><path d="M10 120v-12a50 43 0 0 1 100 0v12Z" fill="currentColor"/></svg></div><h2 class="person-name">First Last Name</h2><p class="person-role">Title / Position<br>Organization</p></article>
+        <article class="person"><div class="person-portrait" aria-label="Portrait placeholder"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="37" r="24" fill="currentColor"/><path d="M10 120v-12a50 43 0 0 1 100 0v12Z" fill="currentColor"/></svg></div><h2 class="person-name">First Last Name</h2><p class="person-role">Title / Position<br>Organization</p></article>
+        <article class="person"><div class="person-portrait" aria-label="Portrait placeholder"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="37" r="24" fill="currentColor"/><path d="M10 120v-12a50 43 0 0 1 100 0v12Z" fill="currentColor"/></svg></div><h2 class="person-name">First Last Name</h2><p class="person-role">Title / Position<br>Organization</p></article>
     </div>
   </section>
 
@@ -182,6 +189,35 @@ html{scroll-behavior:smooth}
       <a href="photo/davos_12.jpg"><img src="photo/thumb/davos_12.jpg" loading="lazy" alt="Davos event photograph 12"></a>
     </div>
   </div>
+  <section class="rsvp-section" id="rsvp" aria-labelledby="rsvp-heading">
+    <div class="rsvp-inner">
+      <div class="rsvp-copy">
+        <h2 class="rsvp-heading" id="rsvp-heading">Your name,<br>on the list.</h2>
+        <p class="rsvp-description">Invited? Confirm your place here.<br>Not yet? Ask through someone<br>who knows us.</p>
+        <p class="rsvp-description" style="margin-top:24px">Your ticket includes an event access badge.</p>
+      </div>
+      <form class="rsvp-form" id="rsvp-form" aria-describedby="rsvp-status">
+        <label class="rsvp-field" for="rsvp-first">First Name *
+          <input id="rsvp-first" name="firstName" autocomplete="given-name" placeholder="John" required maxlength="100">
+        </label>
+        <label class="rsvp-field" for="rsvp-last">Last Name *
+          <input id="rsvp-last" name="lastName" autocomplete="family-name" placeholder="Doe" required maxlength="100">
+        </label>
+        <label class="rsvp-field" for="rsvp-email">Email *
+          <input id="rsvp-email" name="email" type="email" autocomplete="email" placeholder="jane@gmail.com" required maxlength="254">
+        </label>
+        <label class="rsvp-field" for="rsvp-phone">Phone number *
+          <input id="rsvp-phone" name="phone" type="tel" autocomplete="tel" placeholder="Phone number" required maxlength="40">
+        </label>
+        <label class="rsvp-field rsvp-field-wide" for="rsvp-company">Organization *
+          <input id="rsvp-company" name="organization" autocomplete="organization" placeholder="Name of your Company" required maxlength="200">
+        </label>
+        <button class="rsvp-submit" type="submit">Send my RSVP</button>
+        <p class="rsvp-status" id="rsvp-status" role="status">Preview only — submissions are not sent yet.</p>
+      </form>
+    </div>
+  </section>
+
   <div class="reviews" style="display:none" aria-hidden="true">
     <div class="reviews-content">
       <div class="review">
