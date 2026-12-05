@@ -1,0 +1,451 @@
+<title>Структура Gazonclub</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&family=Unbounded:wght@500;700&family=JetBrains+Mono:wght@400&display=swap">
+<style>
+/* Layout: sticky site tree on the left, page-by-page block lists on the right; stacks to one column on phones */
+:root{
+  --bg:#f6f7f2; --surface:#ffffff; --fg:#1d241c; --muted:#5f6b5c; --line:#dfe4d6;
+  --accent:#2f6b2a; --accent-soft:#e3eedb;
+  --st-have:#2f6b2a; --st-have-bg:#e3eedb;
+  --st-new:#9a5b00; --st-new-bg:#fbecd2;
+  --st-later:#56607a; --st-later-bg:#e6e9f1;
+  --f-display:"Unbounded","Onest",system-ui,sans-serif;
+  --f-body:"Onest",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-mono:"JetBrains Mono",ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#141812; --surface:#1c211a; --fg:#e7ece2; --muted:#9aa695; --line:#2e362b;
+  --accent:#8fcf7f; --accent-soft:#25331f;
+  --st-have:#8fcf7f; --st-have-bg:#25331f;
+  --st-new:#f0b75a; --st-new-bg:#3a2c14;
+  --st-later:#aab3cc; --st-later-bg:#272c38; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#141812; --surface:#1c211a; --fg:#e7ece2; --muted:#9aa695; --line:#2e362b;
+  --accent:#8fcf7f; --accent-soft:#25331f;
+  --st-have:#8fcf7f; --st-have-bg:#25331f;
+  --st-new:#f0b75a; --st-new-bg:#3a2c14;
+  --st-later:#aab3cc; --st-later-bg:#272c38; color-scheme:dark}
+
+body{background:var(--bg);color:var(--fg);font-family:var(--f-body);font-size:15px;line-height:1.55}
+.wrap{max-width:1240px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:32px 64px}
+h1,h2,h3{font-family:var(--f-display);text-wrap:balance;margin:0;font-weight:700}
+h1{font-size:clamp(26px,4vw,38px);line-height:1.15;letter-spacing:-.01em}
+h2{font-size:20px;line-height:1.3;margin-bottom:14px}
+h3{font-size:15px;font-weight:500;line-height:1.35}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:4px}
+.eyebrow{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.lead{color:var(--muted);max-width:68ch;margin:10px 0 0}
+header.top{display:flex;flex-direction:column;gap:6px;padding-bottom:22px;border-bottom:1px solid var(--line);margin-bottom:28px}
+.legend{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:12px;font-size:13px;color:var(--muted);align-items:center}
+.chip{display:inline-block;font-size:11px;font-weight:600;letter-spacing:.03em;padding:2px 8px;border-radius:999px;white-space:nowrap;line-height:1.6}
+.chip.have{color:var(--st-have);background:var(--st-have-bg)}
+.chip.new{color:var(--st-new);background:var(--st-new-bg)}
+.chip.later{color:var(--st-later);background:var(--st-later-bg)}
+
+.layout{display:grid;grid-template-columns:300px minmax(0,1fr);gap:36px;align-items:start}
+aside.tree{position:sticky;top:calc(env(safe-area-inset-top,0px) + 16px);max-height:calc(100vh - 32px);overflow:auto;padding-right:6px}
+@media (max-width:900px){.layout{grid-template-columns:1fr}aside.tree{position:static;max-height:none}}
+
+.tree ul{list-style:none;margin:0;padding:0}
+.tree ul ul{margin-left:9px;padding-left:12px;border-left:1px solid var(--line)}
+.tree li{margin:1px 0}
+.tree .grp{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:600;margin:14px 0 4px}
+.tree .grp:first-child{margin-top:0}
+.tree a{display:flex;gap:6px;align-items:baseline;justify-content:space-between;text-decoration:none;color:var(--fg);padding:3px 6px;border-radius:6px;font-size:14px}
+.tree a:hover{background:var(--accent-soft)}
+.tree a .dot{flex:none;width:7px;height:7px;border-radius:50%;margin-top:6px;align-self:flex-start}
+.tree a .t{flex:1;min-width:0}
+.dot.have{background:var(--st-have)}.dot.new{background:var(--st-new)}.dot.later{background:var(--st-later)}
+
+main{display:flex;flex-direction:column;gap:44px;min-width:0}
+section.block{display:flex;flex-direction:column;gap:14px}
+.findings{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.finding{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.finding b{display:block;margin-bottom:4px}
+.finding p{margin:0;color:var(--muted);font-size:14px}
+.terms{background:var(--surface);border:1px solid var(--line);border-radius:10px;overflow-x:auto}
+.terms table{border-collapse:collapse;width:100%;min-width:620px;font-size:14px}
+.terms th,.terms td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+.terms tr:last-child td{border-bottom:0}
+.terms th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.terms td:first-child{font-weight:600;white-space:nowrap}
+
+.sect-title{display:flex;align-items:baseline;gap:10px;border-bottom:2px solid var(--fg);padding-bottom:8px}
+.pages{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:14px}
+@media (max-width:420px){.pages{grid-template-columns:1fr}}
+.page{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px 18px;display:flex;flex-direction:column;gap:8px;min-width:0;scroll-margin-top:16px}
+.page:target{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+.page .head{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+.url{font-family:var(--f-mono);font-size:12px;color:var(--muted);word-break:break-all}
+.page .note{font-size:13px;color:var(--muted);margin:0}
+.page ol{margin:4px 0 0;padding-left:22px;font-size:14px;font-variant-numeric:tabular-nums}
+.page ol li{padding:2px 0}
+.page ol li::marker{color:var(--muted);font-size:12px}
+.page ol li em{font-style:normal;color:var(--muted)}
+.page .refs{font-size:12px;color:var(--muted);border-top:1px dashed var(--line);padding-top:8px;margin-top:auto}
+.page.wide{grid-column:1/-1}
+
+.qs{display:flex;flex-direction:column;gap:10px;counter-reset:q}
+.q{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 16px;display:grid;grid-template-columns:28px 1fr;gap:4px 10px}
+.q::before{counter-increment:q;content:counter(q);font-family:var(--f-display);font-size:14px;color:var(--accent);grid-row:span 2}
+.q b{font-weight:600}
+.q span{color:var(--muted);font-size:14px}
+.sites{font-size:14px;color:var(--muted);columns:2 280px;column-gap:28px;margin:0;padding-left:18px}
+.sites li{break-inside:avoid;margin-bottom:6px}
+.sites b{color:var(--fg);font-weight:600}
+.copybtn{font:inherit;font-size:14px;font-weight:600;color:var(--surface);background:var(--accent);border:0;border-radius:8px;padding:8px 14px;cursor:pointer}
+.copybtn:hover{filter:brightness(1.08)}
+#qsText{width:100%;box-sizing:border-box;font:inherit;font-size:14px;color:var(--fg);background:var(--surface);border:1px solid var(--accent);border-radius:10px;padding:12px}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style>
+
+<div class="wrap">
+  <header class="top">
+    <span class="eyebrow">Gazonclub.ru · черновик структуры · ноябрь 2026</span>
+    <h1>Газоны и ландшафт под ключ: дерево сайта и блоки страниц</h1>
+    <p class="lead">Собрано по 14 сайтам из таблицы заказчика и текущему gazonclub.ru. Слева дерево (клик ведёт к странице), справа состав блоков сверху вниз. Существующие адреса сохраняем, чтобы не потерять позиции в поиске.</p>
+    <div class="legend">
+      <span><span class="chip have">есть</span> страница уже есть, переделываем</span>
+      <span><span class="chip new">новая</span> запуск, первый этап</span>
+      <span><span class="chip later">этап 2</span> после запуска</span>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="tree" id="tree" aria-label="Дерево сайта"></aside>
+
+    <main>
+      <section class="block" id="findings">
+        <h2>Что показал анализ</h2>
+        <div class="findings">
+          <div class="finding"><b>Ближе всего ivangazon.ru</b><p>Та же модель: газон как вход, к нему подтянуты полив, дренаж, мощение, озеленение. У них в меню каждое направление отдельным пунктом, у каждой работы своя страница с ценой.</p></div>
+          <div class="finding"><b>Логику берём у in-park.ru</b><p>Три группы услуг по порядку создания сада: проект, благоустройство, озеленение. Плюс уход. Этапы «от заявки до передачи сада» в 7 шагов. Это и есть «не громоздко».</p></div>
+          <div class="finding"><b>Но in-park одностраничник</b><p>Все услуги там якоря на главной, поэтому в поиске они почти не видны. Логику меню берём, а каждой услуге делаем свою страницу, как у eco-gardens, zelenika, agava-m.</p></div>
+          <div class="finding"><b>Цены открыто у сильных</b><p>gardengate, verto, les-land, zelenika, pikhta показывают пакеты проекта за сотку и прайс работ «от». У текущего gazonclub цены есть только на рулоны. Нужна страница «Цены» и цены на каждой услуге.</p></div>
+          <div class="finding"><b>Кейсы с цифрами</b><p>Лучшее портфолио у zelenika и formula-sada: площадь, срок, бюджет, что сделано. Instagram-лента вместо кейсов (eco-gardens, in-park) выглядит слабо.</p></div>
+          <div class="finding"><b>Что конвертирует</b><p>Бесплатный выезд, квиз на 3–5 вопросов, форма с загрузкой фото участка, мессенджеры, «стоимость проекта засчитываем в работы», гарантия 1–2 года, рассрочка (ivangazon).</p></div>
+        </div>
+      </section>
+
+      <section class="block" id="terms">
+        <h2>Дизайн, проектирование, работы: чем отличаются</h2>
+        <p class="lead" style="margin-top:-6px">Ответ на вопрос из таблицы. По смыслу всё это одна услуга, но в поиске это три разных запроса с разными намерениями. Поэтому три страницы, которые ссылаются друг на друга.</p>
+        <div class="terms"><table>
+          <thead><tr><th>Страница</th><th>Кто ищет</th><th>Что продаём</th><th>Как у аналогов</th></tr></thead>
+          <tbody>
+            <tr><td>Ландшафтный дизайн</td><td>«Хочу красивый участок», ещё не знает, с чего начать</td><td>Весь цикл под ключ: проект → работы → уход. Хаб-страница</td><td>zelenika, formula-sada, greenera: H1 главной и зонтик</td></tr>
+            <tr><td>Ландшафтное проектирование</td><td>Нужен именно проект, сравнивает цену за сотку</td><td>Документация: пакеты эскиз / стандарт / полный, дендроплан, проект полива и света</td><td>les-land, gardengate, pikhta: отдельная страница с пакетами</td></tr>
+            <tr><td>Ландшафтные работы</td><td>Проект уже есть или нужна конкретная работа</td><td>Реализация: мощение, дренаж, озеленение, освещение, полив, газон. Хаб для каждой работы</td><td>pikhta, les-land: «работы» отдельно от проекта</td></tr>
+          </tbody>
+        </table></div>
+        <p class="lead" style="margin-top:0">Мощение, дренаж, озеленение и освещение кладём внутрь «Ландшафтных работ», но каждой даём свою страницу: у каждой свой запрос и свой прайс. Существующий раздел «Благоустройство» (/landscaping/) становится этим хабом.</p>
+      </section>
+
+      <div id="pages"></div>
+
+      <section class="block" id="questions">
+        <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between">
+          <h2 style="margin:0">Вопросы к заказчику</h2>
+          <button type="button" id="copyQs" class="copybtn">Скопировать для Telegram</button>
+        </div>
+        <textarea id="qsText" readonly hidden rows="12" aria-label="Текст вопросов"></textarea>
+        <p class="lead" style="margin-top:0">Ответы на первые вопросы уже учтены в структуре. Ниже то, что осталось решить.</p>
+        <div class="qs">
+          <div class="q"><b>Калькулятор или квиз по ландшафту</b><span>Наше предложение: не калькулятор, а квиз на 4–5 вопросов (площадь, что есть на участке, что нужно, бюджет, контакт). Он проще, а работает как форма заявки. Делаем на старте или потом?</span></div>
+          <div class="q"><b>Дизайнеры-партнёры на сайте</b><span>Можно ли показать их имена, фото и проекты? Если нет, на ландшафтных страницах будут только визуализации и наши 2–3 объекта.</span></div>
+          <div class="q"><b>Калькулятор автополива</b><span>Какой сервис и как он подключается: встраивается на страницу или только ссылкой?</span></div>
+          <div class="q"><b>Цифры для сайта</b><span>Годы работы, сколько объектов, сколько м² газона уложено, гарантия на газон и на работы.</span></div>
+          <div class="q"><b>Акции на старте</b><span>1–2 акции для запуска. Например: бесплатный выезд и замер, скидка на автополив при укладке газона, стоимость проекта в зачёт работ.</span></div>
+          <div class="q"><b>Цены</b><span>Прайс «от» по каждой услуге и пакеты проектирования за сотку. Для проектирования можно взять цены дизайнеров-партнёров.</span></div>
+        </div>
+        <details style="background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 16px">
+          <summary style="cursor:pointer;font-weight:600">Ответы заказчика (20.11)</summary>
+          <ul style="margin:10px 0 0;padding-left:18px;color:var(--muted);font-size:14px;display:flex;flex-direction:column;gap:4px">
+            <li><b style="color:var(--fg)">География:</b> Москва и МО.</li>
+            <li><b style="color:var(--fg)">Газон и семена:</b> по заявке, как сейчас. Свой калькулятор газона есть, калькулятор автополива — сторонний сервис. Калькулятор по ландшафту под вопросом.</li>
+            <li><b style="color:var(--fg)">Цены:</b> нужны.</li>
+            <li><b style="color:var(--fg)">Кейсы и команда:</b> ландшафтных кейсов мало, проектировать будут дизайнеры-партнёры. Можно ли их показывать на сайте, уточняется.</li>
+            <li><b style="color:var(--fg)">Газон и семена:</b> свои. Своего питомника нет, растения от проверенных питомников и поставщиков.</li>
+            <li><b style="color:var(--fg)">Обслуживание:</b> не основное направление, но показать нужно. Сделали коротко, без подробностей.</li>
+            <li><b style="color:var(--fg)">Клиенты:</b> работаем со всеми, ландшафт в основном для частных.</li>
+            <li><b style="color:var(--fg)">Рассрочка:</b> нет. Акции будут, нужно придумать.</li>
+          </ul>
+        </details>
+      </section>
+
+      <section class="block" id="sources">
+        <h2>Что смотрели</h2>
+        <ul class="sites">
+          <li><b>gazonclub.ru</b>: текущий сайт, адреса и каталог сохраняем</li>
+          <li><b>ivangazon.ru</b>: меню по направлениям, цены за м², рассрочка, FAQ</li>
+          <li><b>in-park.ru</b>: три группы услуг, этапы в 7 шагов</li>
+          <li><b>eco-gardens.ru</b>: отдельная страница на каждую услугу, бесплатный выезд</li>
+          <li><b>gardengate.ru</b>: пакеты проекта за сотку, график оплаты</li>
+          <li><b>verto.ru</b>: «есть проект / есть мечта / есть участок», структура бюджета</li>
+          <li><b>formula-sada.ru</b>: кейсы «задача / сделали / площадь / срок»</li>
+          <li><b>agava-m.com</b>: самое подробное дерево услуг и прайс</li>
+          <li><b>greenera.pro</b>: открытые цены на главной, квиз</li>
+          <li><b>pikhta.ru</b>: три раздела: проект, работы, обслуживание</li>
+          <li><b>zelenika.art</b>: матрица пакетов, кейсы с бюджетом</li>
+          <li><b>li-er.com</b>: состав рабочего проекта, «экспресс-сад»</li>
+          <li><b>les-land.ru</b>: состав проекта в 24 пунктах, 50% проекта в зачёт работ</li>
+          <li><b>gazonmsk.ru, svetiq.ru</b>: страница освещения: сценарии, умное управление, виды светильников</li>
+          <li><b>gazony.com</b>: не открылся при анализе, нужно посмотреть вручную</li>
+        </ul>
+      </section>
+    </main>
+  </div>
+</div>
+
+<script>
+// Each page: id, title, url, status (have/new/later), note, blocks, refs. Groups mirror the top menu.
+const SERVICE_TAIL = ["Отзывы по этой услуге","FAQ: 5–8 вопросов","Форма: бесплатный выезд / расчёт, загрузка фото участка","SEO-текст"];
+const groups = [
+ {name:"Главная и сквозные блоки", pages:[
+  {id:"home",t:"Главная",u:"/",s:"have",note:"Два входа сразу: купить газон и заказать участок под ключ.",blocks:[
+   "Шапка — лого, меню, телефон, мессенджеры, кнопка «Рассчитать стоимость»",
+   "Hero — «Газон и ландшафт под ключ в Москве и МО», 2 кнопки: «Заказать газон» и «Бесплатный выезд», бейджи: свой газон и семена, гарантия, годы работы",
+   "Плашка акции сезона — меняется вручную",
+   "Направления — 6 карточек: рулонный газон, укладка, ландшафтный дизайн, ландшафтные работы, автополив, обслуживание",
+   "Популярные газоны — 3–4 вида с ценой за рулон, «Весь каталог»",
+   "Калькулятор газона — баннер «рассчитайте за 3 минуты» (уже есть)",
+   "«Есть участок / есть проект / есть сад» — три сценария клиента и куда идти <em>(verto)</em>",
+   "Как мы работаем — путь: заявка → выезд → проект → работы → газон и полив → уход <em>(in-park)</em>",
+   "Проекты — 6 кейсов, фильтр Газон / Ландшафт / Полив, «Все проекты»",
+   "Почему мы — цифры и гарантии",
+   "Квиз «Сколько стоит благоустроить участок» — 4–5 вопросов <em>(если решим делать)</em>",
+   "Отзывы — видео и текст, ссылка на Яндекс Карты",
+   "С кем работаем — логотипы ЖК, посёлков, брендов полива (уже есть)",
+   "FAQ",
+   "Статьи — 3 последние",
+   "Финальная форма — бесплатная консультация, фото участка",
+   "Футер"],refs:"ivangazon, verto, in-park, текущий gazonclub"},
+  {id:"global",t:"Сквозные блоки",u:"на всех страницах",s:"new",wide:true,note:"Делаются один раз и подключаются везде. Газон и семена заказывают по заявке, без корзины и онлайн-оплаты.",blocks:[
+   "Плашка акции над шапкой — включается, когда есть акция",
+   "Шапка с мега-меню: Газон · Ландшафт · Автополив · Обслуживание · Проекты · Цены · Контакты",
+   "Мега-меню «Газон»: купить (рулонный, семена, грунт) и устроить (укладка, посев, калькулятор)",
+   "Мега-меню «Ландшафт»: дизайн под ключ, проектирование, работы (мощение, дренаж, озеленение, освещение)",
+   "Хлебные крошки на внутренних страницах",
+   "Плавающие кнопки мессенджеров и звонка (мобильная версия)",
+   "Попапы: заказать звонок, заявка с фото, квиз, заказ товара",
+   "Футер: все разделы, контакты, адрес и самовывоз, реквизиты, политика",
+   "Cookie-баннер"]}
+ ]},
+ {name:"Газон", pages:[
+  {id:"rulon",t:"Рулонный газон (каталог)",u:"/rulonnyy-gazon/",s:"have",note:"Каталог с кнопкой «Заказать» и формой заявки, как сейчас.",blocks:[
+   "Крошки, H1, «свой газон», «в наличии», цена от",
+   "Подбор по задаче — фильтр: тень, спорт, дети, город, элитный",
+   "Карточки видов — фото, цена за рулон и м², наличие, «Заказать»",
+   "Таблица сравнения видов",
+   "Рулон и палета — 40×200 см, 0,8 м², 65 рулонов ≈ 52 м²",
+   "Калькулятор — м² → рулоны → палеты → доставка",
+   "Доставка и самовывоз — зоны, машины, сроки",
+   "Укладка под ключ — 3 формата с ценой за м² <em>(кросс-продажа)</em>",
+   "Как выбрать газон — короткий гид",
+   ...SERVICE_TAIL],refs:"ivangazon, текущий каталог"},
+  {id:"rulon-item",t:"Карточка вида газона ×7",u:"/rulonnyy-gazon/rulonnyy-gazon-{вид}/",s:"have",note:"Элитный, стандартный, теневыносливый, спортивный, премиум, универсальный, городской. Один шаблон.",blocks:[
+   "Крошки, H1, галерея, цена за рулон и м², наличие, количество, «Заказать»",
+   "Характеристики — состав смеси, возраст, тень, нагрузка, высота",
+   "Где подходит — иконки задач",
+   "Калькулятор количества",
+   "Вкладки: доставка / оплата / сроки",
+   "Цена с укладкой этого вида",
+   "Похожие виды",
+   "FAQ по уходу"],refs:"ivangazon /lawn-*"},
+  {id:"grunt",t:"Грунт для газона",u:"/rulonnyy-gazon/grunt-dlya-gazona/",s:"have",blocks:[
+   "H1, цена за м³, «Заказать»","Состав и для чего","Расчёт объёма по площади","Доставка","Укладка газона с завозом грунта — ссылка на услугу"]},
+  {id:"semena",t:"Семена газонных трав",u:"/semena-gazonnyh-trav/",s:"new",note:"Свои смеси. Заказ по заявке, как у рулонного газона.",blocks:[
+   "Крошки, H1, лид, цена от",
+   "Фильтр — назначение, фасовка, производитель",
+   "Карточки смесей — фасовка 1/5/10/20 кг, норма высева, цена",
+   "Калькулятор расхода — м² → кг",
+   "Посевной или рулонный — сравнение",
+   "Посев под ключ — переход на услугу",
+   "Доставка",
+   "FAQ","SEO-текст"],refs:"gazonmsk.ru /semena-gazonnyh-trav/"},
+  {id:"semena-item",t:"Карточка смеси",u:"/semena-gazonnyh-trav/{смесь}/",s:"new",blocks:[
+   "H1, фото, фасовки и цены, «Заказать»","Состав смеси, норма высева, всхожесть","Когда сеять","Калькулятор расхода","Похожие смеси"]},
+  {id:"ukladka",t:"Укладка газона",u:"/ukladka-gazona/",s:"have",blocks:[
+   "Крошки, H1, цена от за м², «Рассчитать»",
+   "Форматы — на готовое основание / с подготовкой / под ключ с грунтом, цена и срок у каждого",
+   "Что входит — сравнительная таблица форматов",
+   "Посевной газон — карточка-переход",
+   "Этапы — замер → смета → доставка → укладка за 1 день",
+   "Калькулятор",
+   "До и после",
+   "Проекты по газону",
+   "Гарантия приживаемости и памятка по уходу",
+   "Автополив — почему ставить до укладки",
+   ...SERVICE_TAIL],refs:"ivangazon /lawn-ukladka"},
+  {id:"ukladka-osn",t:"На готовое основание",u:"/ukladka-gazona/ukladka-gazona-na-gotovoe-osnovanie/",s:"have",note:"Шаблон услуги.",blocks:[
+   "H1, цена за м², срок","Требования к основанию — что должно быть готово","Что входит","Этапы","Выбор вида газона","Проекты",...SERVICE_TAIL]},
+  {id:"ukladka-key",t:"Под ключ",u:"/ukladka-gazona/ukladka-gazona-pod-klyuch/",s:"have",note:"Шаблон услуги.",blocks:[
+   "H1, цена за м², срок","Что входит — демонтаж, грунт, планировка, укатка, укладка","Этапы по дням","Смета-пример на 100 м²","Выбор вида газона","Проекты","Гарантия",...SERVICE_TAIL]},
+  {id:"posev",t:"Посевной газон под ключ",u:"/ukladka-gazona/posevnoy-gazon/",s:"new",note:"Связывает услуги с продажей семян.",blocks:[
+   "H1, цена за м²","Когда выгоднее рулонного","Что входит","Сроки всходов по сезонам","Смеси — из каталога семян","Уход в первый сезон",...SERVICE_TAIL],refs:"zelenika, ivangazon"},
+  {id:"calc",t:"Калькулятор газона",u:"/grass-calculator/",s:"have",note:"Свой калькулятор, переносим как есть.",blocks:[
+   "Площадь → вид → формат укладки → доставка","Итог и смета, «Отправить расчёт»","Примечание: точная цена после замера"]}
+ ]},
+ {name:"Ландшафт", pages:[
+  {id:"design",t:"Ландшафтный дизайн под ключ",u:"/landshaftnyy-dizayn/",s:"new",note:"Хаб ландшафтного направления, тексты для частного клиента. Своих кейсов пока мало: показываем газон и полив на ландшафтных объектах, а проекты дизайнеров-партнёров, если те разрешат.",blocks:[
+   "H1 «Ландшафтный дизайн участка под ключ», лид, 3 бейджа, «Бесплатный выезд»",
+   "Три сценария — нет идеи → проект; есть проект → работы; есть сад → уход <em>(verto)</em>",
+   "Что делаем — 4 группы: проект, благоустройство, озеленение, уход <em>(in-park)</em>",
+   "Этапы создания сада — 7 шагов от заявки до передачи",
+   "Кейсы — площадь, срок, бюджет, состав работ <em>(zelenika)</em>. Пока своих мало: 2–3 объекта + проекты партнёров",
+   "Сколько стоит — ориентир за сотку и структура бюджета в % <em>(verto)</em>",
+   "Условия — стоимость проекта засчитываем в работы <em>(les-land, gardengate)</em>",
+   "Кто делает — дизайнеры-партнёры (если согласуют) и своя бригада",
+   "Квиз «Рассчитать стоимость участка» <em>(если решим делать)</em>",
+   ...SERVICE_TAIL],refs:"in-park, verto, zelenika, les-land"},
+  {id:"project",t:"Ландшафтное проектирование",u:"/landshaftnoe-proektirovanie/",s:"new",blocks:[
+   "H1, цена от за сотку, бесплатный выезд",
+   "Зачем проект — экономия на переделках",
+   "Состав проекта по разделам — концепция, покрытия, озеленение, инженерия и свет, чертежи и смета <em>(les-land)</em>",
+   "Пакеты — эскиз / стандарт / полный, цена за сотку, матрица «что входит» <em>(gardengate, zelenika)</em>",
+   "Отдельные документы — дендроплан, проект полива, освещения, дренажа",
+   "Пример проекта — листать или получить на почту",
+   "3D-визуализация — пример",
+   "Этапы, сроки и график оплаты",
+   "Примеры проектов — работы дизайнеров-партнёров",
+   ...SERVICE_TAIL],refs:"les-land, gardengate, zelenika, li-er"},
+  {id:"works",t:"Ландшафтные работы",u:"/landscaping/",s:"have",note:"Сейчас это «Благоустройство». Адрес оставляем, страницу превращаем в хаб.",blocks:[
+   "H1 «Ландшафтные работы и благоустройство», лид",
+   "Виды работ — карточки: мощение, дренаж, озеленение, освещение, автополив, газон, планировка",
+   "Прайс-сводка «от» по каждой работе",
+   "Порядок работ на участке — сети и дренаж → мощение → озеленение → газон",
+   "Работаем по своему или чужому проекту",
+   "Кейсы",
+   "Гарантии",
+   ...SERVICE_TAIL],refs:"pikhta, les-land, agava-m"},
+  {id:"paving",t:"Мощение дорожек и площадок",u:"/landscaping/moshchenie/",s:"new",note:"Шаблон услуги.",blocks:[
+   "H1, цена от за м²","Виды покрытий — брусчатка, клинкер, плитняк, пошаговые, гравий","Конструкция основания — схема слоёв","Прайс по видам","Этапы","Кейсы, до и после","Гарантия 2 года",...SERVICE_TAIL],refs:"ivangazon /moschenie, greenera"},
+  {id:"drain",t:"Дренаж и ливнёвка",u:"/landscaping/drenazh/",s:"new",note:"Шаблон услуги.",blocks:[
+   "H1, цена от за п.м","Признаки, что нужен дренаж","Виды — поверхностный, глубинный, ливнёвка, дренаж фундамента","Схема устройства","Прайс","Этапы","Кейсы",...SERVICE_TAIL],refs:"ivangazon /drenaj, zelenika"},
+  {id:"green",t:"Озеленение и посадка растений",u:"/landscaping/ozelenenie/",s:"new",note:"Шаблон услуги.",blocks:[
+   "H1, цена посадки от","Что сажаем — деревья и крупномеры, живые изгороди, кустарники, цветники","Когда сажать — сезонный календарь","Растения от проверенных питомников и поставщиков — с кем работаем","Подбор растений и дендроплан — ссылка на проектирование","Прайс посадки","Гарантия приживаемости","Кейсы",...SERVICE_TAIL],refs:"agava-m, greenera"},
+  {id:"light",t:"Ландшафтное освещение",u:"/landscaping/osveshchenie/",s:"new",note:"Шаблон услуги. Примеры: gazonmsk, svetiq.",blocks:[
+   "H1, цена от, «Получить расчёт»","Зачем свет — красота, безопасность, атмосфера","Сценарии — закат / вечер / охрана","Умное управление — смартфон, таймеры, зоны","Виды светильников — грунтовые, столбики, прожекторы, подводные","Проект освещения — цена","Прайс монтажа","Этапы","Кейсы, день и ночь",...SERVICE_TAIL],refs:"svetiq, gazonmsk /landshaftnoe-osveshchenie/"}
+ ]},
+ {name:"Автополив", pages:[
+  {id:"poliv",t:"Автополив",u:"/avtopoliv/",s:"have",blocks:[
+   "H1, цена от, бренды оборудования",
+   "Комплекты — лайт / оптимум / максимум с ценой <em>(ivangazon)</em>",
+   "Калькулятор автополива — сторонний сервис, встраиваем или даём ссылку",
+   "Что входит и оборудование — Rain Bird, Hunter и др.",
+   "Проектирование полива — ссылка",
+   "Этапы монтажа — лучше до укладки газона",
+   "Сезонный сервис — расконсервация и консервация",
+   "Кейсы",
+   "Гарантия",
+   ...SERVICE_TAIL],refs:"ivangazon /poliv, текущий gazonclub"},
+  {id:"poliv-proj",t:"Проектирование автополива",u:"/avtopoliv/proektirovanie/",s:"later",blocks:[
+   "H1, цена","Что входит в проект","Пример схемы","Этапы",...SERVICE_TAIL]}
+ ]},
+ {name:"Обслуживание", pages:[
+  {id:"service",t:"Сервисное обслуживание",u:"/obsluzhivanie/",s:"new",note:"Одна короткая страница, без подстраниц и тарифов. Показывает, что мы ведём участок и после сдачи; каждый запрос считаем отдельно.",blocks:[
+   "H1 «Обслуживание газона и участка», лид",
+   "Что делаем — 4 карточки: уход за газоном, сезонный сервис автополива, уход за посадками, освещение",
+   "Календарь сезона — весна, лето, осень: что нужно участку",
+   "Цены «от» на 4–5 ходовых работ, остальное по запросу",
+   "Форма «Опишите задачу, рассчитаем»"],refs:"pikhta, zelenika «Уход»"}
+ ]},
+ {name:"Проекты и цены", pages:[
+  {id:"projects",t:"Проекты",u:"/company/projects/",s:"have",blocks:[
+   "H1, цифры — объектов, м² газона, лет",
+   "Фильтр — газон, ландшафт, полив, освещение",
+   "Карточки — фото, название, площадь, срок, что сделано",
+   "Форма «Хочу так же»"]},
+  {id:"case",t:"Страница проекта",u:"/company/projects/{проект}/",s:"have",blocks:[
+   "Hero-фото, название, место",
+   "Цифры — площадь, срок, бюджет",
+   "Задача и решение",
+   "Состав работ — теги со ссылками на услуги",
+   "До и после, галерея",
+   "Отзыв клиента",
+   "Похожие проекты",
+   "CTA «Хочу так же»"],refs:"verto, formula-sada, zelenika"},
+  {id:"prices",t:"Цены",u:"/ceny/",s:"new",blocks:[
+   "H1, «точная смета после выезда»",
+   "Оглавление по разделам",
+   "Газон и семена",
+   "Укладка и посев",
+   "Проектирование — пакеты",
+   "Ландшафтные работы — по видам",
+   "Автополив",
+   "Обслуживание",
+   "Калькулятор и квиз",
+   "Форма"],refs:"verto /prices/, agava-m /price/, zelenika"}
+ ]},
+ {name:"Компания", pages:[
+  {id:"about",t:"О компании",u:"/company/",s:"have",blocks:["История и цифры","Поле / производство","Команда","Гарантии и документы","Партнёры","Отзывы","Форма"]},
+  {id:"delivery",t:"Доставка и оплата",u:"/company/dostavka/",s:"have",blocks:["Зоны и стоимость доставки","Машины и минимальный заказ","Самовывоз — адрес, часы","Способы оплаты, договор","FAQ"]},
+  {id:"blog",t:"Статьи",u:"/company/news/",s:"have",blocks:["Рубрики — газон, полив, ландшафт, уход","Список статей","Подписка"]},
+  {id:"article",t:"Статья",u:"/company/news/{статья}/",s:"have",blocks:["H1, дата, автор","Содержание","Текст","CTA на связанную услугу","Похожие статьи"]},
+  {id:"contacts",t:"Контакты",u:"/company/contacts/",s:"have",blocks:["Телефон, мессенджеры, почта, часы","Адрес офиса и самовывоза, карта","Реквизиты","Форма"]},
+  {id:"b2b",t:"Для бизнеса",u:"/b2b/",s:"later",note:"Работаем со всеми. Для юрлиц основное: газон оптом, укладка и автополив. Ландшафт ориентирован на частных клиентов.",blocks:["Застройщики, УК, коттеджные посёлки","Опт газона","Укладка и автополив на больших объектах","Кейсы ЖК и КП","Документы, работа с НДС","Форма"],refs:"gardengate «Для застройщиков», eco-gardens /b2b"}
+ ]},
+ {name:"Служебные", pages:[
+  {id:"thanks",t:"Спасибо за заявку",u:"/spasibo/",s:"new",blocks:["Что будет дальше","Мессенджеры","Полезные статьи"]},
+  {id:"404",t:"404",u:"—",s:"new",blocks:["Сообщение","Главные разделы","Поиск"]},
+  {id:"privacy",t:"Политика конфиденциальности",u:"/privacy/",s:"new",blocks:["Текст"]}
+ ]}
+];
+const ST={have:"есть",new:"новая",later:"этап 2"};
+
+// Tree: nesting expressed by indent level per page
+const nest={ "rulon-item":1,"grunt":1,"semena-item":1,"ukladka-osn":1,"ukladka-key":1,"posev":1,
+  "project":1,"works":1,"paving":2,"drain":2,"green":2,"light":2,"poliv-proj":1,"care-lawn":1,"care-garden":1,"care-poliv":1,"case":1,"article":1};
+function treeHTML(){
+  let h="";
+  groups.forEach(g=>{
+    h+=`<div class="grp">${g.name}</div>`;
+    // turn flat list + levels into nested nodes
+    const root={kids:[]};const stack=[root];
+    g.pages.forEach(p=>{
+      const l=nest[p.id]||0;const node={p,kids:[]};
+      stack.length=l+1;
+      (stack[l]||stack[stack.length-1]).kids.push(node);
+      stack[l+1]=node;
+    });
+    const render=ns=>`<ul>${ns.map(n=>`<li><a href="#p-${n.p.id}"><span class="dot ${n.p.s}" aria-hidden="true"></span><span class="t">${n.p.t}</span></a>${n.kids.length?render(n.kids):""}</li>`).join("")}</ul>`;
+    h+=render(root.kids);
+  });
+  return h;
+}
+document.getElementById("tree").innerHTML=treeHTML();
+
+document.getElementById("pages").innerHTML=groups.map(g=>`
+  <section class="block">
+    <div class="sect-title"><h2 style="margin:0">${g.name}</h2><span class="eyebrow">${g.pages.length} стр.</span></div>
+    <div class="pages">${g.pages.map(p=>`
+      <article class="page${p.wide?" wide":""}" id="p-${p.id}">
+        <div class="head"><h3>${p.t}</h3><span class="chip ${p.s}">${ST[p.s]}</span></div>
+        <div class="url">${p.u}</div>
+        ${p.note?`<p class="note">${p.note}</p>`:""}
+        <ol>${p.blocks.map(b=>`<li>${b}</li>`).join("")}</ol>
+        ${p.refs?`<div class="refs">Аналоги: ${p.refs}</div>`:""}
+      </article>`).join("")}
+    </div>
+  </section>`).join("");
+
+// copy questions as clean plain text: "1. Вопрос\nПояснение" separated by blank lines
+document.getElementById("copyQs").addEventListener("click",async e=>{
+  const btn=e.currentTarget;
+  const items=[...document.querySelectorAll("#questions .q")].map((q,i)=>
+    `${i+1}. ${q.querySelector("b").textContent.trim()}\n${q.querySelector("span").textContent.trim()}`);
+  const text="Вопросы по сайту:\n\n"+items.join("\n\n");
+  const ta=document.getElementById("qsText");ta.value=text;
+  try{await navigator.clipboard.writeText(text);btn.textContent="Скопировано";ta.hidden=true;}
+  catch(err){ta.hidden=false;ta.focus();ta.select();btn.textContent="Выделено, нажмите Cmd+C";}
+  setTimeout(()=>btn.textContent="Скопировать для Telegram",2500);
+});
+
+// counts in header legend
+const all=groups.flatMap(g=>g.pages);
+const c=s=>all.filter(p=>p.s===s).length;
+document.querySelector(".legend").insertAdjacentHTML("beforeend",
+ `<span style="margin-left:auto">${all.length} страниц и шаблонов: ${c("have")} есть · ${c("new")} новых · ${c("later")} на этап 2</span>`);
+</script>
