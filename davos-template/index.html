@@ -66,6 +66,11 @@ html{scroll-behavior:smooth}
 .person-role{font-family:'Sweet Sans Pro:Regular',sans-serif;font-size:19px;line-height:1.3;margin:0 auto;max-width:250px}
 @media(max-width:800px){.people-section{padding:48px 24px}.people-grid{max-width:440px;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 14px}.person,.person:nth-child(1),.person:nth-child(8){grid-column:auto}.person-portrait{border-width:4px;margin-bottom:16px}.person-name{font-size:20px}.person-role{font-size:15px}}
 @media(max-width:380px){.people-grid{column-gap:14px}.person-name{font-size:18px}.person-role{font-size:14px}}
+.brand-showcase{background:#fff;padding:28px 32px;overflow-x:auto}
+.brand-grid{width:100%;min-width:1000px;max-width:1360px;margin:0 auto;display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:0 12px}
+.brand-tile{position:relative;aspect-ratio:1;min-width:0}
+.brand-tile img{position:absolute;left:50%;top:50%;width:var(--logo-size,60%);height:auto;display:block;transform:translate(calc(-50% + var(--logo-x,0%)),calc(-50% + var(--logo-y,0%)));filter:brightness(0);opacity:.24}
+@media(max-width:800px){.brand-showcase{padding:20px 24px}.brand-grid{gap:0 8px}}
 .media-viewer{padding:0;border:0;background:#580b1b;color:white;max-width:94vw;max-height:94vh;overflow:auto}
 .media-viewer::backdrop{background:rgba(0,0,0,.88)}
 .media-viewer img{display:block;max-width:90vw;max-height:80vh;object-fit:contain;margin:auto}
@@ -248,6 +253,21 @@ html{scroll-behavior:smooth}
       </div>
     </div>
   </div>
+  <!-- Design placeholders only: these brands are not confirmed event partners. -->
+  <section class="brand-showcase" aria-label="Illustrative brand logos for design preview">
+    <div class="brand-grid">
+      <div class="brand-tile" style="--logo-size:48%;--logo-y:-2%"><img src="img/brand-apple-56gOvx/logo.svg" alt="Apple" width="24" height="24" loading="lazy"></div>
+      <div class="brand-tile" style="--logo-size:45%"><img src="img/brand-microsoft-zghfSP/logo.svg" alt="Microsoft" width="24" height="24" loading="lazy"></div>
+      <div class="brand-tile" style="--logo-size:49%"><img src="img/brand-google-YoaB8I/logo.svg" alt="Google" width="24" height="24" loading="lazy"></div>
+      <div class="brand-tile" style="--logo-size:76%;--logo-y:3%"><img src="img/brand-amazon-clMJyT/logo.svg" alt="Amazon" width="24" height="24" loading="lazy"></div>
+      <div class="brand-tile" style="--logo-size:66%;--logo-x:-2%"><img src="img/brand-nvidia-b76weB/logo.svg" alt="NVIDIA" width="24" height="24" loading="lazy"></div>
+      <div class="brand-tile" style="--logo-size:84%"><img src="img/brand-samsung-7q1rK8/logo.svg" alt="Samsung" width="24" height="24" loading="lazy"></div>
+      <div class="brand-tile" style="--logo-size:64%"><img src="img/brand-toyota-BrrYGV/logo.svg" alt="Toyota" width="24" height="24" loading="lazy"></div>
+      <div class="brand-tile" style="--logo-size:51%"><img src="img/brand-mercedes-hA4dtO/logo.svg" alt="Mercedes-Benz" width="24" height="24" loading="lazy"></div>
+      <div class="brand-tile" style="--logo-size:78%;--logo-x:3%;--logo-y:3%"><img src="img/brand-nike-FoGrAP/logo.svg" alt="Nike" width="24" height="24" loading="lazy"></div>
+      <div class="brand-tile" style="--logo-size:85%"><img src="img/brand-cocacola-cDZtsh/logo.svg" alt="Coca-Cola" width="24" height="24" loading="lazy"></div>
+    </div>
+  </section>
   <div class="footer">
     <div class="contacts">
       <a href="https://t.me/agoryach" class="icon icon-tg" aria-label="Telegram"><img src="img/icon_tg.svg" width="48" height="48" alt="" /></a>
