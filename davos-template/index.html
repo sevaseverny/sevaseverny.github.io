@@ -63,16 +63,17 @@ html{scroll-behavior:smooth}
 @media(max-width:420px){.rsvp-form{grid-template-columns:1fr}.rsvp-field{grid-column:1/-1}}
 .video{display:block;background:#111;max-height:90vh}
 .people-section{background:#580b1b url('img/reviews-background.webp') center/cover no-repeat;padding:80px 40px;color:#f7ead7}
-.people-grid{max-width:1632px;margin:0 auto;display:flex;flex-wrap:wrap;justify-content:center;gap:28px 24px;text-align:center}
-.person{flex:0 0 calc((100% - 144px)/7);margin:0;min-width:0;display:flex;flex-direction:column;align-items:center}
+.people-grid{max-width:2240px;margin:0 auto;display:flex;flex-wrap:wrap;justify-content:center;gap:40px 24px;text-align:center}
+.person{flex:0 0 calc((100% - 168px)/8);margin:0;min-width:0;display:flex;flex-direction:column;align-items:center}
 .person-name{font-family:'Sweet Sans Pro:Bold',sans-serif;font-size:24px;font-weight:400;line-height:1.2;margin:18px 0 8px;color:#f7ead7}
 @font-face{font-family:'Sweet Sans Pro:Light';src:url('font/SweetSansPro-Light.woff2') format('woff2');font-weight:300;font-style:normal;font-display:swap}
 .person-role{font-family:'Sweet Sans Pro:Light',sans-serif;font-size:20.4px;font-weight:300;line-height:1.15;margin:0;color:#f7ead7}
-.person-portrait{position:relative;width:min(100%,201.6px);aspect-ratio:1;margin:0;box-sizing:border-box;border:5px solid #f7ead7;border-radius:50%;overflow:hidden;background:rgba(247,234,215,0.2)}
+.person-portrait{position:relative;width:min(100%,240px);aspect-ratio:1;margin:0;box-sizing:border-box;border:5px solid #f7ead7;border-radius:50%;overflow:hidden;background:rgba(247,234,215,0.2)}
 .person-portrait img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover}
 .person-portrait svg{display:block;width:80%;height:80%;margin:20% auto 0;color:rgba(247,234,215,.42)}
-@media(max-width:1450px){.people-grid{max-width:960px;gap:28px 24px}.person{flex-basis:calc((100% - 72px)/4)}}
-@media(max-width:600px){.people-section{padding:40px 24px}.people-grid{max-width:444px;gap:24px 20px}.person{flex-basis:calc((100% - 20px)/2)}.person-portrait{border-width:4px}}
+@media(max-width:2000px){.people-grid{max-width:1100px}.person{flex-basis:calc((100% - 72px)/4)}}
+@media(max-width:1000px){.people-grid{max-width:800px}.person{flex-basis:calc((100% - 48px)/3)}}
+@media(max-width:640px){.people-section{padding:40px 24px}.people-grid{max-width:500px;gap:32px 20px}.person{flex-basis:calc((100% - 20px)/2)}.person-portrait{border-width:4px}}
 .brand-showcase{background:#580b1b;padding:28px 32px;overflow-x:auto}
 .brand-grid{width:100%;min-width:1000px;max-width:1360px;margin:0 auto;display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:0 12px}
 .brand-tile{position:relative;aspect-ratio:1;min-width:0}
@@ -171,13 +172,14 @@ html{scroll-behavior:smooth}
 
   <section class="people-section" aria-label="Event participants">
     <div class="people-grid">
-      <article class="person"><div class="person-portrait"><img src="img/photos/1.webp" alt="Event participant 1" width="504" height="504" loading="lazy"></div><h2 class="person-name">Sheikh Mohammed bin Abdulrahman Al‑Thani</h2><p class="person-role">Qatar Royal Family</p></article>
-      <article class="person"><div class="person-portrait"><img src="img/photos/2.webp" alt="Event participant 2" width="504" height="504" loading="lazy"></div><h2 class="person-name">Sheikh Jassim</h2><p class="person-role">Qatar Ruling Family</p></article>
-      <article class="person"><div class="person-portrait"><img src="img/photos/3.webp" alt="Event participant 3" width="504" height="504" loading="lazy"></div><h2 class="person-name">Harsh Sanghavi</h2><p class="person-role">Deputy CM, Gujarat</p></article>
-      <article class="person"><div class="person-portrait"><img src="img/photos/4.webp" alt="Event participant 4" width="504" height="504" loading="lazy"></div><h2 class="person-name">Tan Su Shan</h2><p class="person-role">CEO, DBS Group</p></article>
-      <article class="person"><div class="person-portrait"><img src="img/photos/5.webp" alt="Event participant 5" width="504" height="504" loading="lazy"></div><h2 class="person-name">Flemming Besenbacher</h2><p class="person-role">Chairman of Carlsberg</p></article>
-      <article class="person"><div class="person-portrait"><img src="img/photos/3.webp" alt="Temporary duplicate portrait" width="504" height="504" loading="lazy"></div><h2 class="person-name">Ulrich Schmid-Maybach</h2><p class="person-role">Founder &amp; President,<br>Maybach Foundation</p></article>
-      <article class="person"><div class="person-portrait"><img src="img/photos/5.webp" alt="Temporary duplicate portrait" width="504" height="504" loading="lazy"></div><h2 class="person-name">Adeeb Ahamed</h2><p class="person-role">Managing Director,<br>LuLu Financial Holdings</p></article>
+      <article class="person"><div class="person-portrait"><img src="photo/1.webp" alt="Sheikh Mohammed bin Abdulrahman Al‑Thani" width="504" height="504" loading="lazy"></div><h2 class="person-name">Sheikh Mohammed bin Abdulrahman Al‑Thani</h2><p class="person-role">Qatar Royal Family</p></article>
+      <article class="person"><div class="person-portrait"><img src="photo/2.webp" alt="Sheikh Jassim bin Abdullah Al‑Thani" width="504" height="504" loading="lazy"></div><h2 class="person-name">Sheikh Jassim bin Abdullah Al‑Thani</h2><p class="person-role">Ahlibank Qatar</p></article>
+      <article class="person"><div class="person-portrait"><img src="photo/3.webp" alt="D. K. Shivakumar" width="504" height="504" loading="lazy"></div><h2 class="person-name">D. K. Shivakumar</h2><p class="person-role">Chief Minister,<br>Karnataka</p></article>
+      <article class="person"><div class="person-portrait"><img src="photo/4.webp" alt="Harsh Sanghavi" width="504" height="504" loading="lazy"></div><h2 class="person-name">Harsh Sanghavi</h2><p class="person-role">Deputy Chief Minister,<br>Gujarat</p></article>
+      <article class="person"><div class="person-portrait"><img src="photo/5.webp" alt="Tan Su Shan" width="504" height="504" loading="lazy"></div><h2 class="person-name">Tan Su Shan</h2><p class="person-role">CEO, DBS Group</p></article>
+      <article class="person"><div class="person-portrait"><img src="photo/6.webp" alt="Flemming Besenbacher" width="504" height="504" loading="lazy"></div><h2 class="person-name">Flemming Besenbacher</h2><p class="person-role">Chairman, Carlsberg</p></article>
+      <article class="person"><div class="person-portrait"><img src="photo/7.webp" alt="Ulrich Schmid-Maybach" width="504" height="504" loading="lazy"></div><h2 class="person-name">Ulrich Schmid-Maybach</h2><p class="person-role">Founder &amp; President,<br>Maybach Foundation</p></article>
+      <article class="person"><div class="person-portrait"><img src="photo/8.webp" alt="Adeeb Ahamed" width="504" height="504" loading="lazy"></div><h2 class="person-name">Adeeb Ahamed</h2><p class="person-role">Managing Director,<br>LuLu Financial Holdings</p></article>
     </div>
   </section>
 
