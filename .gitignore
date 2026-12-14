@@ -7,4 +7,7 @@ __pycache__/
 
 # админка только локально, на GitHub не выкладываем
 admin/
+# Публичная демонстрационная админка калькулятора Газонклуб
+!GAZONCLUB/admin/
+!GAZONCLUB/admin/**
 tools/admin_server.py
