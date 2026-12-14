@@ -1,0 +1,57 @@
+// Real Chrome smoke test using the built-in DevTools protocol. No packages,
+// external requests or access to the user's existing browser profile.
+import fs from 'node:fs';
+import os from 'node:os';
+import path from 'node:path';
+import {spawn} from 'node:child_process';
+import {pathToFileURL} from 'node:url';
+import assert from 'node:assert/strict';
+import {calculateEstimate} from '../model/calculate-estimate.mjs';
+import defaults from '../config/calculator-defaults.json' with {type:'json'};
+const workspace=process.argv[2]??process.cwd();
+const temporary=fs.mkdtempSync(path.join(os.tmpdir(),'gazon-admin-browser-'));
+const chrome='/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
+const processChrome=spawn(chrome,['--headless=new','--disable-gpu','--no-first-run','--no-default-browser-check','--disable-background-networking','--disable-sync','--disable-component-update','--disable-extensions','--remote-debugging-port=0','--remote-debugging-address=127.0.0.1','--user-data-dir='+path.join(temporary,'profile'),'about:blank'],{stdio:['ignore','ignore','pipe']});
+let socket;
+try{
+ const endpoint=await new Promise((resolve,reject)=>{let log='';const timer=setTimeout(()=>reject(new Error('Chrome DevTools startup timed out')),20000);processChrome.on('error',reject);processChrome.on('exit',code=>{clearTimeout(timer);reject(new Error('Chrome exited '+code));});processChrome.stderr.on('data',chunk=>{log+=chunk;const m=log.match(/DevTools listening on (ws:\/\/[^\s]+)/);if(m){clearTimeout(timer);resolve(m[1]);}});});
+ socket=new WebSocket(endpoint);await new Promise((resolve,reject)=>{socket.onopen=resolve;socket.onerror=reject;});
+ let seq=0;const pending=new Map(),runtimeErrors=[];
+ socket.onmessage=event=>{const message=JSON.parse(event.data);if(message.id){const request=pending.get(message.id);if(request){pending.delete(message.id);clearTimeout(request.timer);message.error?request.reject(new Error(JSON.stringify(message.error))):request.resolve(message.result);}}else if(message.method==='Runtime.exceptionThrown')runtimeErrors.push(message.params.exceptionDetails);};
+ const send=(method,params={},sessionId)=>new Promise((resolve,reject)=>{const id=++seq,timer=setTimeout(()=>{pending.delete(id);reject(new Error('CDP timeout: '+method));},15000);pending.set(id,{resolve,reject,timer});socket.send(JSON.stringify({id,method,params,...(sessionId?{sessionId}:{})}));});
+ const {targetId}=await send('Target.createTarget',{url:'about:blank'});
+ const {sessionId}=await send('Target.attachToTarget',{targetId,flatten:true});
+ const page=(method,params)=>send(method,params,sessionId);
+ await page('Runtime.enable');await page('Page.enable');
+ const evaluate=async expression=>{const r=await page('Runtime.evaluate',{expression,returnByValue:true,awaitPromise:true});if(r.exceptionDetails)throw new Error(r.exceptionDetails.exception?.description??r.exceptionDetails.text);return r.result.value;};
+ const wait=async predicate=>{for(let i=0;i<100;i++){try{if(await evaluate(predicate))return;}catch{}await new Promise(r=>setTimeout(r,100));}throw new Error('Browser condition timed out: '+predicate);};
+ const file=pathToFileURL(path.join(workspace,'admin/index.html')).href;
+ await page('Page.navigate',{url:file});await wait("document.querySelector('#nav button') && typeof state!=='undefined'");
+ const js=code=>evaluate(`(()=>{${code}})()`);
+ await js(`document.querySelector('#nav button[data-id="preview"]').click();document.getElementById('calculate').click();if(!document.getElementById('result').textContent.includes('355'))throw new Error('Baseline not rendered');`);
+ assert.equal(await evaluate('state.calculate(example).total'),355512);
+ const index=defaults.products.findIndex(p=>p.name==='Насос Espa ASPRI 25 4 M');
+ const set=(selector,value,type='input')=>`{const el=document.querySelector(${JSON.stringify(selector)});if(!el)throw new Error('Missing field');el.value=${JSON.stringify(value)};el.dispatchEvent(new Event('${type}',{bubbles:true}));}`;
+ await js(`document.querySelector('#nav button[data-id="products"]').click();${set(`input[data-path="products.${index}.name"]`,'Тестовый насос')}${set(`input[data-path="products.${index}.basePrice"]`,'11000')}${set(`select[data-path="products.${index}.currency"]`,'RUB','change')}if(state.calculate(example).total!==355512)throw new Error('Draft applied prematurely');document.getElementById('save').click();document.querySelector('#nav button[data-id="preview"]').click();document.getElementById('calculate').click();if(!document.getElementById('result').textContent.includes('Тестовый насос'))throw new Error('New name not rendered');`);
+ const changed=structuredClone(defaults);Object.assign(changed.products[index],{name:'Тестовый насос',basePrice:11000,currency:'RUB'});
+ const expected=calculateEstimate({lawnEnabled:true,lawnAreaSotka:2,plants:[],shape:'Простая прямоугольная',tankTier:'Premium',pumpTier:'Premium',control:'Wi-fi пульт Smart System'},changed).total;
+ assert.equal(await evaluate('state.calculate(example).total'),expected);
+ await page('Page.reload',{});await wait("document.getElementById('heading')?.textContent==='Оборудование и материалы' && typeof state!=='undefined'");
+ assert.equal(await evaluate('state.calculate({lawnEnabled:true,lawnAreaSotka:2,plants:[],shape:"Простая прямоугольная",tankTier:"Premium",pumpTier:"Premium",control:"Wi-fi пульт Smart System"}).total'),expected);
+ await js(`document.querySelector('#nav button[data-id="quantity"]').click();${set('input[data-path="quantities.sprinklers.small.mpAreaFactor"]','0')}document.getElementById('save').click();if(!document.getElementById('status').textContent.includes('Не сохранено'))throw new Error('Invalid factor was saved');document.getElementById('discard').click();`);
+ await js(`document.querySelector('#nav button[data-id="rules"]').click();const button=document.querySelector('[data-add-band="equipmentRules.pump.premium"]');const before=state.draft.equipmentRules.pump.premium.length;button.click();if(state.draft.equipmentRules.pump.premium.length!==before+1)throw new Error('Add row failed');document.querySelector('[data-remove-band="equipmentRules.pump.premium"][data-index="'+before+'"]').click();if(state.draft.equipmentRules.pump.premium.length!==before)throw new Error('Delete row failed');`);
+ const importPath=path.join(temporary,'import.json');const imported=structuredClone(changed);imported.labor.controllerSetup=15000;fs.writeFileSync(importPath,JSON.stringify(imported));
+ const {root}=await page('DOM.getDocument',{}),{nodeId}=await page('DOM.querySelector',{nodeId:root.nodeId,selector:'input[type=file]'});
+ await page('DOM.setFileInputFiles',{nodeId,files:[importPath]});await wait("document.getElementById('status').textContent.includes('Импортировано')");
+ assert.equal(await evaluate('state.saved.labor.controllerSetup'),10000);
+ await js(`document.getElementById('save').click();document.querySelector('#nav button[data-id="preview"]').click();document.getElementById('calculate').click();`);
+ assert.equal(await evaluate('state.calculate(example).total'),expected+5000);
+ await page('Emulation.setDeviceMetricsOverride',{width:390,height:844,deviceScaleFactor:1,mobile:true});
+ await js(`document.querySelector('#nav button[data-id="rules"]').click();`);
+ const width=await evaluate('({viewport:innerWidth,document:document.documentElement.scrollWidth})');
+ assert(width.document<=width.viewport+1,'Page overflows mobile viewport');
+ assert.equal(runtimeErrors.length,0,'Uncaught browser errors');
+ await page('Page.captureScreenshot',{format:'png'}).then(r=>fs.writeFileSync(path.join(temporary,'admin-mobile.png'),Buffer.from(r.data,'base64')));
+ console.log(JSON.stringify({status:'PASS',browser:'Chrome headless, isolated temporary profile',checks:['baseline render','UI edit and save','renamed equipment in estimate','draft isolation','persist after reload','invalid coefficient blocked','add/remove rule rows','JSON file import and apply','mobile page width','no uncaught JS errors'],temporaryDirectory:temporary},null,2));
+ await send('Browser.close',{}).catch(()=>{});
+}finally{if(socket)socket.close();processChrome.kill('SIGTERM');}

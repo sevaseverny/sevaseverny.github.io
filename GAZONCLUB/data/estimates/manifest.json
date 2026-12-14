@@ -1,0 +1,735 @@
+{
+  "schemaVersion": 1,
+  "reader": "AIBOLIT local PDFKit-reader",
+  "batchSize": 5,
+  "documents": [
+    {
+      "source": "docs/Smeta-avtopoliv-2.pdf",
+      "sha256": "168fa8c5331c279a3629bab6331e28632daa4c025623ad1098613f5193bb2089",
+      "pageCount": 3,
+      "batches": [
+        {
+          "firstPage": 1,
+          "lastPage": 3
+        }
+      ],
+      "complete": true,
+      "needsVisualReading": []
+    },
+    {
+      "source": "docs/Smeta-avtopoliv-3.pdf",
+      "sha256": "08ac3c56a5709a3ac71597f0bb3dfce4928c2592b16b841ed730ceba9e97140d",
+      "pageCount": 3,
+      "batches": [
+        {
+          "firstPage": 1,
+          "lastPage": 3
+        }
+      ],
+      "complete": true,
+      "needsVisualReading": []
+    },
+    {
+      "source": "docs/Smeta-avtopoliv-4.pdf",
+      "sha256": "5e3df87bc9906fcbfb59a40be07a40fce56951467e4370057e2258493c0d02be",
+      "pageCount": 3,
+      "batches": [
+        {
+          "firstPage": 1,
+          "lastPage": 3
+        }
+      ],
+      "complete": true,
+      "needsVisualReading": []
+    },
+    {
+      "source": "docs/Smeta-avtopoliv-5.pdf",
+      "sha256": "b1dca5660c7a27d32c0274e8b930d7564044ad708c49a16bd8ef21521f95dfe2",
+      "pageCount": 3,
+      "batches": [
+        {
+          "firstPage": 1,
+          "lastPage": 3
+        }
+      ],
+      "complete": true,
+      "needsVisualReading": []
+    },
+    {
+      "source": "docs/Smeta-avtopoliv-6.pdf",
+      "sha256": "6037580ca87447ff7f8c93f028967df59bdf77c298e5be357ba510add14553da",
+      "pageCount": 3,
+      "batches": [
+        {
+          "firstPage": 1,
+          "lastPage": 3
+        }
+      ],
+      "complete": true,
+      "needsVisualReading": []
+    },
+    {
+      "source": "docs/Smeta-avtopoliv-7.pdf",
+      "sha256": "05a9905a5a782f58baf0ee7b4607e5f3a4ea9edc00d68af1d5a640579b132dc9",
+      "pageCount": 3,
+      "batches": [
+        {
+          "firstPage": 1,
+          "lastPage": 3
+        }
+      ],
+      "complete": true,
+      "needsVisualReading": []
+    },
+    {
+      "source": "docs/Smeta-avtopoliv-8.pdf",
+      "sha256": "3f0874630f108d8d07e47ec65d0eac1c20871590d0163c73b8fb81a4c2f52498",
+      "pageCount": 3,
+      "batches": [
+        {
+          "firstPage": 1,
+          "lastPage": 3
+        }
+      ],
+      "complete": true,
+      "needsVisualReading": []
+    },
+    {
+      "source": "docs/Smeta-avtopoliv-9.pdf",
+      "sha256": "3f0874630f108d8d07e47ec65d0eac1c20871590d0163c73b8fb81a4c2f52498",
+      "pageCount": 3,
+      "batches": [
+        {
+          "firstPage": 1,
+          "lastPage": 3
+        }
+      ],
+      "complete": true,
+      "needsVisualReading": []
+    },
+    {
+      "source": "docs/Smeta-avtopoliv-10.pdf",
+      "sha256": "b082cc162c89362c665bbbf7b920cccf44c7de91520bcd5eb3d7c51a10b3bbce",
+      "pageCount": 3,
+      "batches": [
+        {
+          "firstPage": 1,
+          "lastPage": 3
+        }
+      ],
+      "complete": true,
+      "needsVisualReading": []
+    },
+    {
+      "source": "docs/Smeta-avtopoliv-11.pdf",
+      "sha256": "634055d9d9287653ebe6cd9adcea994a1088780ed5387611172cc822cc63f131",
+      "pageCount": 3,
+      "batches": [
+        {
+          "firstPage": 1,
+          "lastPage": 3
+        }
+      ],
+      "complete": true,
+      "needsVisualReading": []
+    },
+    {
+      "source": "docs/Smeta-avtopoliv-12.pdf",
+      "sha256": "bd92e0601f4f5028f2ca778ec387104d9a81a4fdb5943a31bcec5be2b50e3569",
+      "pageCount": 3,
+      "batches": [
+        {
+          "firstPage": 1,
+          "lastPage": 3
+        }
+      ],
+      "complete": true,
+      "needsVisualReading": []
+    },
+    {
+      "source": "docs/Smeta-avtopoliv-13.pdf",
+      "sha256": "032fb3f1e9cdd08d2001ec8b643e3e7ebf9a7263e4523ae25fb5848a6e4a365d",
+      "pageCount": 3,
+      "batches": [
+        {
+          "firstPage": 1,
+          "lastPage": 3
+        }
+      ],
+      "complete": true,
+      "needsVisualReading": []
+    },
+    {
+      "source": "docs/Smeta-avtopoliv-14.pdf",
+      "sha256": "c503d330b14c89cc333057df79e0dee3d65c27a995f55808993e98cc9323ea55",
+      "pageCount": 3,
+      "batches": [
+        {
+          "firstPage": 1,
+          "lastPage": 3
+        }
+      ],
+      "complete": true,
+      "needsVisualReading": []
+    },
+    {
+      "source": "docs/Smeta-avtopoliv-15.pdf",
+      "sha256": "fc3c1e6557cf4ab6525950bc4d7d168a4294ed7cef525ed08bbcb03734e49131",
+      "pageCount": 3,
+      "batches": [
+        {
+          "firstPage": 1,
+          "lastPage": 3
+        }
+      ],
+      "complete": true,
+      "needsVisualReading": []
+    },
+    {
+      "source": "docs/Smeta-avtopoliv-16.pdf",
+      "sha256": "d3b0c5383745569a60ec9e27ff908619cde64cbfafa077177c5679ba82e34935",
+      "pageCount": 3,
+      "batches": [
+        {
+          "firstPage": 1,
+          "lastPage": 3
+        }
+      ],
+      "complete": true,
+      "needsVisualReading": []
+    },
+    {
+      "source": "docs/Smeta-avtopoliv-17.pdf",
+      "sha256": "1bc9030850014bb4106c7f0002bcc18257e62df0bc0a08644d84180c3d509177",
+      "pageCount": 3,
+      "batches": [
+        {
+          "firstPage": 1,
+          "lastPage": 3
+        }
+      ],
+      "complete": true,
+      "needsVisualReading": []
+    },
+    {
+      "source": "docs/Smeta-avtopoliv-18.pdf",
+      "sha256": "8e3f7274304ec2d13b11f16ced22100deaa3179df7cadbb369386a052bd778d2",
+      "pageCount": 3,
+      "batches": [
+        {
+          "firstPage": 1,
+          "lastPage": 3
+        }
+      ],
+      "complete": true,
+      "needsVisualReading": []
+    },
+    {
+      "source": "docs/Smeta-avtopoliv-19.pdf",
+      "sha256": "bfb85e8e533f7795e42cb500eb9ee4752687ac562648977a9e71af4b3e855271",
+      "pageCount": 3,
+      "batches": [
+        {
+          "firstPage": 1,
+          "lastPage": 3
+        }
+      ],
+      "complete": true,
+      "needsVisualReading": []
+    },
+    {
+      "source": "docs/Smeta-avtopoliv-20.pdf",
+      "sha256": "86135ff8bf461171493f29d47f179bfea3e71e84db8953c4f9f461b6ced27a91",
+      "pageCount": 3,
+      "batches": [
+        {
+          "firstPage": 1,
+          "lastPage": 3
+        }
+      ],
+      "complete": true,
+      "needsVisualReading": []
+    },
+    {
+      "source": "docs/Smeta-avtopoliv-21.pdf",
+      "sha256": "2d7929bb5ae55eee3f2e0bf100b8ac09528c69cd0bd049be69f052fb8703a032",
+      "pageCount": 3,
+      "batches": [
+        {
+          "firstPage": 1,
+          "lastPage": 3
+        }
+      ],
+      "complete": true,
+      "needsVisualReading": []
+    },
+    {
+      "source": "docs/Smeta-avtopoliv-22.pdf",
+      "sha256": "9d97885c52c252a1061b1397c64f28a25b5f4de59f416d0536adb95982e4d1eb",
+      "pageCount": 3,
+      "batches": [
+        {
+          "firstPage": 1,
+          "lastPage": 3
+        }
+      ],
+      "complete": true,
+      "needsVisualReading": []
+    },
+    {
+      "source": "docs/Smeta-avtopoliv-23.pdf",
+      "sha256": "5b28b3d1ba5c018b26de586221bc009ec013d6ebeceffed2dadc8e1aec146c2c",
+      "pageCount": 3,
+      "batches": [
+        {
+          "firstPage": 1,
+          "lastPage": 3
+        }
+      ],
+      "complete": true,
+      "needsVisualReading": []
+    },
+    {
+      "source": "docs/Smeta-avtopoliv-24.pdf",
+      "sha256": "e066bc0dfeb1edf2cff1e1fb8f6014453373e0b2613d67ade9988593f8dc638c",
+      "pageCount": 3,
+      "batches": [
+        {
+          "firstPage": 1,
+          "lastPage": 3
+        }
+      ],
+      "complete": true,
+      "needsVisualReading": []
+    },
+    {
+      "source": "docs/Smeta-avtopoliv-25.pdf",
+      "sha256": "e2d323eec8a5a760220e60173a47232739c03a55357bc3165e4c32e151bcda00",
+      "pageCount": 3,
+      "batches": [
+        {
+          "firstPage": 1,
+          "lastPage": 3
+        }
+      ],
+      "complete": true,
+      "needsVisualReading": []
+    },
+    {
+      "source": "docs/Smeta-avtopoliv-26.pdf",
+      "sha256": "a598cae9b97e178247eae7d35c3eaa6f6de52fda6c687a194a85f6574e2cb1f7",
+      "pageCount": 3,
+      "batches": [
+        {
+          "firstPage": 1,
+          "lastPage": 3
+        }
+      ],
+      "complete": true,
+      "needsVisualReading": []
+    },
+    {
+      "source": "docs/Smeta-avtopoliv-27.pdf",
+      "sha256": "411f121519e979b77ea34cbbe2a6ecbb09a719a68695736c4c0efbe9839ce71c",
+      "pageCount": 3,
+      "batches": [
+        {
+          "firstPage": 1,
+          "lastPage": 3
+        }
+      ],
+      "complete": true,
+      "needsVisualReading": []
+    },
+    {
+      "source": "docs/Smeta-avtopoliv-28.pdf",
+      "sha256": "ad6c29736d10c7f295a287ef5438feaff26165284c09e9ee5db267bfb7b68c0e",
+      "pageCount": 3,
+      "batches": [
+        {
+          "firstPage": 1,
+          "lastPage": 3
+        }
+      ],
+      "complete": true,
+      "needsVisualReading": []
+    },
+    {
+      "source": "docs/Smeta-avtopoliv-29.pdf",
+      "sha256": "4c59040a59fb175a7665fc7c1d8f47ede21a844ead994b9716e58ca6c470a179",
+      "pageCount": 3,
+      "batches": [
+        {
+          "firstPage": 1,
+          "lastPage": 3
+        }
+      ],
+      "complete": true,
+      "needsVisualReading": []
+    },
+    {
+      "source": "docs/Smeta-avtopoliv-30.pdf",
+      "sha256": "beaec4f376ab274dde019cf35449db0e0016e2655cac31e33b1c6c7b9622d6ed",
+      "pageCount": 3,
+      "batches": [
+        {
+          "firstPage": 1,
+          "lastPage": 3
+        }
+      ],
+      "complete": true,
+      "needsVisualReading": []
+    },
+    {
+      "source": "docs/Smeta-avtopoliv-31.pdf",
+      "sha256": "e6ff031a602398390329e16d6aa5f1b8bcfcc688037d9feb6ff1b9a740173143",
+      "pageCount": 3,
+      "batches": [
+        {
+          "firstPage": 1,
+          "lastPage": 3
+        }
+      ],
+      "complete": true,
+      "needsVisualReading": []
+    },
+    {
+      "source": "docs/Smeta-avtopoliv-32.pdf",
+      "sha256": "6d44287f03e2fe7dbeb0b97ca6c0c424147bb52614422593806a6357745a0c7f",
+      "pageCount": 3,
+      "batches": [
+        {
+          "firstPage": 1,
+          "lastPage": 3
+        }
+      ],
+      "complete": true,
+      "needsVisualReading": []
+    },
+    {
+      "source": "docs/Smeta-avtopoliv-33.pdf",
+      "sha256": "87482942883947df59134c4c7cec96d8051ff37b71e353e639fb9b826f8eb438",
+      "pageCount": 3,
+      "batches": [
+        {
+          "firstPage": 1,
+          "lastPage": 3
+        }
+      ],
+      "complete": true,
+      "needsVisualReading": []
+    },
+    {
+      "source": "docs/Smeta-avtopoliv-34.pdf",
+      "sha256": "8dffe63890ee2844134deea8df47f1c45e9e51165df66a684944a049429a188f",
+      "pageCount": 3,
+      "batches": [
+        {
+          "firstPage": 1,
+          "lastPage": 3
+        }
+      ],
+      "complete": true,
+      "needsVisualReading": []
+    },
+    {
+      "source": "docs/Smeta-avtopoliv-35.pdf",
+      "sha256": "6cd2b3b9ea8316ec11b13e4523350ca1102548a2ea9b7c5a1553e667e6ce2c46",
+      "pageCount": 3,
+      "batches": [
+        {
+          "firstPage": 1,
+          "lastPage": 3
+        }
+      ],
+      "complete": true,
+      "needsVisualReading": []
+    },
+    {
+      "source": "docs/Smeta-avtopoliv-36.pdf",
+      "sha256": "6cd2b3b9ea8316ec11b13e4523350ca1102548a2ea9b7c5a1553e667e6ce2c46",
+      "pageCount": 3,
+      "batches": [
+        {
+          "firstPage": 1,
+          "lastPage": 3
+        }
+      ],
+      "complete": true,
+      "needsVisualReading": []
+    },
+    {
+      "source": "docs/Smeta-avtopoliv-37.pdf",
+      "sha256": "22bf3f9148b7a80ec7c1ea8926fa86880332d3eedee985226326301ae2ab3e2c",
+      "pageCount": 3,
+      "batches": [
+        {
+          "firstPage": 1,
+          "lastPage": 3
+        }
+      ],
+      "complete": true,
+      "needsVisualReading": []
+    },
+    {
+      "source": "docs/Smeta-avtopoliv-38.pdf",
+      "sha256": "eded4e197a4a84878de0c08fbd56db26dfad44be7b2a09bcfbab1f5160e54089",
+      "pageCount": 3,
+      "batches": [
+        {
+          "firstPage": 1,
+          "lastPage": 3
+        }
+      ],
+      "complete": true,
+      "needsVisualReading": []
+    },
+    {
+      "source": "docs/Smeta-avtopoliv-39.pdf",
+      "sha256": "baea4d3558a2e13cea81da39f15d9829ac96bbe9c8a5f02e3949fcc1cd89845b",
+      "pageCount": 3,
+      "batches": [
+        {
+          "firstPage": 1,
+          "lastPage": 3
+        }
+      ],
+      "complete": true,
+      "needsVisualReading": []
+    },
+    {
+      "source": "docs/Smeta-avtopoliv-40.pdf",
+      "sha256": "d738432f493a7ae5ab6aa44480fb2cf7d0015de5313b67ccec472aa0f466673e",
+      "pageCount": 3,
+      "batches": [
+        {
+          "firstPage": 1,
+          "lastPage": 3
+        }
+      ],
+      "complete": true,
+      "needsVisualReading": []
+    },
+    {
+      "source": "docs/Smeta-avtopoliv-41.pdf",
+      "sha256": "8cb978495b468fd7f3ef7bd8211c7b102141aeef3eb4e838a4e3c46985e077cc",
+      "pageCount": 3,
+      "batches": [
+        {
+          "firstPage": 1,
+          "lastPage": 3
+        }
+      ],
+      "complete": true,
+      "needsVisualReading": []
+    },
+    {
+      "source": "docs/Smeta-avtopoliv-42.pdf",
+      "sha256": "c8c33118c8ec74e6dfc10b1867dfcd528f8e26ad726ba3b2dd3514b0fb2b7da6",
+      "pageCount": 3,
+      "batches": [
+        {
+          "firstPage": 1,
+          "lastPage": 3
+        }
+      ],
+      "complete": true,
+      "needsVisualReading": []
+    },
+    {
+      "source": "docs/Smeta-avtopoliv-43.pdf",
+      "sha256": "6322ff9490b55c12830a8e386b600c5456ed215144315284ec9d16d886db1f4b",
+      "pageCount": 3,
+      "batches": [
+        {
+          "firstPage": 1,
+          "lastPage": 3
+        }
+      ],
+      "complete": true,
+      "needsVisualReading": []
+    },
+    {
+      "source": "docs/Smeta-avtopoliv-44.pdf",
+      "sha256": "227f97f2c8be1f485c4633d320a047b661b4179c60c1de0bcc2da3fd4f4888ed",
+      "pageCount": 3,
+      "batches": [
+        {
+          "firstPage": 1,
+          "lastPage": 3
+        }
+      ],
+      "complete": true,
+      "needsVisualReading": []
+    },
+    {
+      "source": "docs/Smeta-avtopoliv-45.pdf",
+      "sha256": "bb8f1477d07d40a135edbc3160561fd263b27fad7253429bc6b3cbf29b53ab66",
+      "pageCount": 3,
+      "batches": [
+        {
+          "firstPage": 1,
+          "lastPage": 3
+        }
+      ],
+      "complete": true,
+      "needsVisualReading": []
+    },
+    {
+      "source": "docs/Smeta-avtopoliv-46.pdf",
+      "sha256": "666ca478fb57725dbd58b44f9f6d6d788b744463d66827a90dee8f680f0af6a9",
+      "pageCount": 3,
+      "batches": [
+        {
+          "firstPage": 1,
+          "lastPage": 3
+        }
+      ],
+      "complete": true,
+      "needsVisualReading": []
+    },
+    {
+      "source": "docs/Smeta-avtopoliv-47.pdf",
+      "sha256": "7f3d622e3c7cc2e3ce2b5583a180f93e422b78708b50e3dc1daef2a90e2b8bd6",
+      "pageCount": 3,
+      "batches": [
+        {
+          "firstPage": 1,
+          "lastPage": 3
+        }
+      ],
+      "complete": true,
+      "needsVisualReading": []
+    },
+    {
+      "source": "docs/Smeta-avtopoliv-48.pdf",
+      "sha256": "29995b38bfbab6bb1ddb4147ad1b011a72d3e4621676489dffcfae0b37f44775",
+      "pageCount": 3,
+      "batches": [
+        {
+          "firstPage": 1,
+          "lastPage": 3
+        }
+      ],
+      "complete": true,
+      "needsVisualReading": []
+    },
+    {
+      "source": "docs/Smeta-avtopoliv-49.pdf",
+      "sha256": "29995b38bfbab6bb1ddb4147ad1b011a72d3e4621676489dffcfae0b37f44775",
+      "pageCount": 3,
+      "batches": [
+        {
+          "firstPage": 1,
+          "lastPage": 3
+        }
+      ],
+      "complete": true,
+      "needsVisualReading": []
+    },
+    {
+      "source": "docs/Smeta-avtopoliv-50.pdf",
+      "sha256": "21d8235d1e7f7c73199f3b4583401e9ce70a31ed2c137f2a54ece02507da9130",
+      "pageCount": 3,
+      "batches": [
+        {
+          "firstPage": 1,
+          "lastPage": 3
+        }
+      ],
+      "complete": true,
+      "needsVisualReading": []
+    },
+    {
+      "source": "docs/Smeta-avtopoliv-51.pdf",
+      "sha256": "ceee9f0fe1c8c285a4522c3a2fb636c624e335a384488ab0ca3a00b598f738bc",
+      "pageCount": 2,
+      "batches": [
+        {
+          "firstPage": 1,
+          "lastPage": 2
+        }
+      ],
+      "complete": true,
+      "needsVisualReading": []
+    },
+    {
+      "source": "docs/Smeta-avtopoliv-52.pdf",
+      "sha256": "dcbd38cf827cc155d316d4a19df052d7eb8ea36177ef3992246ec31f18c8a2cc",
+      "pageCount": 3,
+      "batches": [
+        {
+          "firstPage": 1,
+          "lastPage": 3
+        }
+      ],
+      "complete": true,
+      "needsVisualReading": []
+    },
+    {
+      "source": "docs/Smeta-avtopoliv-53.pdf",
+      "sha256": "3fae8380f3b1c9f25597a359d7414fe9857db8b81bc453abbc43a5e85c79d889",
+      "pageCount": 3,
+      "batches": [
+        {
+          "firstPage": 1,
+          "lastPage": 3
+        }
+      ],
+      "complete": true,
+      "needsVisualReading": []
+    },
+    {
+      "source": "docs/Smeta-avtopoliv-54.pdf",
+      "sha256": "22a2bf72776a25468bdfcd15f39389122f79c9a6abec44df26ed18a355eb1267",
+      "pageCount": 3,
+      "batches": [
+        {
+          "firstPage": 1,
+          "lastPage": 3
+        }
+      ],
+      "complete": true,
+      "needsVisualReading": []
+    },
+    {
+      "source": "docs/Smeta-avtopoliv-55.pdf",
+      "sha256": "327a01a64fc166f62aa02120859ee3c5878f3837f68268005802a17aaf8ed8f6",
+      "pageCount": 3,
+      "batches": [
+        {
+          "firstPage": 1,
+          "lastPage": 3
+        }
+      ],
+      "complete": true,
+      "needsVisualReading": []
+    },
+    {
+      "source": "docs/Smeta-avtopoliv-56.pdf",
+      "sha256": "570d050e656563cad599ead0413476c13de2bcab8e3d8d4ee94e7b92498c301f",
+      "pageCount": 3,
+      "batches": [
+        {
+          "firstPage": 1,
+          "lastPage": 3
+        }
+      ],
+      "complete": true,
+      "needsVisualReading": []
+    },
+    {
+      "source": "docs/Smeta-avtopoliv.pdf",
+      "sha256": "4c0194cfa3b4d05cc4967a70d4c48a57e315372372951f98d8b4aaa01f5d5247",
+      "pageCount": 3,
+      "batches": [
+        {
+          "firstPage": 1,
+          "lastPage": 3
+        }
+      ],
+      "complete": true,
+      "needsVisualReading": []
+    }
+  ]
+}

@@ -1,0 +1,5996 @@
+{
+  "scope": "Area/shape -> head counts, lines, equipment selectors, and full labor total. No intermediate observed values used as function arguments. Main pipe length, water outlets and full material generation remain unresolved.",
+  "validation": "Candidate rules reconstructed from the same archive. Not independent holdout validation.",
+  "summary": {
+    "documents": 56,
+    "checks": 504,
+    "matched": 504,
+    "mismatches": 0
+  },
+  "results": [
+    {
+      "id": "Smeta-avtopoliv-2",
+      "checks": [
+        {
+          "rule": "area.rotors",
+          "predicted": 6,
+          "observed": 6,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-2.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.mp",
+          "predicted": 10,
+          "observed": 10,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-2.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.staticNozzles",
+          "predicted": 0,
+          "observed": 0,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-2.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.largeDiameter",
+          "predicted": false,
+          "observed": false,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-2.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.totalLines",
+          "predicted": 2,
+          "observed": 2,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-2.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.tank",
+          "predicted": [
+            {
+              "name": "Емкость S 1000 литров Polimer group",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Емкость S 1000 литров Polimer group",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-2.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.pump",
+          "predicted": [
+            {
+              "name": "Насос Espa ASPRI 25 4 M",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Насос Espa ASPRI 25 4 M",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-2.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.controller",
+          "predicted": [
+            {
+              "name": "Пульт управления X2-401-E наружный/внутренний (HUNTER) ready Wi-Fi (4 зон)",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Пульт управления X2-401-E наружный/внутренний (HUNTER) ready Wi-Fi (4 зон)",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-2.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.laborTotal",
+          "predicted": 111500,
+          "observed": 111500,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-2.pdf",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "id": "Smeta-avtopoliv-3",
+      "checks": [
+        {
+          "rule": "area.rotors",
+          "predicted": 6,
+          "observed": 6,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-3.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.mp",
+          "predicted": 10,
+          "observed": 10,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-3.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.staticNozzles",
+          "predicted": 0,
+          "observed": 0,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-3.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.largeDiameter",
+          "predicted": false,
+          "observed": false,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-3.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.totalLines",
+          "predicted": 3,
+          "observed": 3,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-3.pdf",
+          "page": 3
+        },
+        {
+          "rule": "area.tank",
+          "predicted": [
+            {
+              "name": "Емкость S 1000 литров Polimer group",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Емкость S 1000 литров Polimer group",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-3.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.pump",
+          "predicted": [
+            {
+              "name": "Насос Espa ASPRI 25 4 M",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Насос Espa ASPRI 25 4 M",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-3.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.controller",
+          "predicted": [
+            {
+              "name": "Пульт управления X2-401-E наружный/внутренний (HUNTER) ready Wi-Fi (4 зон)",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Пульт управления X2-401-E наружный/внутренний (HUNTER) ready Wi-Fi (4 зон)",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-3.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.laborTotal",
+          "predicted": 136500,
+          "observed": 136500,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-3.pdf",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "id": "Smeta-avtopoliv-4",
+      "checks": [
+        {
+          "rule": "area.rotors",
+          "predicted": 6,
+          "observed": 6,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-4.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.mp",
+          "predicted": 10,
+          "observed": 10,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-4.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.staticNozzles",
+          "predicted": 9,
+          "observed": 9,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-4.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.largeDiameter",
+          "predicted": false,
+          "observed": false,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-4.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.totalLines",
+          "predicted": 4,
+          "observed": 4,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-4.pdf",
+          "page": 3
+        },
+        {
+          "rule": "area.tank",
+          "predicted": [
+            {
+              "name": "Емкость R 2000 литров Polimer group",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Емкость R 2000 литров Polimer group",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-4.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.pump",
+          "predicted": [
+            {
+              "name": "Насос Espa ASPRI 25 4 M",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Насос Espa ASPRI 25 4 M",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-4.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.controller",
+          "predicted": [
+            {
+              "name": "Пульт управления X2-401-E наружный/внутренний (HUNTER) ready Wi-Fi (4 зон)",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Пульт управления X2-401-E наружный/внутренний (HUNTER) ready Wi-Fi (4 зон)",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-4.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.laborTotal",
+          "predicted": 178500,
+          "observed": 178500,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-4.pdf",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "id": "Smeta-avtopoliv-5",
+      "checks": [
+        {
+          "rule": "area.rotors",
+          "predicted": 6,
+          "observed": 6,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-5.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.mp",
+          "predicted": 10,
+          "observed": 10,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-5.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.staticNozzles",
+          "predicted": 0,
+          "observed": 0,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-5.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.largeDiameter",
+          "predicted": false,
+          "observed": false,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-5.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.totalLines",
+          "predicted": 3,
+          "observed": 3,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-5.pdf",
+          "page": 3
+        },
+        {
+          "rule": "area.tank",
+          "predicted": [
+            {
+              "name": "Емкость S 1000 литров Polimer group",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Емкость S 1000 литров Polimer group",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-5.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.pump",
+          "predicted": [
+            {
+              "name": "Насос Espa ASPRI 25 4 M",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Насос Espa ASPRI 25 4 M",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-5.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.controller",
+          "predicted": [
+            {
+              "name": "Пульт управления X2-401-E наружный/внутренний (HUNTER) ready Wi-Fi (4 зон)",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Пульт управления X2-401-E наружный/внутренний (HUNTER) ready Wi-Fi (4 зон)",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-5.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.laborTotal",
+          "predicted": 147500,
+          "observed": 147500,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-5.pdf",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "id": "Smeta-avtopoliv-6",
+      "checks": [
+        {
+          "rule": "area.rotors",
+          "predicted": 0,
+          "observed": 0,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-6.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.mp",
+          "predicted": 10,
+          "observed": 10,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-6.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.staticNozzles",
+          "predicted": 0,
+          "observed": 0,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-6.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.largeDiameter",
+          "predicted": false,
+          "observed": false,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-6.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.totalLines",
+          "predicted": 1,
+          "observed": 1,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-6.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.tank",
+          "predicted": [
+            {
+              "name": "Емкость S 1000 литров Polimer group",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Емкость S 1000 литров Polimer group",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-6.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.pump",
+          "predicted": [
+            {
+              "name": "Насос Espa ASPRI 25 4 M",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Насос Espa ASPRI 25 4 M",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-6.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.controller",
+          "predicted": [
+            {
+              "name": "Пульт управления X2-401-E наружный/внутренний (HUNTER) ready Wi-Fi (4 зон)",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Пульт управления X2-401-E наружный/внутренний (HUNTER) ready Wi-Fi (4 зон)",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-6.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.laborTotal",
+          "predicted": 76500,
+          "observed": 76500,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-6.pdf",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "id": "Smeta-avtopoliv-7",
+      "checks": [
+        {
+          "rule": "area.rotors",
+          "predicted": 32,
+          "observed": 32,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-7.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.mp",
+          "predicted": 28,
+          "observed": 28,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-7.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.staticNozzles",
+          "predicted": 24,
+          "observed": 24,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-7.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.largeDiameter",
+          "predicted": true,
+          "observed": true,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-7.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.totalLines",
+          "predicted": 9,
+          "observed": 9,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-7.pdf",
+          "page": 3
+        },
+        {
+          "rule": "area.tank",
+          "predicted": [
+            {
+              "name": "Емкость R 2000 литров Polimer group",
+              "quantity": 2
+            }
+          ],
+          "observed": [
+            {
+              "name": "Емкость R 2000 литров Polimer group",
+              "quantity": 2
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-7.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.pump",
+          "predicted": [
+            {
+              "name": "Насос Espa ASPRI 35 4 M",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Насос Espa ASPRI 35 4 M",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-7.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.controller",
+          "predicted": [
+            {
+              "name": "Пульт управления X2-1401-E наружный/внутренний (HUNTER) ready Wi-Fi (14 зон)",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Пульт управления X2-1401-E наружный/внутренний (HUNTER) ready Wi-Fi (14 зон)",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-7.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.laborTotal",
+          "predicted": 406500,
+          "observed": 406500,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-7.pdf",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "id": "Smeta-avtopoliv-8",
+      "checks": [
+        {
+          "rule": "area.rotors",
+          "predicted": 72,
+          "observed": 72,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-8.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.mp",
+          "predicted": 70,
+          "observed": 70,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-8.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.staticNozzles",
+          "predicted": 60,
+          "observed": 60,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-8.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.largeDiameter",
+          "predicted": true,
+          "observed": true,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-8.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.totalLines",
+          "predicted": 20,
+          "observed": 20,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-8.pdf",
+          "page": 3
+        },
+        {
+          "rule": "area.tank",
+          "predicted": [
+            {
+              "name": "Емкость R 2000 литров Polimer group",
+              "quantity": 3
+            }
+          ],
+          "observed": [
+            {
+              "name": "Емкость R 2000 литров Polimer group",
+              "quantity": 3
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-8.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.pump",
+          "predicted": [
+            {
+              "name": "Насос Espa ASPRI 35 5 M",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Насос Espa ASPRI 35 5 M",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-8.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.controller",
+          "predicted": [
+            {
+              "name": "Пульт управления X2-1401-E наружный/внутренний (HUNTER) ready Wi-Fi (14 зон)",
+              "quantity": 2
+            }
+          ],
+          "observed": [
+            {
+              "name": "Пульт управления X2-1401-E наружный/внутренний (HUNTER) ready Wi-Fi (14 зон)",
+              "quantity": 2
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-8.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.laborTotal",
+          "predicted": 757500,
+          "observed": 757500,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-8.pdf",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "id": "Smeta-avtopoliv-9",
+      "checks": [
+        {
+          "rule": "area.rotors",
+          "predicted": 72,
+          "observed": 72,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-9.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.mp",
+          "predicted": 70,
+          "observed": 70,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-9.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.staticNozzles",
+          "predicted": 60,
+          "observed": 60,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-9.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.largeDiameter",
+          "predicted": true,
+          "observed": true,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-9.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.totalLines",
+          "predicted": 20,
+          "observed": 20,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-9.pdf",
+          "page": 3
+        },
+        {
+          "rule": "area.tank",
+          "predicted": [
+            {
+              "name": "Емкость R 2000 литров Polimer group",
+              "quantity": 3
+            }
+          ],
+          "observed": [
+            {
+              "name": "Емкость R 2000 литров Polimer group",
+              "quantity": 3
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-9.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.pump",
+          "predicted": [
+            {
+              "name": "Насос Espa ASPRI 35 5 M",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Насос Espa ASPRI 35 5 M",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-9.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.controller",
+          "predicted": [
+            {
+              "name": "Пульт управления X2-1401-E наружный/внутренний (HUNTER) ready Wi-Fi (14 зон)",
+              "quantity": 2
+            }
+          ],
+          "observed": [
+            {
+              "name": "Пульт управления X2-1401-E наружный/внутренний (HUNTER) ready Wi-Fi (14 зон)",
+              "quantity": 2
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-9.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.laborTotal",
+          "predicted": 757500,
+          "observed": 757500,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-9.pdf",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "id": "Smeta-avtopoliv-10",
+      "checks": [
+        {
+          "rule": "area.rotors",
+          "predicted": 12,
+          "observed": 12,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-10.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.mp",
+          "predicted": 20,
+          "observed": 20,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-10.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.staticNozzles",
+          "predicted": 9,
+          "observed": 9,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-10.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.largeDiameter",
+          "predicted": false,
+          "observed": false,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-10.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.totalLines",
+          "predicted": 6,
+          "observed": 6,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-10.pdf",
+          "page": 3
+        },
+        {
+          "rule": "area.tank",
+          "predicted": [
+            {
+              "name": "Емкость R 2000 литров Polimer group",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Емкость R 2000 литров Polimer group",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-10.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.pump",
+          "predicted": [
+            {
+              "name": "Насос Espa ASPRI 25 5 M",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Насос Espa ASPRI 25 5 M",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-10.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.controller",
+          "predicted": [
+            {
+              "name": "Пульт управления X2-601-E наружный/внутренний (HUNTER) ready Wi-Fi (6 зон)",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Пульт управления X2-601-E наружный/внутренний (HUNTER) ready Wi-Fi (6 зон)",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-10.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.laborTotal",
+          "predicted": 259500,
+          "observed": 259500,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-10.pdf",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "id": "Smeta-avtopoliv-11",
+      "checks": [
+        {
+          "rule": "area.rotors",
+          "predicted": 18,
+          "observed": 18,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-11.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.mp",
+          "predicted": 20,
+          "observed": 20,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-11.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.staticNozzles",
+          "predicted": 9,
+          "observed": 9,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-11.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.largeDiameter",
+          "predicted": false,
+          "observed": false,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-11.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.totalLines",
+          "predicted": 7,
+          "observed": 7,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-11.pdf",
+          "page": 3
+        },
+        {
+          "rule": "area.tank",
+          "predicted": [
+            {
+              "name": "Емкость R 2000 литров Polimer group",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Емкость R 2000 литров Polimer group",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-11.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.pump",
+          "predicted": [
+            {
+              "name": "Насос Espa ASPRI 35 4 M",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Насос Espa ASPRI 35 4 M",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-11.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.controller",
+          "predicted": [
+            {
+              "name": "Пульт управления X2-801-E наружный/внутренний (HUNTER) ready Wi-Fi (8 зон)",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Пульт управления X2-801-E наружный/внутренний (HUNTER) ready Wi-Fi (8 зон)",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-11.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.laborTotal",
+          "predicted": 321500,
+          "observed": 321500,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-11.pdf",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "id": "Smeta-avtopoliv-12",
+      "checks": [
+        {
+          "rule": "area.rotors",
+          "predicted": 12,
+          "observed": 12,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-12.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.mp",
+          "predicted": 20,
+          "observed": 20,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-12.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.staticNozzles",
+          "predicted": 9,
+          "observed": 9,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-12.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.largeDiameter",
+          "predicted": false,
+          "observed": false,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-12.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.totalLines",
+          "predicted": 6,
+          "observed": 6,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-12.pdf",
+          "page": 3
+        },
+        {
+          "rule": "area.tank",
+          "predicted": [
+            {
+              "name": "Емкость R 2000 литров Polimer group",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Емкость R 2000 литров Polimer group",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-12.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.pump",
+          "predicted": [
+            {
+              "name": "Насос Espa ASPRI 25 5 M",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Насос Espa ASPRI 25 5 M",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-12.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.controller",
+          "predicted": [
+            {
+              "name": "Пульт управления X2-601-E наружный/внутренний (HUNTER) ready Wi-Fi (6 зон)",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Пульт управления X2-601-E наружный/внутренний (HUNTER) ready Wi-Fi (6 зон)",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-12.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.laborTotal",
+          "predicted": 268500,
+          "observed": 268500,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-12.pdf",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "id": "Smeta-avtopoliv-13",
+      "checks": [
+        {
+          "rule": "area.rotors",
+          "predicted": 18,
+          "observed": 18,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-13.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.mp",
+          "predicted": 20,
+          "observed": 20,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-13.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.staticNozzles",
+          "predicted": 18,
+          "observed": 18,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-13.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.largeDiameter",
+          "predicted": false,
+          "observed": false,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-13.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.totalLines",
+          "predicted": 8,
+          "observed": 8,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-13.pdf",
+          "page": 3
+        },
+        {
+          "rule": "area.tank",
+          "predicted": [
+            {
+              "name": "Емкость R 2000 литров Polimer group",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Емкость R 2000 литров Polimer group",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-13.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.pump",
+          "predicted": [
+            {
+              "name": "Насос Espa ASPRI 35 4 M",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Насос Espa ASPRI 35 4 M",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-13.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.controller",
+          "predicted": [
+            {
+              "name": "Пульт управления X2-801-E наружный/внутренний (HUNTER) ready Wi-Fi (8 зон)",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Пульт управления X2-801-E наружный/внутренний (HUNTER) ready Wi-Fi (8 зон)",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-13.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.laborTotal",
+          "predicted": 353500,
+          "observed": 353500,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-13.pdf",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "id": "Smeta-avtopoliv-14",
+      "checks": [
+        {
+          "rule": "area.rotors",
+          "predicted": 32,
+          "observed": 32,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-14.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.mp",
+          "predicted": 28,
+          "observed": 28,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-14.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.staticNozzles",
+          "predicted": 24,
+          "observed": 24,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-14.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.largeDiameter",
+          "predicted": true,
+          "observed": true,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-14.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.totalLines",
+          "predicted": 9,
+          "observed": 9,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-14.pdf",
+          "page": 3
+        },
+        {
+          "rule": "area.tank",
+          "predicted": [
+            {
+              "name": "Емкость R 2000 литров Polimer group",
+              "quantity": 2
+            }
+          ],
+          "observed": [
+            {
+              "name": "Емкость R 2000 литров Polimer group",
+              "quantity": 2
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-14.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.pump",
+          "predicted": [
+            {
+              "name": "Насос Espa ASPRI 35 4 M",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Насос Espa ASPRI 35 4 M",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-14.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.controller",
+          "predicted": [
+            {
+              "name": "Пульт управления X2-1401-E наружный/внутренний (HUNTER) ready Wi-Fi (14 зон)",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Пульт управления X2-1401-E наружный/внутренний (HUNTER) ready Wi-Fi (14 зон)",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-14.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.laborTotal",
+          "predicted": 399500,
+          "observed": 399500,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-14.pdf",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "id": "Smeta-avtopoliv-15",
+      "checks": [
+        {
+          "rule": "area.rotors",
+          "predicted": 24,
+          "observed": 24,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-15.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.mp",
+          "predicted": 28,
+          "observed": 28,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-15.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.staticNozzles",
+          "predicted": 24,
+          "observed": 24,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-15.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.largeDiameter",
+          "predicted": true,
+          "observed": true,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-15.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.totalLines",
+          "predicted": 8,
+          "observed": 8,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-15.pdf",
+          "page": 3
+        },
+        {
+          "rule": "area.tank",
+          "predicted": [
+            {
+              "name": "Емкость R 2000 литров Polimer group",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Емкость R 2000 литров Polimer group",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-15.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.pump",
+          "predicted": [
+            {
+              "name": "Насос Espa ASPRI 35 4 M",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Насос Espa ASPRI 35 4 M",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-15.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.controller",
+          "predicted": [
+            {
+              "name": "Пульт управления X2-801-E наружный/внутренний (HUNTER) ready Wi-Fi (8 зон)",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Пульт управления X2-801-E наружный/внутренний (HUNTER) ready Wi-Fi (8 зон)",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-15.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.laborTotal",
+          "predicted": 360500,
+          "observed": 360500,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-15.pdf",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "id": "Smeta-avtopoliv-16",
+      "checks": [
+        {
+          "rule": "area.rotors",
+          "predicted": 24,
+          "observed": 24,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-16.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.mp",
+          "predicted": 28,
+          "observed": 28,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-16.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.staticNozzles",
+          "predicted": 24,
+          "observed": 24,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-16.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.largeDiameter",
+          "predicted": true,
+          "observed": true,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-16.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.totalLines",
+          "predicted": 8,
+          "observed": 8,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-16.pdf",
+          "page": 3
+        },
+        {
+          "rule": "area.tank",
+          "predicted": [
+            {
+              "name": "Емкость R 2000 литров Polimer group",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Емкость R 2000 литров Polimer group",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-16.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.pump",
+          "predicted": [
+            {
+              "name": "Насос Espa ASPRI 35 4 M",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Насос Espa ASPRI 35 4 M",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-16.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.controller",
+          "predicted": [
+            {
+              "name": "Пульт управления X2-801-E наружный/внутренний (HUNTER) ready Wi-Fi (8 зон)",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Пульт управления X2-801-E наружный/внутренний (HUNTER) ready Wi-Fi (8 зон)",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-16.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.laborTotal",
+          "predicted": 367500,
+          "observed": 367500,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-16.pdf",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "id": "Smeta-avtopoliv-17",
+      "checks": [
+        {
+          "rule": "area.rotors",
+          "predicted": 40,
+          "observed": 40,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-17.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.mp",
+          "predicted": 42,
+          "observed": 42,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-17.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.staticNozzles",
+          "predicted": 36,
+          "observed": 36,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-17.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.largeDiameter",
+          "predicted": true,
+          "observed": true,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-17.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.totalLines",
+          "predicted": 12,
+          "observed": 12,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-17.pdf",
+          "page": 3
+        },
+        {
+          "rule": "area.tank",
+          "predicted": [
+            {
+              "name": "Емкость R 2000 литров Polimer group",
+              "quantity": 2
+            }
+          ],
+          "observed": [
+            {
+              "name": "Емкость R 2000 литров Polimer group",
+              "quantity": 2
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-17.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.pump",
+          "predicted": [
+            {
+              "name": "Насос Espa ASPRI 35 4 M",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Насос Espa ASPRI 35 4 M",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-17.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.controller",
+          "predicted": [
+            {
+              "name": "Пульт управления X2-1401-E наружный/внутренний (HUNTER) ready Wi-Fi (14 зон)",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Пульт управления X2-1401-E наружный/внутренний (HUNTER) ready Wi-Fi (14 зон)",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-17.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.laborTotal",
+          "predicted": 498500,
+          "observed": 498500,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-17.pdf",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "id": "Smeta-avtopoliv-18",
+      "checks": [
+        {
+          "rule": "area.rotors",
+          "predicted": 48,
+          "observed": 48,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-18.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.mp",
+          "predicted": 42,
+          "observed": 42,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-18.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.staticNozzles",
+          "predicted": 36,
+          "observed": 36,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-18.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.largeDiameter",
+          "predicted": true,
+          "observed": true,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-18.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.totalLines",
+          "predicted": 13,
+          "observed": 13,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-18.pdf",
+          "page": 3
+        },
+        {
+          "rule": "area.tank",
+          "predicted": [
+            {
+              "name": "Емкость R 2000 литров Polimer group",
+              "quantity": 3
+            }
+          ],
+          "observed": [
+            {
+              "name": "Емкость R 2000 литров Polimer group",
+              "quantity": 3
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-18.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.pump",
+          "predicted": [
+            {
+              "name": "Насос Espa ASPRI 35 4 M",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Насос Espa ASPRI 35 4 M",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-18.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.controller",
+          "predicted": [
+            {
+              "name": "Пульт управления X2-1401-E наружный/внутренний (HUNTER) ready Wi-Fi (14 зон)",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Пульт управления X2-1401-E наружный/внутренний (HUNTER) ready Wi-Fi (14 зон)",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-18.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.laborTotal",
+          "predicted": 501500,
+          "observed": 501500,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-18.pdf",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "id": "Smeta-avtopoliv-19",
+      "checks": [
+        {
+          "rule": "area.rotors",
+          "predicted": 32,
+          "observed": 32,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-19.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.mp",
+          "predicted": 28,
+          "observed": 28,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-19.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.staticNozzles",
+          "predicted": 24,
+          "observed": 24,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-19.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.largeDiameter",
+          "predicted": true,
+          "observed": true,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-19.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.totalLines",
+          "predicted": 9,
+          "observed": 9,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-19.pdf",
+          "page": 3
+        },
+        {
+          "rule": "area.tank",
+          "predicted": [
+            {
+              "name": "Емкость R 2000 литров Polimer group",
+              "quantity": 2
+            }
+          ],
+          "observed": [
+            {
+              "name": "Емкость R 2000 литров Polimer group",
+              "quantity": 2
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-19.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.pump",
+          "predicted": [
+            {
+              "name": "Насос Espa ASPRI 35 4 M",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Насос Espa ASPRI 35 4 M",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-19.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.controller",
+          "predicted": [
+            {
+              "name": "Пульт управления X2-1401-E наружный/внутренний (HUNTER) ready Wi-Fi (14 зон)",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Пульт управления X2-1401-E наружный/внутренний (HUNTER) ready Wi-Fi (14 зон)",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-19.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.laborTotal",
+          "predicted": 394500,
+          "observed": 394500,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-19.pdf",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "id": "Smeta-avtopoliv-20",
+      "checks": [
+        {
+          "rule": "area.rotors",
+          "predicted": 40,
+          "observed": 40,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-20.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.mp",
+          "predicted": 42,
+          "observed": 42,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-20.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.staticNozzles",
+          "predicted": 24,
+          "observed": 24,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-20.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.largeDiameter",
+          "predicted": true,
+          "observed": true,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-20.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.totalLines",
+          "predicted": 11,
+          "observed": 11,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-20.pdf",
+          "page": 3
+        },
+        {
+          "rule": "area.tank",
+          "predicted": [
+            {
+              "name": "Емкость R 2000 литров Polimer group",
+              "quantity": 2
+            }
+          ],
+          "observed": [
+            {
+              "name": "Емкость R 2000 литров Polimer group",
+              "quantity": 2
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-20.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.pump",
+          "predicted": [
+            {
+              "name": "Насос Espa ASPRI 35 4 M",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Насос Espa ASPRI 35 4 M",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-20.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.controller",
+          "predicted": [
+            {
+              "name": "Пульт управления X2-1401-E наружный/внутренний (HUNTER) ready Wi-Fi (14 зон)",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Пульт управления X2-1401-E наружный/внутренний (HUNTER) ready Wi-Fi (14 зон)",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-20.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.laborTotal",
+          "predicted": 445500,
+          "observed": 445500,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-20.pdf",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "id": "Smeta-avtopoliv-21",
+      "checks": [
+        {
+          "rule": "area.rotors",
+          "predicted": 32,
+          "observed": 32,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-21.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.mp",
+          "predicted": 42,
+          "observed": 42,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-21.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.staticNozzles",
+          "predicted": 24,
+          "observed": 24,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-21.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.largeDiameter",
+          "predicted": true,
+          "observed": true,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-21.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.totalLines",
+          "predicted": 10,
+          "observed": 10,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-21.pdf",
+          "page": 3
+        },
+        {
+          "rule": "area.tank",
+          "predicted": [
+            {
+              "name": "Емкость R 2000 литров Polimer group",
+              "quantity": 2
+            }
+          ],
+          "observed": [
+            {
+              "name": "Емкость R 2000 литров Polimer group",
+              "quantity": 2
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-21.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.pump",
+          "predicted": [
+            {
+              "name": "Насос Espa ASPRI 35 4 M",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Насос Espa ASPRI 35 4 M",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-21.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.controller",
+          "predicted": [
+            {
+              "name": "Пульт управления X2-1401-E наружный/внутренний (HUNTER) ready Wi-Fi (14 зон)",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Пульт управления X2-1401-E наружный/внутренний (HUNTER) ready Wi-Fi (14 зон)",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-21.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.laborTotal",
+          "predicted": 437500,
+          "observed": 437500,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-21.pdf",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "id": "Smeta-avtopoliv-22",
+      "checks": [
+        {
+          "rule": "area.rotors",
+          "predicted": 40,
+          "observed": 40,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-22.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.mp",
+          "predicted": 42,
+          "observed": 42,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-22.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.staticNozzles",
+          "predicted": 24,
+          "observed": 24,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-22.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.largeDiameter",
+          "predicted": true,
+          "observed": true,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-22.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.totalLines",
+          "predicted": 10,
+          "observed": 10,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-22.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.tank",
+          "predicted": [
+            {
+              "name": "Емкость R 2000 литров Polimer group",
+              "quantity": 2
+            }
+          ],
+          "observed": [
+            {
+              "name": "Емкость R 2000 литров Polimer group",
+              "quantity": 2
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-22.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.pump",
+          "predicted": [
+            {
+              "name": "Насос Espa ASPRI 35 4 M",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Насос Espa ASPRI 35 4 M",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-22.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.controller",
+          "predicted": [
+            {
+              "name": "Пульт управления X2-1401-E наружный/внутренний (HUNTER) ready Wi-Fi (14 зон)",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Пульт управления X2-1401-E наружный/внутренний (HUNTER) ready Wi-Fi (14 зон)",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-22.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.laborTotal",
+          "predicted": 443500,
+          "observed": 443500,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-22.pdf",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "id": "Smeta-avtopoliv-23",
+      "checks": [
+        {
+          "rule": "area.rotors",
+          "predicted": 32,
+          "observed": 32,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-23.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.mp",
+          "predicted": 42,
+          "observed": 42,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-23.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.staticNozzles",
+          "predicted": 24,
+          "observed": 24,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-23.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.largeDiameter",
+          "predicted": true,
+          "observed": true,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-23.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.totalLines",
+          "predicted": 11,
+          "observed": 11,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-23.pdf",
+          "page": 3
+        },
+        {
+          "rule": "area.tank",
+          "predicted": [
+            {
+              "name": "Емкость R 2000 литров Polimer group",
+              "quantity": 2
+            }
+          ],
+          "observed": [
+            {
+              "name": "Емкость R 2000 литров Polimer group",
+              "quantity": 2
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-23.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.pump",
+          "predicted": [
+            {
+              "name": "Насос Espa ASPRI 35 4 M",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Насос Espa ASPRI 35 4 M",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-23.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.controller",
+          "predicted": [
+            {
+              "name": "Пульт управления X2-1401-E наружный/внутренний (HUNTER) ready Wi-Fi (14 зон)",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Пульт управления X2-1401-E наружный/внутренний (HUNTER) ready Wi-Fi (14 зон)",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-23.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.laborTotal",
+          "predicted": 439500,
+          "observed": 439500,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-23.pdf",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "id": "Smeta-avtopoliv-24",
+      "checks": [
+        {
+          "rule": "area.rotors",
+          "predicted": 6,
+          "observed": 6,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-24.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.mp",
+          "predicted": 10,
+          "observed": 10,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-24.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.staticNozzles",
+          "predicted": 0,
+          "observed": 0,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-24.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.largeDiameter",
+          "predicted": false,
+          "observed": false,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-24.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.totalLines",
+          "predicted": 4,
+          "observed": 4,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-24.pdf",
+          "page": 3
+        },
+        {
+          "rule": "area.tank",
+          "predicted": [
+            {
+              "name": "Емкость S 1000 литров Polimer group",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Емкость S 1000 литров Polimer group",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-24.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.pump",
+          "predicted": [
+            {
+              "name": "Насос Espa ASPRI 25 4 M",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Насос Espa ASPRI 25 4 M",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-24.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.controller",
+          "predicted": [
+            {
+              "name": "Пульт управления X2-401-E наружный/внутренний (HUNTER) ready Wi-Fi (4 зон)",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Пульт управления X2-401-E наружный/внутренний (HUNTER) ready Wi-Fi (4 зон)",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-24.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.laborTotal",
+          "predicted": 161500,
+          "observed": 161500,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-24.pdf",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "id": "Smeta-avtopoliv-25",
+      "checks": [
+        {
+          "rule": "area.rotors",
+          "predicted": 6,
+          "observed": 6,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-25.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.mp",
+          "predicted": 10,
+          "observed": 10,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-25.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.staticNozzles",
+          "predicted": 0,
+          "observed": 0,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-25.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.largeDiameter",
+          "predicted": false,
+          "observed": false,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-25.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.totalLines",
+          "predicted": 4,
+          "observed": 4,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-25.pdf",
+          "page": 3
+        },
+        {
+          "rule": "area.tank",
+          "predicted": [
+            {
+              "name": "Емкость S 1000 литров Polimer group",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Емкость S 1000 литров Polimer group",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-25.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.pump",
+          "predicted": [
+            {
+              "name": "Насос Espa ASPRI 25 4 M",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Насос Espa ASPRI 25 4 M",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-25.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.controller",
+          "predicted": [
+            {
+              "name": "Пульт управления X2-401-E наружный/внутренний (HUNTER) ready Wi-Fi (4 зон)",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Пульт управления X2-401-E наружный/внутренний (HUNTER) ready Wi-Fi (4 зон)",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-25.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.laborTotal",
+          "predicted": 161500,
+          "observed": 161500,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-25.pdf",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "id": "Smeta-avtopoliv-26",
+      "checks": [
+        {
+          "rule": "area.rotors",
+          "predicted": 6,
+          "observed": 6,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-26.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.mp",
+          "predicted": 10,
+          "observed": 10,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-26.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.staticNozzles",
+          "predicted": 0,
+          "observed": 0,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-26.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.largeDiameter",
+          "predicted": false,
+          "observed": false,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-26.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.totalLines",
+          "predicted": 3,
+          "observed": 3,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-26.pdf",
+          "page": 3
+        },
+        {
+          "rule": "area.tank",
+          "predicted": [
+            {
+              "name": "Емкость S 1000 литров Polimer group",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Емкость S 1000 литров Polimer group",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-26.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.pump",
+          "predicted": [
+            {
+              "name": "Насос Espa ASPRI 25 4 M",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Насос Espa ASPRI 25 4 M",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-26.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.controller",
+          "predicted": [
+            {
+              "name": "Пульт управления X2-401-E наружный/внутренний (HUNTER) ready Wi-Fi (4 зон)",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Пульт управления X2-401-E наружный/внутренний (HUNTER) ready Wi-Fi (4 зон)",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-26.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.laborTotal",
+          "predicted": 136500,
+          "observed": 136500,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-26.pdf",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "id": "Smeta-avtopoliv-27",
+      "checks": [
+        {
+          "rule": "area.rotors",
+          "predicted": 6,
+          "observed": 6,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-27.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.mp",
+          "predicted": 10,
+          "observed": 10,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-27.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.staticNozzles",
+          "predicted": 0,
+          "observed": 0,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-27.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.largeDiameter",
+          "predicted": false,
+          "observed": false,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-27.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.totalLines",
+          "predicted": 4,
+          "observed": 4,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-27.pdf",
+          "page": 3
+        },
+        {
+          "rule": "area.tank",
+          "predicted": [
+            {
+              "name": "Емкость S 1000 литров Polimer group",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Емкость S 1000 литров Polimer group",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-27.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.pump",
+          "predicted": [
+            {
+              "name": "Насос Espa ASPRI 25 4 M",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Насос Espa ASPRI 25 4 M",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-27.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.controller",
+          "predicted": [
+            {
+              "name": "Пульт управления X2-401-E наружный/внутренний (HUNTER) ready Wi-Fi (4 зон)",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Пульт управления X2-401-E наружный/внутренний (HUNTER) ready Wi-Fi (4 зон)",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-27.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.laborTotal",
+          "predicted": 161500,
+          "observed": 161500,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-27.pdf",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "id": "Smeta-avtopoliv-28",
+      "checks": [
+        {
+          "rule": "area.rotors",
+          "predicted": 6,
+          "observed": 6,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-28.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.mp",
+          "predicted": 10,
+          "observed": 10,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-28.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.staticNozzles",
+          "predicted": 0,
+          "observed": 0,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-28.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.largeDiameter",
+          "predicted": false,
+          "observed": false,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-28.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.totalLines",
+          "predicted": 4,
+          "observed": 4,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-28.pdf",
+          "page": 3
+        },
+        {
+          "rule": "area.tank",
+          "predicted": [
+            {
+              "name": "Емкость S 1000 литров Polimer group",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Емкость S 1000 литров Polimer group",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-28.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.pump",
+          "predicted": [
+            {
+              "name": "Насос Espa ASPRI 25 4 M",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Насос Espa ASPRI 25 4 M",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-28.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.controller",
+          "predicted": [
+            {
+              "name": "Пульт управления X2-401-E наружный/внутренний (HUNTER) ready Wi-Fi (4 зон)",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Пульт управления X2-401-E наружный/внутренний (HUNTER) ready Wi-Fi (4 зон)",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-28.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.laborTotal",
+          "predicted": 161500,
+          "observed": 161500,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-28.pdf",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "id": "Smeta-avtopoliv-29",
+      "checks": [
+        {
+          "rule": "area.rotors",
+          "predicted": 6,
+          "observed": 6,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-29.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.mp",
+          "predicted": 10,
+          "observed": 10,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-29.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.staticNozzles",
+          "predicted": 0,
+          "observed": 0,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-29.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.largeDiameter",
+          "predicted": false,
+          "observed": false,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-29.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.totalLines",
+          "predicted": 3,
+          "observed": 3,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-29.pdf",
+          "page": 3
+        },
+        {
+          "rule": "area.tank",
+          "predicted": [
+            {
+              "name": "Емкость S 1000 литров Polimer group",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Емкость S 1000 литров Polimer group",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-29.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.pump",
+          "predicted": [
+            {
+              "name": "Насос Espa ASPRI 25 4 M",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Насос Espa ASPRI 25 4 M",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-29.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.controller",
+          "predicted": [
+            {
+              "name": "Пульт управления X2-401-E наружный/внутренний (HUNTER) ready Wi-Fi (4 зон)",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Пульт управления X2-401-E наружный/внутренний (HUNTER) ready Wi-Fi (4 зон)",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-29.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.laborTotal",
+          "predicted": 136500,
+          "observed": 136500,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-29.pdf",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "id": "Smeta-avtopoliv-30",
+      "checks": [
+        {
+          "rule": "area.rotors",
+          "predicted": 6,
+          "observed": 6,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-30.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.mp",
+          "predicted": 10,
+          "observed": 10,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-30.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.staticNozzles",
+          "predicted": 0,
+          "observed": 0,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-30.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.largeDiameter",
+          "predicted": false,
+          "observed": false,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-30.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.totalLines",
+          "predicted": 4,
+          "observed": 4,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-30.pdf",
+          "page": 3
+        },
+        {
+          "rule": "area.tank",
+          "predicted": [
+            {
+              "name": "Емкость S 1000 литров Polimer group",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Емкость S 1000 литров Polimer group",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-30.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.pump",
+          "predicted": [
+            {
+              "name": "Насос Espa ASPRI 25 4 M",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Насос Espa ASPRI 25 4 M",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-30.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.controller",
+          "predicted": [
+            {
+              "name": "Пульт управления X2-401-E наружный/внутренний (HUNTER) ready Wi-Fi (4 зон)",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Пульт управления X2-401-E наружный/внутренний (HUNTER) ready Wi-Fi (4 зон)",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-30.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.laborTotal",
+          "predicted": 161500,
+          "observed": 161500,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-30.pdf",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "id": "Smeta-avtopoliv-31",
+      "checks": [
+        {
+          "rule": "area.rotors",
+          "predicted": 6,
+          "observed": 6,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-31.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.mp",
+          "predicted": 10,
+          "observed": 10,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-31.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.staticNozzles",
+          "predicted": 0,
+          "observed": 0,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-31.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.largeDiameter",
+          "predicted": false,
+          "observed": false,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-31.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.totalLines",
+          "predicted": 6,
+          "observed": 6,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-31.pdf",
+          "page": 3
+        },
+        {
+          "rule": "area.tank",
+          "predicted": [
+            {
+              "name": "Емкость S 1000 литров Polimer group",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Емкость S 1000 литров Polimer group",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-31.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.pump",
+          "predicted": [
+            {
+              "name": "Насос Espa ASPRI 25 4 M",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Насос Espa ASPRI 25 4 M",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-31.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.controller",
+          "predicted": [
+            {
+              "name": "Пульт управления X2-601-E наружный/внутренний (HUNTER) ready Wi-Fi (6 зон)",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Пульт управления X2-601-E наружный/внутренний (HUNTER) ready Wi-Fi (6 зон)",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-31.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.laborTotal",
+          "predicted": 208500,
+          "observed": 208500,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-31.pdf",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "id": "Smeta-avtopoliv-32",
+      "checks": [
+        {
+          "rule": "area.rotors",
+          "predicted": 6,
+          "observed": 6,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-32.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.mp",
+          "predicted": 10,
+          "observed": 10,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-32.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.staticNozzles",
+          "predicted": 0,
+          "observed": 0,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-32.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.largeDiameter",
+          "predicted": false,
+          "observed": false,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-32.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.totalLines",
+          "predicted": 5,
+          "observed": 5,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-32.pdf",
+          "page": 3
+        },
+        {
+          "rule": "area.tank",
+          "predicted": [
+            {
+              "name": "Емкость S 1000 литров Polimer group",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Емкость S 1000 литров Polimer group",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-32.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.pump",
+          "predicted": [
+            {
+              "name": "Насос Espa ASPRI 25 4 M",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Насос Espa ASPRI 25 4 M",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-32.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.controller",
+          "predicted": [
+            {
+              "name": "Пульт управления X2-601-E наружный/внутренний (HUNTER) ready Wi-Fi (6 зон)",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Пульт управления X2-601-E наружный/внутренний (HUNTER) ready Wi-Fi (6 зон)",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-32.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.laborTotal",
+          "predicted": 183500,
+          "observed": 183500,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-32.pdf",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "id": "Smeta-avtopoliv-33",
+      "checks": [
+        {
+          "rule": "area.rotors",
+          "predicted": 6,
+          "observed": 6,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-33.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.mp",
+          "predicted": 10,
+          "observed": 10,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-33.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.staticNozzles",
+          "predicted": 0,
+          "observed": 0,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-33.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.largeDiameter",
+          "predicted": false,
+          "observed": false,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-33.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.totalLines",
+          "predicted": 5,
+          "observed": 5,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-33.pdf",
+          "page": 3
+        },
+        {
+          "rule": "area.tank",
+          "predicted": [
+            {
+              "name": "Емкость S 1000 литров Polimer group",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Емкость S 1000 литров Polimer group",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-33.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.pump",
+          "predicted": [
+            {
+              "name": "Насос Espa ASPRI 25 4 M",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Насос Espa ASPRI 25 4 M",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-33.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.controller",
+          "predicted": [
+            {
+              "name": "Пульт управления X2-601-E наружный/внутренний (HUNTER) ready Wi-Fi (6 зон)",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Пульт управления X2-601-E наружный/внутренний (HUNTER) ready Wi-Fi (6 зон)",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-33.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.laborTotal",
+          "predicted": 183500,
+          "observed": 183500,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-33.pdf",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "id": "Smeta-avtopoliv-34",
+      "checks": [
+        {
+          "rule": "area.rotors",
+          "predicted": 6,
+          "observed": 6,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-34.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.mp",
+          "predicted": 10,
+          "observed": 10,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-34.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.staticNozzles",
+          "predicted": 0,
+          "observed": 0,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-34.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.largeDiameter",
+          "predicted": false,
+          "observed": false,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-34.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.totalLines",
+          "predicted": 5,
+          "observed": 5,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-34.pdf",
+          "page": 3
+        },
+        {
+          "rule": "area.tank",
+          "predicted": [
+            {
+              "name": "Емкость S 1000 литров Polimer group",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Емкость S 1000 литров Polimer group",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-34.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.pump",
+          "predicted": [
+            {
+              "name": "Насос Espa ASPRI 25 4 M",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Насос Espa ASPRI 25 4 M",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-34.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.controller",
+          "predicted": [
+            {
+              "name": "Wi-fi пульт управления Hunter PHC-601-E наруж (6 зон)",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Wi-fi пульт управления Hunter PHC-601-E наруж (6 зон)",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-34.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.laborTotal",
+          "predicted": 183500,
+          "observed": 183500,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-34.pdf",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "id": "Smeta-avtopoliv-35",
+      "checks": [
+        {
+          "rule": "area.rotors",
+          "predicted": 6,
+          "observed": 6,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-35.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.mp",
+          "predicted": 10,
+          "observed": 10,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-35.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.staticNozzles",
+          "predicted": 0,
+          "observed": 0,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-35.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.largeDiameter",
+          "predicted": false,
+          "observed": false,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-35.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.totalLines",
+          "predicted": 5,
+          "observed": 5,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-35.pdf",
+          "page": 3
+        },
+        {
+          "rule": "area.tank",
+          "predicted": [
+            {
+              "name": "Емкость S 1000 литров Polimer group",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Емкость S 1000 литров Polimer group",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-35.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.pump",
+          "predicted": [
+            {
+              "name": "Насос Espa ASPRI 25 4 M",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Насос Espa ASPRI 25 4 M",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-35.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.controller",
+          "predicted": [
+            {
+              "name": "Пульт управления Hunter (беспроводной на батарейках 9V) Node-100 (1 зон)",
+              "quantity": 1
+            },
+            {
+              "name": "Пульт управления Hunter (беспроводной на батарейках 9V) Node-400 (4 зон)",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Пульт управления Hunter (беспроводной на батарейках 9V) Node-100 (1 зон)",
+              "quantity": 1
+            },
+            {
+              "name": "Пульт управления Hunter (беспроводной на батарейках 9V) Node-400 (4 зон)",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-35.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.laborTotal",
+          "predicted": 183500,
+          "observed": 183500,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-35.pdf",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "id": "Smeta-avtopoliv-36",
+      "checks": [
+        {
+          "rule": "area.rotors",
+          "predicted": 6,
+          "observed": 6,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-36.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.mp",
+          "predicted": 10,
+          "observed": 10,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-36.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.staticNozzles",
+          "predicted": 0,
+          "observed": 0,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-36.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.largeDiameter",
+          "predicted": false,
+          "observed": false,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-36.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.totalLines",
+          "predicted": 5,
+          "observed": 5,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-36.pdf",
+          "page": 3
+        },
+        {
+          "rule": "area.tank",
+          "predicted": [
+            {
+              "name": "Емкость S 1000 литров Polimer group",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Емкость S 1000 литров Polimer group",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-36.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.pump",
+          "predicted": [
+            {
+              "name": "Насос Espa ASPRI 25 4 M",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Насос Espa ASPRI 25 4 M",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-36.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.controller",
+          "predicted": [
+            {
+              "name": "Пульт управления Hunter (беспроводной на батарейках 9V) Node-100 (1 зон)",
+              "quantity": 1
+            },
+            {
+              "name": "Пульт управления Hunter (беспроводной на батарейках 9V) Node-400 (4 зон)",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Пульт управления Hunter (беспроводной на батарейках 9V) Node-100 (1 зон)",
+              "quantity": 1
+            },
+            {
+              "name": "Пульт управления Hunter (беспроводной на батарейках 9V) Node-400 (4 зон)",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-36.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.laborTotal",
+          "predicted": 183500,
+          "observed": 183500,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-36.pdf",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "id": "Smeta-avtopoliv-37",
+      "checks": [
+        {
+          "rule": "area.rotors",
+          "predicted": 6,
+          "observed": 6,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-37.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.mp",
+          "predicted": 10,
+          "observed": 10,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-37.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.staticNozzles",
+          "predicted": 0,
+          "observed": 0,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-37.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.largeDiameter",
+          "predicted": false,
+          "observed": false,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-37.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.totalLines",
+          "predicted": 6,
+          "observed": 6,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-37.pdf",
+          "page": 3
+        },
+        {
+          "rule": "area.tank",
+          "predicted": [
+            {
+              "name": "Емкость S 1000 литров Polimer group",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Емкость S 1000 литров Polimer group",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-37.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.pump",
+          "predicted": [
+            {
+              "name": "Насос Espa ASPRI 25 4 M",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Насос Espa ASPRI 25 4 M",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-37.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.controller",
+          "predicted": [
+            {
+              "name": "Пульт управления Hunter (беспроводной на батарейках 9V) Node-600 (6 зон)",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Пульт управления Hunter (беспроводной на батарейках 9V) Node-600 (6 зон)",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-37.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.laborTotal",
+          "predicted": 208500,
+          "observed": 208500,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-37.pdf",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "id": "Smeta-avtopoliv-38",
+      "checks": [
+        {
+          "rule": "area.rotors",
+          "predicted": 6,
+          "observed": 6,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-38.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.mp",
+          "predicted": 10,
+          "observed": 10,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-38.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.staticNozzles",
+          "predicted": 0,
+          "observed": 0,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-38.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.largeDiameter",
+          "predicted": false,
+          "observed": false,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-38.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.totalLines",
+          "predicted": 4,
+          "observed": 4,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-38.pdf",
+          "page": 3
+        },
+        {
+          "rule": "area.tank",
+          "predicted": [
+            {
+              "name": "Емкость S 1000 литров Polimer group",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Емкость S 1000 литров Polimer group",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-38.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.pump",
+          "predicted": [
+            {
+              "name": "Насос Espa ASPRI 25 4 M",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Насос Espa ASPRI 25 4 M",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-38.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.controller",
+          "predicted": [
+            {
+              "name": "Пульт управления Hunter (беспроводной на батарейках 9V) Node-400 (4 зон)",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Пульт управления Hunter (беспроводной на батарейках 9V) Node-400 (4 зон)",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-38.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.laborTotal",
+          "predicted": 161500,
+          "observed": 161500,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-38.pdf",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "id": "Smeta-avtopoliv-39",
+      "checks": [
+        {
+          "rule": "area.rotors",
+          "predicted": 6,
+          "observed": 6,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-39.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.mp",
+          "predicted": 10,
+          "observed": 10,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-39.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.staticNozzles",
+          "predicted": 0,
+          "observed": 0,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-39.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.largeDiameter",
+          "predicted": false,
+          "observed": false,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-39.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.totalLines",
+          "predicted": 3,
+          "observed": 3,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-39.pdf",
+          "page": 3
+        },
+        {
+          "rule": "area.tank",
+          "predicted": [
+            {
+              "name": "Емкость S 1000 литров Polimer group",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Емкость S 1000 литров Polimer group",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-39.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.pump",
+          "predicted": [
+            {
+              "name": "Насос Espa ASPRI 25 4 M",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Насос Espa ASPRI 25 4 M",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-39.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.controller",
+          "predicted": [
+            {
+              "name": "Пульт управления Hunter (беспроводной на батарейках 9V) Node-100 (1 зон)",
+              "quantity": 1
+            },
+            {
+              "name": "Пульт управления Hunter (беспроводной на батарейках 9V) Node-200 (2 зон)",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Пульт управления Hunter (беспроводной на батарейках 9V) Node-100 (1 зон)",
+              "quantity": 1
+            },
+            {
+              "name": "Пульт управления Hunter (беспроводной на батарейках 9V) Node-200 (2 зон)",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-39.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.laborTotal",
+          "predicted": 136500,
+          "observed": 136500,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-39.pdf",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "id": "Smeta-avtopoliv-40",
+      "checks": [
+        {
+          "rule": "area.rotors",
+          "predicted": 6,
+          "observed": 6,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-40.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.mp",
+          "predicted": 10,
+          "observed": 10,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-40.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.staticNozzles",
+          "predicted": 0,
+          "observed": 0,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-40.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.largeDiameter",
+          "predicted": false,
+          "observed": false,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-40.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.totalLines",
+          "predicted": 2,
+          "observed": 2,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-40.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.tank",
+          "predicted": [
+            {
+              "name": "Емкость S 1000 литров Polimer group",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Емкость S 1000 литров Polimer group",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-40.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.pump",
+          "predicted": [
+            {
+              "name": "Насос Espa ASPRI 25 4 M",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Насос Espa ASPRI 25 4 M",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-40.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.controller",
+          "predicted": [
+            {
+              "name": "Пульт управления Hunter (беспроводной на батарейках 9V) Node-200 (2 зон)",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Пульт управления Hunter (беспроводной на батарейках 9V) Node-200 (2 зон)",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-40.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.laborTotal",
+          "predicted": 111500,
+          "observed": 111500,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-40.pdf",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "id": "Smeta-avtopoliv-41",
+      "checks": [
+        {
+          "rule": "area.rotors",
+          "predicted": 12,
+          "observed": 12,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-41.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.mp",
+          "predicted": 20,
+          "observed": 20,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-41.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.staticNozzles",
+          "predicted": 9,
+          "observed": 9,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-41.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.largeDiameter",
+          "predicted": false,
+          "observed": false,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-41.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.totalLines",
+          "predicted": 9,
+          "observed": 9,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-41.pdf",
+          "page": 3
+        },
+        {
+          "rule": "area.tank",
+          "predicted": [
+            {
+              "name": "Емкость R 2000 литров Polimer group",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Емкость R 2000 литров Polimer group",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-41.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.pump",
+          "predicted": [
+            {
+              "name": "Насос Espa ASPRI 25 5 M",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Насос Espa ASPRI 25 5 M",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-41.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.controller",
+          "predicted": [
+            {
+              "name": "Пульт управления Hunter (беспроводной на батарейках 9V) Node-400 (4 зон)",
+              "quantity": 1
+            },
+            {
+              "name": "Пульт управления Hunter (беспроводной на батарейках 9V) Node-600 (6 зон)",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Пульт управления Hunter (беспроводной на батарейках 9V) Node-400 (4 зон)",
+              "quantity": 1
+            },
+            {
+              "name": "Пульт управления Hunter (беспроводной на батарейках 9V) Node-600 (6 зон)",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-41.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.laborTotal",
+          "predicted": 343500,
+          "observed": 343500,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-41.pdf",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "id": "Smeta-avtopoliv-42",
+      "checks": [
+        {
+          "rule": "area.rotors",
+          "predicted": 12,
+          "observed": 12,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-42.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.mp",
+          "predicted": 20,
+          "observed": 20,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-42.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.staticNozzles",
+          "predicted": 9,
+          "observed": 9,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-42.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.largeDiameter",
+          "predicted": false,
+          "observed": false,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-42.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.totalLines",
+          "predicted": 9,
+          "observed": 9,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-42.pdf",
+          "page": 3
+        },
+        {
+          "rule": "area.tank",
+          "predicted": [
+            {
+              "name": "Емкость R 2000 литров Polimer group",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Емкость R 2000 литров Polimer group",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-42.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.pump",
+          "predicted": [
+            {
+              "name": "Насос Espa ASPRI 25 5 M",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Насос Espa ASPRI 25 5 M",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-42.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.controller",
+          "predicted": [
+            {
+              "name": "Wi-fi пульт управления Hunter PHC-1201-E наруж (12 зон)",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Wi-fi пульт управления Hunter PHC-1201-E наруж (12 зон)",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-42.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.laborTotal",
+          "predicted": 343500,
+          "observed": 343500,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-42.pdf",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "id": "Smeta-avtopoliv-43",
+      "checks": [
+        {
+          "rule": "area.rotors",
+          "predicted": 12,
+          "observed": 12,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-43.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.mp",
+          "predicted": 20,
+          "observed": 20,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-43.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.staticNozzles",
+          "predicted": 9,
+          "observed": 9,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-43.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.largeDiameter",
+          "predicted": false,
+          "observed": false,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-43.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.totalLines",
+          "predicted": 9,
+          "observed": 9,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-43.pdf",
+          "page": 3
+        },
+        {
+          "rule": "area.tank",
+          "predicted": [
+            {
+              "name": "Емкость R 2000 литров Polimer group",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Емкость R 2000 литров Polimer group",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-43.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.pump",
+          "predicted": [
+            {
+              "name": "Насос Espa ASPRI 25 5 M",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Насос Espa ASPRI 25 5 M",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-43.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.controller",
+          "predicted": [
+            {
+              "name": "Wi-fi пульт управления Hunter PHC-1201-E наруж (12 зон)",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Wi-fi пульт управления Hunter PHC-1201-E наруж (12 зон)",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-43.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.laborTotal",
+          "predicted": 334500,
+          "observed": 334500,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-43.pdf",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "id": "Smeta-avtopoliv-44",
+      "checks": [
+        {
+          "rule": "area.rotors",
+          "predicted": 6,
+          "observed": 6,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-44.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.mp",
+          "predicted": 10,
+          "observed": 10,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-44.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.staticNozzles",
+          "predicted": 0,
+          "observed": 0,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-44.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.largeDiameter",
+          "predicted": false,
+          "observed": false,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-44.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.totalLines",
+          "predicted": 2,
+          "observed": 2,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-44.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.tank",
+          "predicted": [
+            {
+              "name": "Емкость S 1000 литров Polimer group",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Емкость S 1000 литров Polimer group",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-44.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.pump",
+          "predicted": [
+            {
+              "name": "Насос Espa ASPRI 25 4 M",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Насос Espa ASPRI 25 4 M",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-44.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.controller",
+          "predicted": [
+            {
+              "name": "Wi-fi пульт управления Hunter PHC-601-E наруж (6 зон)",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Wi-fi пульт управления Hunter PHC-601-E наруж (6 зон)",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-44.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.laborTotal",
+          "predicted": 111500,
+          "observed": 111500,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-44.pdf",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "id": "Smeta-avtopoliv-45",
+      "checks": [
+        {
+          "rule": "area.rotors",
+          "predicted": 6,
+          "observed": 6,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-45.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.mp",
+          "predicted": 10,
+          "observed": 10,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-45.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.staticNozzles",
+          "predicted": 0,
+          "observed": 0,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-45.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.largeDiameter",
+          "predicted": false,
+          "observed": false,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-45.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.totalLines",
+          "predicted": 2,
+          "observed": 2,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-45.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.tank",
+          "predicted": [
+            {
+              "name": "Емкость S 1000 литров Polimer group",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Емкость S 1000 литров Polimer group",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-45.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.pump",
+          "predicted": [
+            {
+              "name": "Насос Espa ASPRI 25 4 M",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Насос Espa ASPRI 25 4 M",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-45.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.controller",
+          "predicted": [
+            {
+              "name": "Wi-fi пульт управления Hunter PHC-601-E наруж (6 зон)",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Wi-fi пульт управления Hunter PHC-601-E наруж (6 зон)",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-45.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.laborTotal",
+          "predicted": 111500,
+          "observed": 111500,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-45.pdf",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "id": "Smeta-avtopoliv-46",
+      "checks": [
+        {
+          "rule": "area.rotors",
+          "predicted": 6,
+          "observed": 6,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-46.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.mp",
+          "predicted": 10,
+          "observed": 10,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-46.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.staticNozzles",
+          "predicted": 0,
+          "observed": 0,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-46.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.largeDiameter",
+          "predicted": false,
+          "observed": false,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-46.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.totalLines",
+          "predicted": 2,
+          "observed": 2,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-46.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.tank",
+          "predicted": [
+            {
+              "name": "Емкость G 1000 литров Polimer group",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Емкость G 1000 литров Polimer group",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-46.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.pump",
+          "predicted": [
+            {
+              "name": "Насос Espa ASPRI 25 4 M",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Насос Espa ASPRI 25 4 M",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-46.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.controller",
+          "predicted": [
+            {
+              "name": "Wi-fi пульт управления Hunter PHC-601-E наруж (6 зон)",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Wi-fi пульт управления Hunter PHC-601-E наруж (6 зон)",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-46.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.laborTotal",
+          "predicted": 111500,
+          "observed": 111500,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-46.pdf",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "id": "Smeta-avtopoliv-47",
+      "checks": [
+        {
+          "rule": "area.rotors",
+          "predicted": 6,
+          "observed": 6,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-47.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.mp",
+          "predicted": 10,
+          "observed": 10,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-47.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.staticNozzles",
+          "predicted": 0,
+          "observed": 0,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-47.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.largeDiameter",
+          "predicted": false,
+          "observed": false,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-47.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.totalLines",
+          "predicted": 2,
+          "observed": 2,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-47.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.tank",
+          "predicted": [],
+          "observed": [],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-47.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.pump",
+          "predicted": [
+            {
+              "name": "Насос Espa ASPRI 25 4 M",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Насос Espa ASPRI 25 4 M",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-47.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.controller",
+          "predicted": [
+            {
+              "name": "Wi-fi пульт управления Hunter PHC-601-E наруж (6 зон)",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Wi-fi пульт управления Hunter PHC-601-E наруж (6 зон)",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-47.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.laborTotal",
+          "predicted": 103500,
+          "observed": 103500,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-47.pdf",
+          "page": 2
+        }
+      ]
+    },
+    {
+      "id": "Smeta-avtopoliv-48",
+      "checks": [
+        {
+          "rule": "area.rotors",
+          "predicted": 6,
+          "observed": 6,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-48.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.mp",
+          "predicted": 10,
+          "observed": 10,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-48.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.staticNozzles",
+          "predicted": 0,
+          "observed": 0,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-48.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.largeDiameter",
+          "predicted": false,
+          "observed": false,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-48.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.totalLines",
+          "predicted": 2,
+          "observed": 2,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-48.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.tank",
+          "predicted": [
+            {
+              "name": "Емкость S 1000 литров Polimer group",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Емкость S 1000 литров Polimer group",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-48.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.pump",
+          "predicted": [
+            {
+              "name": "Насос Aquario AMH-125-6P",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Насос Aquario AMH-125-6P",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-48.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.controller",
+          "predicted": [
+            {
+              "name": "Wi-fi пульт управления Hunter PHC-601-E наруж (6 зон)",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Wi-fi пульт управления Hunter PHC-601-E наруж (6 зон)",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-48.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.laborTotal",
+          "predicted": 111500,
+          "observed": 111500,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-48.pdf",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "id": "Smeta-avtopoliv-49",
+      "checks": [
+        {
+          "rule": "area.rotors",
+          "predicted": 6,
+          "observed": 6,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-49.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.mp",
+          "predicted": 10,
+          "observed": 10,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-49.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.staticNozzles",
+          "predicted": 0,
+          "observed": 0,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-49.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.largeDiameter",
+          "predicted": false,
+          "observed": false,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-49.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.totalLines",
+          "predicted": 2,
+          "observed": 2,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-49.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.tank",
+          "predicted": [
+            {
+              "name": "Емкость S 1000 литров Polimer group",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Емкость S 1000 литров Polimer group",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-49.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.pump",
+          "predicted": [
+            {
+              "name": "Насос Aquario AMH-125-6P",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Насос Aquario AMH-125-6P",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-49.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.controller",
+          "predicted": [
+            {
+              "name": "Wi-fi пульт управления Hunter PHC-601-E наруж (6 зон)",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Wi-fi пульт управления Hunter PHC-601-E наруж (6 зон)",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-49.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.laborTotal",
+          "predicted": 111500,
+          "observed": 111500,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-49.pdf",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "id": "Smeta-avtopoliv-50",
+      "checks": [
+        {
+          "rule": "area.rotors",
+          "predicted": 6,
+          "observed": 6,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-50.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.mp",
+          "predicted": 10,
+          "observed": 10,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-50.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.staticNozzles",
+          "predicted": 0,
+          "observed": 0,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-50.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.largeDiameter",
+          "predicted": false,
+          "observed": false,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-50.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.totalLines",
+          "predicted": 2,
+          "observed": 2,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-50.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.tank",
+          "predicted": [
+            {
+              "name": "Емкость S 1000 литров Polimer group",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Емкость S 1000 литров Polimer group",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-50.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.pump",
+          "predicted": [],
+          "observed": [],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-50.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.controller",
+          "predicted": [
+            {
+              "name": "Wi-fi пульт управления Hunter PHC-601-E наруж (6 зон)",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Wi-fi пульт управления Hunter PHC-601-E наруж (6 зон)",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-50.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.laborTotal",
+          "predicted": 101500,
+          "observed": 101500,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-50.pdf",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "id": "Smeta-avtopoliv-51",
+      "checks": [
+        {
+          "rule": "area.rotors",
+          "predicted": 6,
+          "observed": 6,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-51.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.mp",
+          "predicted": 10,
+          "observed": 10,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-51.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.staticNozzles",
+          "predicted": 0,
+          "observed": 0,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-51.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.largeDiameter",
+          "predicted": false,
+          "observed": false,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-51.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.totalLines",
+          "predicted": 2,
+          "observed": 2,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-51.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.tank",
+          "predicted": [],
+          "observed": [],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-51.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.pump",
+          "predicted": [],
+          "observed": [],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-51.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.controller",
+          "predicted": [
+            {
+              "name": "Wi-fi пульт управления Hunter PHC-601-E наруж (6 зон)",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Wi-fi пульт управления Hunter PHC-601-E наруж (6 зон)",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-51.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.laborTotal",
+          "predicted": 93500,
+          "observed": 93500,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-51.pdf",
+          "page": 2
+        }
+      ]
+    },
+    {
+      "id": "Smeta-avtopoliv-52",
+      "checks": [
+        {
+          "rule": "area.rotors",
+          "predicted": 0,
+          "observed": 0,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-52.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.mp",
+          "predicted": 20,
+          "observed": 20,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-52.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.staticNozzles",
+          "predicted": 0,
+          "observed": 0,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-52.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.largeDiameter",
+          "predicted": false,
+          "observed": false,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-52.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.totalLines",
+          "predicted": 2,
+          "observed": 2,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-52.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.tank",
+          "predicted": [
+            {
+              "name": "Емкость S 1000 литров Polimer group",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Емкость S 1000 литров Polimer group",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-52.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.pump",
+          "predicted": [
+            {
+              "name": "Насос Espa ASPRI 25 4 M",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Насос Espa ASPRI 25 4 M",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-52.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.controller",
+          "predicted": [
+            {
+              "name": "Wi-fi пульт управления Hunter PHC-601-E наруж (6 зон)",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Wi-fi пульт управления Hunter PHC-601-E наруж (6 зон)",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-52.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.laborTotal",
+          "predicted": 111500,
+          "observed": 111500,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-52.pdf",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "id": "Smeta-avtopoliv-53",
+      "checks": [
+        {
+          "rule": "area.rotors",
+          "predicted": 0,
+          "observed": 0,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-53.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.mp",
+          "predicted": 10,
+          "observed": 10,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-53.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.staticNozzles",
+          "predicted": 9,
+          "observed": 9,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-53.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.largeDiameter",
+          "predicted": false,
+          "observed": false,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-53.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.totalLines",
+          "predicted": 2,
+          "observed": 2,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-53.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.tank",
+          "predicted": [
+            {
+              "name": "Емкость S 1000 литров Polimer group",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Емкость S 1000 литров Polimer group",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-53.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.pump",
+          "predicted": [
+            {
+              "name": "Насос Espa ASPRI 25 4 M",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Насос Espa ASPRI 25 4 M",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-53.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.controller",
+          "predicted": [
+            {
+              "name": "Wi-fi пульт управления Hunter PHC-601-E наруж (6 зон)",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Wi-fi пульт управления Hunter PHC-601-E наруж (6 зон)",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-53.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.laborTotal",
+          "predicted": 111500,
+          "observed": 111500,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-53.pdf",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "id": "Smeta-avtopoliv-54",
+      "checks": [
+        {
+          "rule": "area.rotors",
+          "predicted": 0,
+          "observed": 0,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-54.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.mp",
+          "predicted": 0,
+          "observed": 0,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-54.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.staticNozzles",
+          "predicted": 0,
+          "observed": 0,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-54.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.largeDiameter",
+          "predicted": false,
+          "observed": false,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-54.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.totalLines",
+          "predicted": 1,
+          "observed": 1,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-54.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.tank",
+          "predicted": [
+            {
+              "name": "Емкость S 1000 литров Polimer group",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Емкость S 1000 литров Polimer group",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-54.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.pump",
+          "predicted": [
+            {
+              "name": "Насос Espa ASPRI 25 4 M",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Насос Espa ASPRI 25 4 M",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-54.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.controller",
+          "predicted": [
+            {
+              "name": "Wi-fi пульт управления Hunter PHC-601-E наруж (6 зон)",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Wi-fi пульт управления Hunter PHC-601-E наруж (6 зон)",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-54.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.laborTotal",
+          "predicted": 65000,
+          "observed": 65000,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-54.pdf",
+          "page": 2
+        }
+      ]
+    },
+    {
+      "id": "Smeta-avtopoliv-55",
+      "checks": [
+        {
+          "rule": "area.rotors",
+          "predicted": 12,
+          "observed": 12,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-55.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.mp",
+          "predicted": 20,
+          "observed": 20,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-55.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.staticNozzles",
+          "predicted": 9,
+          "observed": 9,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-55.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.largeDiameter",
+          "predicted": false,
+          "observed": false,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-55.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.totalLines",
+          "predicted": 9,
+          "observed": 9,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-55.pdf",
+          "page": 3
+        },
+        {
+          "rule": "area.tank",
+          "predicted": [
+            {
+              "name": "Емкость R 2000 литров Polimer group",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Емкость R 2000 литров Polimer group",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-55.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.pump",
+          "predicted": [
+            {
+              "name": "Насос Aquario AMH-150-9P",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Насос Aquario AMH-150-9P",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-55.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.controller",
+          "predicted": [
+            {
+              "name": "Wi-fi пульт управления Hunter PHC-1201-E наруж (12 зон)",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Wi-fi пульт управления Hunter PHC-1201-E наруж (12 зон)",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-55.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.laborTotal",
+          "predicted": 343500,
+          "observed": 343500,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-55.pdf",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "id": "Smeta-avtopoliv-56",
+      "checks": [
+        {
+          "rule": "area.rotors",
+          "predicted": 12,
+          "observed": 12,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-56.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.mp",
+          "predicted": 20,
+          "observed": 20,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-56.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.staticNozzles",
+          "predicted": 9,
+          "observed": 9,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-56.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.largeDiameter",
+          "predicted": false,
+          "observed": false,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-56.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.totalLines",
+          "predicted": 9,
+          "observed": 9,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-56.pdf",
+          "page": 3
+        },
+        {
+          "rule": "area.tank",
+          "predicted": [
+            {
+              "name": "Емкость G 2000 литров Polimer group",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Емкость G 2000 литров Polimer group",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-56.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.pump",
+          "predicted": [
+            {
+              "name": "Насос Aquario AMH-150-9P",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Насос Aquario AMH-150-9P",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-56.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.controller",
+          "predicted": [
+            {
+              "name": "Wi-fi пульт управления Hunter PHC-1201-E наруж (12 зон)",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Wi-fi пульт управления Hunter PHC-1201-E наруж (12 зон)",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-56.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.laborTotal",
+          "predicted": 343500,
+          "observed": 343500,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv-56.pdf",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "id": "Smeta-avtopoliv",
+      "checks": [
+        {
+          "rule": "area.rotors",
+          "predicted": 0,
+          "observed": 0,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.mp",
+          "predicted": 20,
+          "observed": 20,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.staticNozzles",
+          "predicted": 0,
+          "observed": 0,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.largeDiameter",
+          "predicted": false,
+          "observed": false,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv.pdf",
+          "page": 2
+        },
+        {
+          "rule": "area.totalLines",
+          "predicted": 3,
+          "observed": 3,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv.pdf",
+          "page": 3
+        },
+        {
+          "rule": "area.tank",
+          "predicted": [
+            {
+              "name": "Емкость S 1000 литров Polimer group",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Емкость S 1000 литров Polimer group",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.pump",
+          "predicted": [
+            {
+              "name": "Насос Espa ASPRI 25 4 M",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Насос Espa ASPRI 25 4 M",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.controller",
+          "predicted": [
+            {
+              "name": "Пульт управления X2-401-E наружный/внутренний (HUNTER) ready Wi-Fi (4 зон)",
+              "quantity": 1
+            }
+          ],
+          "observed": [
+            {
+              "name": "Пульт управления X2-401-E наружный/внутренний (HUNTER) ready Wi-Fi (4 зон)",
+              "quantity": 1
+            }
+          ],
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv.pdf",
+          "page": 1
+        },
+        {
+          "rule": "area.laborTotal",
+          "predicted": 136500,
+          "observed": 136500,
+          "matches": true,
+          "source": "docs/Smeta-avtopoliv.pdf",
+          "page": 3
+        }
+      ]
+    }
+  ]
+}

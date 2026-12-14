@@ -1,0 +1,651 @@
+{
+  "source": {
+    "kind": "chat-attachment",
+    "label": "Смета: 8 соток, туи, Premium, классический пульт",
+    "pageCount": 3,
+    "pagesReviewed": [
+      1,
+      2,
+      3
+    ],
+    "localPdfPath": null,
+    "note": "Transcribed from parsed text and page images supplied in chat; original PDF not present in the workspace docs listing at validation time."
+  },
+  "phase": "after",
+  "method": "New observation excluded from original 56-document fitting archive; before report precedes model adaptation. Price test uses new observed quantities and the unchanged shared catalog.",
+  "modelStatus": "incomplete",
+  "modelTotal": null,
+  "gaps": [
+    "Main-pipe length for area >= 4: no dependable formula identified",
+    "Water outlet count for area >= 4: no dependable formula identified"
+  ],
+  "quantitySummary": {
+    "total": 43,
+    "matched": 40,
+    "unresolved": 3,
+    "mismatched": 0
+  },
+  "quantities": [
+    {
+      "name": "Емкость R 2000 литров Polimer group",
+      "page": 1,
+      "predicted": 1,
+      "observed": 1,
+      "status": "matched"
+    },
+    {
+      "name": "Врезка 1\"",
+      "page": 1,
+      "predicted": 1,
+      "observed": 1,
+      "status": "matched"
+    },
+    {
+      "name": "Комплект фитингов",
+      "page": 1,
+      "predicted": 1,
+      "observed": 1,
+      "status": "matched"
+    },
+    {
+      "name": "Поплавковый клапан",
+      "page": 1,
+      "predicted": 1,
+      "observed": 1,
+      "status": "matched"
+    },
+    {
+      "name": "Фильтр 1\"",
+      "page": 1,
+      "predicted": 1,
+      "observed": 1,
+      "status": "matched"
+    },
+    {
+      "name": "Шаровой кран 1\"ВВ",
+      "page": 1,
+      "predicted": 2,
+      "observed": 2,
+      "status": "matched"
+    },
+    {
+      "name": "Насос Espa ASPRI 25 5 M",
+      "page": 1,
+      "predicted": 1,
+      "observed": 1,
+      "status": "matched"
+    },
+    {
+      "name": "Блок управления насосом Espa KIT 08",
+      "page": 1,
+      "predicted": 1,
+      "observed": 1,
+      "status": "matched"
+    },
+    {
+      "name": "Защитный метал. шкаф для насоса и комплектующие",
+      "page": 1,
+      "predicted": 1,
+      "observed": 1,
+      "status": "matched"
+    },
+    {
+      "name": "Комплект обвязки насосной станции и узел продувки",
+      "page": 1,
+      "predicted": 1,
+      "observed": 1,
+      "status": "matched"
+    },
+    {
+      "name": "Электромагнитный клапан Hunter PGV-101-GB",
+      "page": 1,
+      "predicted": 4,
+      "observed": 4,
+      "status": "matched"
+    },
+    {
+      "name": "Электромагнитный клапан для капельного полива с фильтром и редуктором в комплекте Hunter",
+      "page": 1,
+      "predicted": 1,
+      "observed": 1,
+      "status": "matched"
+    },
+    {
+      "name": "Пульт управления X2-601-E наружный/внутренний (HUNTER) ready Wi-Fi (6 зон)",
+      "page": 1,
+      "predicted": 1,
+      "observed": 1,
+      "status": "matched"
+    },
+    {
+      "name": "Датчик дождя Hunter RAIN CLIK В ПОДАРОК!!!",
+      "page": 1,
+      "predicted": 1,
+      "observed": 1,
+      "status": "matched"
+    },
+    {
+      "name": "Спринклер роторный Hunter PGP-04 Ultra",
+      "page": 2,
+      "predicted": 12,
+      "observed": 12,
+      "status": "matched"
+    },
+    {
+      "name": "Спринклер статический Hunter PROS-04",
+      "page": 2,
+      "predicted": 19,
+      "observed": 19,
+      "status": "matched"
+    },
+    {
+      "name": "Сопло ротатор Hunter МР в ассортименте",
+      "page": 2,
+      "predicted": 10,
+      "observed": 10,
+      "status": "matched"
+    },
+    {
+      "name": "Сопло статическое Hunter в ассортименте",
+      "page": 2,
+      "predicted": 9,
+      "observed": 9,
+      "status": "matched"
+    },
+    {
+      "name": "Гибкая подводка дождевателя в сборе (3/4*1/2, 30 см), HUNTER",
+      "page": 2,
+      "predicted": 19,
+      "observed": 19,
+      "status": "matched"
+    },
+    {
+      "name": "Гибкая подводка дождевателя в сборе (3/4*3/4, 30 см), HUNTER",
+      "page": 2,
+      "predicted": 12,
+      "observed": 12,
+      "status": "matched"
+    },
+    {
+      "name": "Клапанный бокс Юниор",
+      "page": 2,
+      "predicted": 5,
+      "observed": 5,
+      "status": "matched"
+    },
+    {
+      "name": "Муфта PN-16 25х1\"Н",
+      "page": 2,
+      "predicted": 5,
+      "observed": 5,
+      "status": "matched"
+    },
+    {
+      "name": "Муфта PN-16 32х1\"Н",
+      "page": 2,
+      "predicted": 5,
+      "observed": 5,
+      "status": "matched"
+    },
+    {
+      "name": "Тройник PN-16 25х25х25",
+      "page": 2,
+      "predicted": 5,
+      "observed": 5,
+      "status": "matched"
+    },
+    {
+      "name": "Тройник PN-16 32х32х32",
+      "page": 2,
+      "predicted": 5,
+      "observed": 5,
+      "status": "matched"
+    },
+    {
+      "name": "Угол PN-16 25х25",
+      "page": 2,
+      "predicted": 5,
+      "observed": 5,
+      "status": "matched"
+    },
+    {
+      "name": "Угол PN-16 32х32",
+      "page": 2,
+      "predicted": 5,
+      "observed": 5,
+      "status": "matched"
+    },
+    {
+      "name": "Угол PN-16 25х3/4\"В",
+      "page": 2,
+      "predicted": 8,
+      "observed": 8,
+      "status": "matched"
+    },
+    {
+      "name": "Тройник PN-16 25х3/4\"Вх25",
+      "page": 2,
+      "predicted": 23,
+      "observed": 23,
+      "status": "matched"
+    },
+    {
+      "name": "Труба ПНД 32мм (магистральная)",
+      "page": 2,
+      "predicted": null,
+      "observed": 200,
+      "status": "unresolved-before-comparison"
+    },
+    {
+      "name": "Труба ПНД 25мм",
+      "page": 2,
+      "predicted": 193.5,
+      "observed": 193.5,
+      "status": "matched"
+    },
+    {
+      "name": "Контрольный кабель КВВГ 1,5мм²*2",
+      "page": 2,
+      "predicted": 50,
+      "observed": 50,
+      "status": "matched"
+    },
+    {
+      "name": "Контрольный кабель КВВГ 1,5мм²*4",
+      "page": 2,
+      "predicted": 125,
+      "observed": 125,
+      "status": "matched"
+    },
+    {
+      "name": "Водозаборная розетка",
+      "page": 2,
+      "predicted": null,
+      "observed": 3,
+      "status": "unresolved-before-comparison"
+    },
+    {
+      "name": "Комплект подключения гидранта",
+      "page": 2,
+      "predicted": null,
+      "observed": 3,
+      "status": "unresolved-before-comparison"
+    },
+    {
+      "name": "Шланг кап.полива компенсированный Poliext 16мм 33см",
+      "page": 2,
+      "predicted": 160,
+      "observed": 160,
+      "status": "matched"
+    },
+    {
+      "name": "Тройник 16*16*16",
+      "page": 2,
+      "predicted": 6,
+      "observed": 6,
+      "status": "matched"
+    },
+    {
+      "name": "Тройник 25х25х25",
+      "page": 2,
+      "predicted": 4,
+      "observed": 4,
+      "status": "matched"
+    },
+    {
+      "name": "Угол 16*16",
+      "page": 2,
+      "predicted": 12,
+      "observed": 12,
+      "status": "matched"
+    },
+    {
+      "name": "Угол 25х3/4\"В",
+      "page": 2,
+      "predicted": 4,
+      "observed": 4,
+      "status": "matched"
+    },
+    {
+      "name": "Стойка на 16-20 мм",
+      "page": 2,
+      "predicted": 150,
+      "observed": 150,
+      "status": "matched"
+    },
+    {
+      "name": "Кран со штуцером 16х3/4\"Н",
+      "page": 2,
+      "predicted": 4,
+      "observed": 4,
+      "status": "matched"
+    },
+    {
+      "name": "Заглушка 16",
+      "page": 2,
+      "predicted": 2,
+      "observed": 2,
+      "status": "matched"
+    }
+  ],
+  "priceSummary": {
+    "checks": 52,
+    "matched": 52
+  },
+  "priceChecks": [
+    {
+      "name": "Накопительные емкости",
+      "page": 1,
+      "predicted": 53350,
+      "observed": 53350
+    },
+    {
+      "name": "Емкость R 2000 литров Polimer group",
+      "page": 1,
+      "predicted": 45000,
+      "observed": 45000
+    },
+    {
+      "name": "Врезка 1\"",
+      "page": 1,
+      "predicted": 400,
+      "observed": 400
+    },
+    {
+      "name": "Комплект фитингов",
+      "page": 1,
+      "predicted": 2000,
+      "observed": 2000
+    },
+    {
+      "name": "Поплавковый клапан",
+      "page": 1,
+      "predicted": 1700,
+      "observed": 1700
+    },
+    {
+      "name": "Фильтр 1\"",
+      "page": 1,
+      "predicted": 1650,
+      "observed": 1650
+    },
+    {
+      "name": "Шаровой кран 1\"ВВ",
+      "page": 1,
+      "predicted": 2600,
+      "observed": 2600
+    },
+    {
+      "name": "Насосное оборудование",
+      "page": 1,
+      "predicted": 88279,
+      "observed": 88279
+    },
+    {
+      "name": "Насос Espa ASPRI 25 5 M",
+      "page": 1,
+      "predicted": 63679,
+      "observed": 63679
+    },
+    {
+      "name": "Блок управления насосом Espa KIT 08",
+      "page": 1,
+      "predicted": 13100,
+      "observed": 13100
+    },
+    {
+      "name": "Защитный метал. шкаф для насоса и комплектующие",
+      "page": 1,
+      "predicted": 6000,
+      "observed": 6000
+    },
+    {
+      "name": "Комплект обвязки насосной станции и узел продувки",
+      "page": 1,
+      "predicted": 5500,
+      "observed": 5500
+    },
+    {
+      "name": "Система управления",
+      "page": 1,
+      "predicted": 47669,
+      "observed": 47669
+    },
+    {
+      "name": "Электромагнитный клапан Hunter PGV-101-GB",
+      "page": 1,
+      "predicted": 13777,
+      "observed": 13777
+    },
+    {
+      "name": "Электромагнитный клапан для капельного полива с фильтром и редуктором в комплекте Hunter",
+      "page": 1,
+      "predicted": 12179,
+      "observed": 12179
+    },
+    {
+      "name": "Пульт управления X2-601-E наружный/внутренний (HUNTER) ready Wi-Fi (6 зон)",
+      "page": 1,
+      "predicted": 21713,
+      "observed": 21713
+    },
+    {
+      "name": "Датчик дождя Hunter RAIN CLIK В ПОДАРОК!!!",
+      "page": 1,
+      "predicted": 0,
+      "observed": 0
+    },
+    {
+      "name": "Спринклерная система",
+      "page": 2,
+      "predicted": 66916,
+      "observed": 66916
+    },
+    {
+      "name": "Спринклер роторный Hunter PGP-04 Ultra",
+      "page": 2,
+      "predicted": 27649,
+      "observed": 27649
+    },
+    {
+      "name": "Спринклер статический Hunter PROS-04",
+      "page": 2,
+      "predicted": 7321,
+      "observed": 7321
+    },
+    {
+      "name": "Сопло ротатор Hunter МР в ассортименте",
+      "page": 2,
+      "predicted": 14339,
+      "observed": 14339
+    },
+    {
+      "name": "Сопло статическое Hunter в ассортименте",
+      "page": 2,
+      "predicted": 1940,
+      "observed": 1940
+    },
+    {
+      "name": "Гибкая подводка дождевателя в сборе (3/4*1/2, 30 см), HUNTER",
+      "page": 2,
+      "predicted": 9602,
+      "observed": 9602
+    },
+    {
+      "name": "Гибкая подводка дождевателя в сборе (3/4*3/4, 30 см), HUNTER",
+      "page": 2,
+      "predicted": 6064,
+      "observed": 6064
+    },
+    {
+      "name": "Фитинги и короба",
+      "page": 2,
+      "predicted": 24624,
+      "observed": 24624
+    },
+    {
+      "name": "Клапанный бокс Юниор",
+      "page": 2,
+      "predicted": 6500,
+      "observed": 6500
+    },
+    {
+      "name": "Муфта PN-16 25х1\"Н",
+      "page": 2,
+      "predicted": 864,
+      "observed": 864
+    },
+    {
+      "name": "Муфта PN-16 32х1\"Н",
+      "page": 2,
+      "predicted": 1114,
+      "observed": 1114
+    },
+    {
+      "name": "Тройник PN-16 25х25х25",
+      "page": 2,
+      "predicted": 1738,
+      "observed": 1738
+    },
+    {
+      "name": "Тройник PN-16 32х32х32",
+      "page": 2,
+      "predicted": 2238,
+      "observed": 2238
+    },
+    {
+      "name": "Угол PN-16 25х25",
+      "page": 2,
+      "predicted": 1546,
+      "observed": 1546
+    },
+    {
+      "name": "Угол PN-16 32х32",
+      "page": 2,
+      "predicted": 1933,
+      "observed": 1933
+    },
+    {
+      "name": "Угол PN-16 25х3/4\"В",
+      "page": 2,
+      "predicted": 2183,
+      "observed": 2183
+    },
+    {
+      "name": "Тройник PN-16 25х3/4\"Вх25",
+      "page": 2,
+      "predicted": 6507,
+      "observed": 6507
+    },
+    {
+      "name": "Трубы и электрокабель",
+      "page": 2,
+      "predicted": 41393,
+      "observed": 41393
+    },
+    {
+      "name": "Труба ПНД 32мм (магистральная)",
+      "page": 2,
+      "predicted": 15000,
+      "observed": 15000
+    },
+    {
+      "name": "Труба ПНД 25мм",
+      "page": 2,
+      "predicted": 10643,
+      "observed": 10643
+    },
+    {
+      "name": "Контрольный кабель КВВГ 1,5мм²*2",
+      "page": 2,
+      "predicted": 3250,
+      "observed": 3250
+    },
+    {
+      "name": "Контрольный кабель КВВГ 1,5мм²*4",
+      "page": 2,
+      "predicted": 12500,
+      "observed": 12500
+    },
+    {
+      "name": "Водяные розетки",
+      "page": 2,
+      "predicted": 22077,
+      "observed": 22077
+    },
+    {
+      "name": "Водозаборная розетка",
+      "page": 2,
+      "predicted": 20127,
+      "observed": 20127
+    },
+    {
+      "name": "Комплект подключения гидранта",
+      "page": 2,
+      "predicted": 1950,
+      "observed": 1950
+    },
+    {
+      "name": "Капельный полив",
+      "page": 2,
+      "predicted": 32587,
+      "observed": 32587
+    },
+    {
+      "name": "Шланг кап.полива компенсированный Poliext 16мм 33см",
+      "page": 2,
+      "predicted": 23288,
+      "observed": 23288
+    },
+    {
+      "name": "Тройник 16*16*16",
+      "page": 2,
+      "predicted": 928,
+      "observed": 928
+    },
+    {
+      "name": "Тройник 25х25х25",
+      "page": 2,
+      "predicted": 1390,
+      "observed": 1390
+    },
+    {
+      "name": "Угол 16*16",
+      "page": 2,
+      "predicted": 1365,
+      "observed": 1365
+    },
+    {
+      "name": "Угол 25х3/4\"В",
+      "page": 2,
+      "predicted": 655,
+      "observed": 655
+    },
+    {
+      "name": "Стойка на 16-20 мм",
+      "page": 2,
+      "predicted": 4230,
+      "observed": 4230
+    },
+    {
+      "name": "Кран со штуцером 16х3/4\"Н",
+      "page": 2,
+      "predicted": 593,
+      "observed": 593
+    },
+    {
+      "name": "Заглушка 16",
+      "page": 2,
+      "predicted": 138,
+      "observed": 138
+    },
+    {
+      "name": "materials",
+      "page": 3,
+      "predicted": 376894,
+      "observed": 376894
+    }
+  ],
+  "laborPrediction": 236500,
+  "laborObserved": 236500
+}

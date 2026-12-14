@@ -1,0 +1,356 @@
+{
+  "schemaVersion": 1,
+  "rates": {
+    "RUB": 1,
+    "USD": 78.9615,
+    "EUR": 90.9698
+  },
+  "rateStatus": "Inferred hypothesis: shared rates and cent-denominated import prices. Not independently verified exchange-rate source.",
+  "items": [
+    {
+      "name": "Емкость S 1000 литров Polimer group",
+      "currency": "RUB",
+      "basePrice": 20700
+    },
+    {
+      "name": "Врезка 1\"",
+      "currency": "RUB",
+      "basePrice": 400
+    },
+    {
+      "name": "Комплект фитингов",
+      "currency": "RUB",
+      "basePrice": 2000
+    },
+    {
+      "name": "Поплавковый клапан",
+      "currency": "RUB",
+      "basePrice": 1700
+    },
+    {
+      "name": "Фильтр 1\"",
+      "currency": "RUB",
+      "basePrice": 1650
+    },
+    {
+      "name": "Шаровой кран 1\"ВВ",
+      "currency": "RUB",
+      "basePrice": 1300
+    },
+    {
+      "name": "Насос Espa ASPRI 25 4 M",
+      "currency": "EUR",
+      "basePrice": 573
+    },
+    {
+      "name": "Блок управления насосом Espa KIT 08",
+      "currency": "EUR",
+      "basePrice": 144
+    },
+    {
+      "name": "Защитный метал. шкаф для насоса и комплектующие",
+      "currency": "RUB",
+      "basePrice": 6000
+    },
+    {
+      "name": "Комплект обвязки насосной станции и узел продувки",
+      "currency": "RUB",
+      "basePrice": 5500
+    },
+    {
+      "name": "Электромагнитный клапан Hunter PGV-101-GB",
+      "currency": "USD",
+      "basePrice": 43.62
+    },
+    {
+      "name": "Пульт управления X2-401-E наружный/внутренний (HUNTER) ready Wi-Fi (4 зон)",
+      "currency": "USD",
+      "basePrice": 240.6
+    },
+    {
+      "name": "Датчик дождя Hunter RAIN CLIK В ПОДАРОК!!!",
+      "currency": "USD",
+      "basePrice": 0
+    },
+    {
+      "name": "Спринклер роторный Hunter PGP-04 Ultra",
+      "currency": "USD",
+      "basePrice": 29.18
+    },
+    {
+      "name": "Спринклер статический Hunter PROS-04",
+      "currency": "USD",
+      "basePrice": 4.88
+    },
+    {
+      "name": "Сопло ротатор Hunter МР в ассортименте",
+      "currency": "USD",
+      "basePrice": 18.16
+    },
+    {
+      "name": "Гибкая подводка дождевателя в сборе (3/4*1/2, 30 см), HUNTER",
+      "currency": "USD",
+      "basePrice": 6.4
+    },
+    {
+      "name": "Гибкая подводка дождевателя в сборе (3/4*3/4, 30 см), HUNTER",
+      "currency": "USD",
+      "basePrice": 6.4
+    },
+    {
+      "name": "Клапанный бокс Юниор",
+      "currency": "RUB",
+      "basePrice": 1300
+    },
+    {
+      "name": "Муфта PN-16 25х1\"Н",
+      "currency": "EUR",
+      "basePrice": 1.9
+    },
+    {
+      "name": "Муфта PN-16 32х1\"Н",
+      "currency": "EUR",
+      "basePrice": 2.45
+    },
+    {
+      "name": "Тройник PN-16 25х25х25",
+      "currency": "EUR",
+      "basePrice": 3.82
+    },
+    {
+      "name": "Тройник PN-16 32х32х32",
+      "currency": "EUR",
+      "basePrice": 4.92
+    },
+    {
+      "name": "Угол PN-16 25х25",
+      "currency": "EUR",
+      "basePrice": 3.4
+    },
+    {
+      "name": "Угол PN-16 32х32",
+      "currency": "EUR",
+      "basePrice": 4.25
+    },
+    {
+      "name": "Угол PN-16 25х3/4\"В",
+      "currency": "EUR",
+      "basePrice": 3
+    },
+    {
+      "name": "Тройник PN-16 25х3/4\"Вх25",
+      "currency": "EUR",
+      "basePrice": 3.11
+    },
+    {
+      "name": "Труба ПНД 32мм (магистральная)",
+      "currency": "RUB",
+      "basePrice": 75
+    },
+    {
+      "name": "Труба ПНД 25мм",
+      "currency": "RUB",
+      "basePrice": 55
+    },
+    {
+      "name": "Контрольный кабель КВВГ 1,5мм²*2",
+      "currency": "RUB",
+      "basePrice": 65
+    },
+    {
+      "name": "Контрольный кабель КВВГ 1,5мм²*4",
+      "currency": "RUB",
+      "basePrice": 100
+    },
+    {
+      "name": "Водозаборная розетка",
+      "currency": "EUR",
+      "basePrice": 73.75
+    },
+    {
+      "name": "Комплект подключения гидранта",
+      "currency": "RUB",
+      "basePrice": 650
+    },
+    {
+      "name": "Электромагнитный клапан для капельного полива с фильтром и редуктором в комплекте Hunter",
+      "currency": "USD",
+      "basePrice": 154.24
+    },
+    {
+      "name": "Шланг кап.полива компенсированный Poliext 16мм 33см",
+      "currency": "EUR",
+      "basePrice": 1.6
+    },
+    {
+      "name": "Тройник 16*16*16",
+      "currency": "EUR",
+      "basePrice": 1.7
+    },
+    {
+      "name": "Тройник 25х25х25",
+      "currency": "EUR",
+      "basePrice": 3.82
+    },
+    {
+      "name": "Угол 16*16",
+      "currency": "EUR",
+      "basePrice": 1.25
+    },
+    {
+      "name": "Угол 25х3/4\"В",
+      "currency": "EUR",
+      "basePrice": 1.8
+    },
+    {
+      "name": "Стойка на 16-20 мм",
+      "currency": "EUR",
+      "basePrice": 0.31
+    },
+    {
+      "name": "Кран со штуцером 16х3/4\"Н",
+      "currency": "EUR",
+      "basePrice": 1.63
+    },
+    {
+      "name": "Заглушка 16",
+      "currency": "EUR",
+      "basePrice": 0.76
+    },
+    {
+      "name": "Емкость R 2000 литров Polimer group",
+      "currency": "RUB",
+      "basePrice": 45000
+    },
+    {
+      "name": "Сопло статическое Hunter в ассортименте",
+      "currency": "USD",
+      "basePrice": 2.73
+    },
+    {
+      "name": "Насос Espa ASPRI 35 4 M",
+      "currency": "EUR",
+      "basePrice": 816
+    },
+    {
+      "name": "Пульт управления X2-1401-E наружный/внутренний (HUNTER) ready Wi-Fi (14 зон)",
+      "currency": "USD",
+      "basePrice": 570.27
+    },
+    {
+      "name": "Муфта PN-16 40х1\"Н",
+      "currency": "EUR",
+      "basePrice": 4.35
+    },
+    {
+      "name": "Тройник PN-16 40х40х40",
+      "currency": "EUR",
+      "basePrice": 8.63
+    },
+    {
+      "name": "Угол PN-16 40х40",
+      "currency": "EUR",
+      "basePrice": 7.35
+    },
+    {
+      "name": "Угол PN-16 32х3/4\"В",
+      "currency": "EUR",
+      "basePrice": 3.65
+    },
+    {
+      "name": "Тройник PN-16 32х3/4\"Вх32",
+      "currency": "EUR",
+      "basePrice": 4.13
+    },
+    {
+      "name": "Труба ПНД 40мм (магистральная)",
+      "currency": "RUB",
+      "basePrice": 100
+    },
+    {
+      "name": "Труба ПНД 32мм",
+      "currency": "RUB",
+      "basePrice": 75
+    },
+    {
+      "name": "Насос Espa ASPRI 35 5 M",
+      "currency": "EUR",
+      "basePrice": 928
+    },
+    {
+      "name": "Насос Espa ASPRI 25 5 M",
+      "currency": "EUR",
+      "basePrice": 700
+    },
+    {
+      "name": "Пульт управления X2-601-E наружный/внутренний (HUNTER) ready Wi-Fi (6 зон)",
+      "currency": "USD",
+      "basePrice": 274.98
+    },
+    {
+      "name": "Пульт управления X2-801-E наружный/внутренний (HUNTER) ready Wi-Fi (8 зон)",
+      "currency": "USD",
+      "basePrice": 329.67
+    },
+    {
+      "name": "Шланг кап.полива без капельниц Poliext 16мм 33см",
+      "currency": "EUR",
+      "basePrice": 1
+    },
+    {
+      "name": "Wi-fi пульт управления Hunter PHC-601-E наруж (6 зон)",
+      "currency": "USD",
+      "basePrice": 720.24
+    },
+    {
+      "name": "Пульт управления Hunter (беспроводной на батарейках 9V) Node-400 (4 зон)",
+      "currency": "USD",
+      "basePrice": 349.04
+    },
+    {
+      "name": "Пульт управления Hunter (беспроводной на батарейках 9V) Node-100 (1 зон)",
+      "currency": "USD",
+      "basePrice": 215.95
+    },
+    {
+      "name": "Пульт управления Hunter (беспроводной на батарейках 9V) Node-600 (6 зон)",
+      "currency": "USD",
+      "basePrice": 402.4
+    },
+    {
+      "name": "Пульт управления Hunter (беспроводной на батарейках 9V) Node-200 (2 зон)",
+      "currency": "USD",
+      "basePrice": 295.67
+    },
+    {
+      "name": "Wi-fi пульт управления Hunter PHC-1201-E наруж (12 зон)",
+      "currency": "USD",
+      "basePrice": 852.99
+    },
+    {
+      "name": "Емкость G 1000 литров Polimer group",
+      "currency": "RUB",
+      "basePrice": 18400
+    },
+    {
+      "name": "Насос Aquario AMH-125-6P",
+      "currency": "RUB",
+      "basePrice": 21650
+    },
+    {
+      "name": "Aquario PRESSCONTROL TYPE-IV/3.0",
+      "currency": "RUB",
+      "basePrice": 6300
+    },
+    {
+      "name": "Насос Aquario AMH-150-9P",
+      "currency": "RUB",
+      "basePrice": 27450
+    },
+    {
+      "name": "Емкость G 2000 литров Polimer group",
+      "currency": "RUB",
+      "basePrice": 32900
+    }
+  ]
+}
