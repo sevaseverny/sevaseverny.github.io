@@ -7,7 +7,9 @@ import {priceSections} from '../model/cost-formulas.mjs';
 const workspace=process.argv[2],root=path.join(workspace,'data/estimates');
 const phase=process.argv[3]; if(!['before','after'].includes(phase))throw new Error('Specify before or after');
 const o=JSON.parse(fs.readFileSync(path.join(root,'observations/9-sotka-thuja.json')));
-const r=calculateEstimate(o.configuration); const pred=r.sections.flatMap(s=>s.products);
+import defaults from '../config/calculator-defaults.json' with {type:'json'};
+const strict=structuredClone(defaults);strict.extrapolation.enabled=false;
+const r=calculateEstimate(o.configuration,strict); const pred=r.sections.flatMap(s=>s.products);
 const unknown=new Set(['Труба ПНД 32мм (магистральная)','Водозаборная розетка','Комплект подключения гидранта']);
 const q=[];for(const s of o.sections)for(const [name,observed] of s.rows){const p=pred.find(x=>x.name===name)?.quantity??0;q.push({name,observed,predicted:unknown.has(name)?null:p,status:unknown.has(name)?'unresolved':p===observed?'matched':'mismatch'});}
 const priced=priceSections(o.sections.map(s=>({name:s.name,products:s.rows.map(([name,quantity])=>({name,quantity}))})),catalog,9);const prices=[];

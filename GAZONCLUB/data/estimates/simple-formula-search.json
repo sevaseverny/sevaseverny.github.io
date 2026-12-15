@@ -1,0 +1,426 @@
+{
+  "scope": "Simple bounded candidate search on previously observed complex-shape MP groups. In-sample fitting, not validation. Different diameters change heads per group (10/14), not the candidate group formula. No estimate engine changed.",
+  "observedAreas": 17,
+  "tested": 92631,
+  "exactFits": 0,
+  "bestByFamily": [
+    {
+      "family": "linear",
+      "label": "ceil(27/100*A + 4/4)",
+      "parameters": {
+        "k": 0.27,
+        "b": 1
+      },
+      "errors": 3,
+      "absoluteError": 3,
+      "points": [
+        {
+          "area": 2,
+          "actualGroups": 2,
+          "predictedGroups": 2
+        },
+        {
+          "area": 8,
+          "actualGroups": 4,
+          "predictedGroups": 4
+        },
+        {
+          "area": 12,
+          "actualGroups": 4,
+          "predictedGroups": 5
+        },
+        {
+          "area": 13,
+          "actualGroups": 5,
+          "predictedGroups": 5
+        },
+        {
+          "area": 14,
+          "actualGroups": 5,
+          "predictedGroups": 5
+        },
+        {
+          "area": 16,
+          "actualGroups": 6,
+          "predictedGroups": 6
+        },
+        {
+          "area": 17,
+          "actualGroups": 6,
+          "predictedGroups": 6
+        },
+        {
+          "area": 18,
+          "actualGroups": 6,
+          "predictedGroups": 6
+        },
+        {
+          "area": 19,
+          "actualGroups": 7,
+          "predictedGroups": 7
+        },
+        {
+          "area": 20,
+          "actualGroups": 7,
+          "predictedGroups": 7
+        },
+        {
+          "area": 24,
+          "actualGroups": 8,
+          "predictedGroups": 8
+        },
+        {
+          "area": 25,
+          "actualGroups": 8,
+          "predictedGroups": 8
+        },
+        {
+          "area": 30,
+          "actualGroups": 9,
+          "predictedGroups": 10
+        },
+        {
+          "area": 35,
+          "actualGroups": 11,
+          "predictedGroups": 11
+        },
+        {
+          "area": 40,
+          "actualGroups": 12,
+          "predictedGroups": 12
+        },
+        {
+          "area": 49,
+          "actualGroups": 15,
+          "predictedGroups": 15
+        },
+        {
+          "area": 50,
+          "actualGroups": 16,
+          "predictedGroups": 15
+        }
+      ]
+    },
+    {
+      "family": "two-steps",
+      "label": "round(A/4) + round(A/29) + 1",
+      "parameters": {
+        "d1": 4,
+        "d2": 29,
+        "b": 1
+      },
+      "errors": 4,
+      "absoluteError": 4,
+      "points": [
+        {
+          "area": 2,
+          "actualGroups": 2,
+          "predictedGroups": 2
+        },
+        {
+          "area": 8,
+          "actualGroups": 4,
+          "predictedGroups": 3
+        },
+        {
+          "area": 12,
+          "actualGroups": 4,
+          "predictedGroups": 4
+        },
+        {
+          "area": 13,
+          "actualGroups": 5,
+          "predictedGroups": 4
+        },
+        {
+          "area": 14,
+          "actualGroups": 5,
+          "predictedGroups": 5
+        },
+        {
+          "area": 16,
+          "actualGroups": 6,
+          "predictedGroups": 6
+        },
+        {
+          "area": 17,
+          "actualGroups": 6,
+          "predictedGroups": 6
+        },
+        {
+          "area": 18,
+          "actualGroups": 6,
+          "predictedGroups": 7
+        },
+        {
+          "area": 19,
+          "actualGroups": 7,
+          "predictedGroups": 7
+        },
+        {
+          "area": 20,
+          "actualGroups": 7,
+          "predictedGroups": 7
+        },
+        {
+          "area": 24,
+          "actualGroups": 8,
+          "predictedGroups": 8
+        },
+        {
+          "area": 25,
+          "actualGroups": 8,
+          "predictedGroups": 8
+        },
+        {
+          "area": 30,
+          "actualGroups": 9,
+          "predictedGroups": 10
+        },
+        {
+          "area": 35,
+          "actualGroups": 11,
+          "predictedGroups": 11
+        },
+        {
+          "area": 40,
+          "actualGroups": 12,
+          "predictedGroups": 12
+        },
+        {
+          "area": 49,
+          "actualGroups": 15,
+          "predictedGroups": 15
+        },
+        {
+          "area": 50,
+          "actualGroups": 16,
+          "predictedGroups": 16
+        }
+      ]
+    },
+    {
+      "family": "rounded-area",
+      "label": "ceil(27/100 * (2*ceil(A/2)) + 3/4)",
+      "parameters": {
+        "step": 2,
+        "k": 0.27,
+        "b": 0.75
+      },
+      "errors": 2,
+      "absoluteError": 2,
+      "points": [
+        {
+          "area": 2,
+          "actualGroups": 2,
+          "predictedGroups": 2
+        },
+        {
+          "area": 8,
+          "actualGroups": 4,
+          "predictedGroups": 3
+        },
+        {
+          "area": 12,
+          "actualGroups": 4,
+          "predictedGroups": 4
+        },
+        {
+          "area": 13,
+          "actualGroups": 5,
+          "predictedGroups": 5
+        },
+        {
+          "area": 14,
+          "actualGroups": 5,
+          "predictedGroups": 5
+        },
+        {
+          "area": 16,
+          "actualGroups": 6,
+          "predictedGroups": 6
+        },
+        {
+          "area": 17,
+          "actualGroups": 6,
+          "predictedGroups": 6
+        },
+        {
+          "area": 18,
+          "actualGroups": 6,
+          "predictedGroups": 6
+        },
+        {
+          "area": 19,
+          "actualGroups": 7,
+          "predictedGroups": 7
+        },
+        {
+          "area": 20,
+          "actualGroups": 7,
+          "predictedGroups": 7
+        },
+        {
+          "area": 24,
+          "actualGroups": 8,
+          "predictedGroups": 8
+        },
+        {
+          "area": 25,
+          "actualGroups": 8,
+          "predictedGroups": 8
+        },
+        {
+          "area": 30,
+          "actualGroups": 9,
+          "predictedGroups": 9
+        },
+        {
+          "area": 35,
+          "actualGroups": 11,
+          "predictedGroups": 11
+        },
+        {
+          "area": 40,
+          "actualGroups": 12,
+          "predictedGroups": 12
+        },
+        {
+          "area": 49,
+          "actualGroups": 15,
+          "predictedGroups": 15
+        },
+        {
+          "area": 50,
+          "actualGroups": 16,
+          "predictedGroups": 15
+        }
+      ]
+    },
+    {
+      "family": "area-perimeter",
+      "label": "ceil(24/100*A + 3/10*sqrt(A) + 1/4)",
+      "parameters": {
+        "k": 0.24,
+        "p": 0.3,
+        "b": 0.25
+      },
+      "errors": 3,
+      "absoluteError": 3,
+      "points": [
+        {
+          "area": 2,
+          "actualGroups": 2,
+          "predictedGroups": 2
+        },
+        {
+          "area": 8,
+          "actualGroups": 4,
+          "predictedGroups": 4
+        },
+        {
+          "area": 12,
+          "actualGroups": 4,
+          "predictedGroups": 5
+        },
+        {
+          "area": 13,
+          "actualGroups": 5,
+          "predictedGroups": 5
+        },
+        {
+          "area": 14,
+          "actualGroups": 5,
+          "predictedGroups": 5
+        },
+        {
+          "area": 16,
+          "actualGroups": 6,
+          "predictedGroups": 6
+        },
+        {
+          "area": 17,
+          "actualGroups": 6,
+          "predictedGroups": 6
+        },
+        {
+          "area": 18,
+          "actualGroups": 6,
+          "predictedGroups": 6
+        },
+        {
+          "area": 19,
+          "actualGroups": 7,
+          "predictedGroups": 7
+        },
+        {
+          "area": 20,
+          "actualGroups": 7,
+          "predictedGroups": 7
+        },
+        {
+          "area": 24,
+          "actualGroups": 8,
+          "predictedGroups": 8
+        },
+        {
+          "area": 25,
+          "actualGroups": 8,
+          "predictedGroups": 8
+        },
+        {
+          "area": 30,
+          "actualGroups": 9,
+          "predictedGroups": 10
+        },
+        {
+          "area": 35,
+          "actualGroups": 11,
+          "predictedGroups": 11
+        },
+        {
+          "area": 40,
+          "actualGroups": 12,
+          "predictedGroups": 12
+        },
+        {
+          "area": 49,
+          "actualGroups": 15,
+          "predictedGroups": 15
+        },
+        {
+          "area": 50,
+          "actualGroups": 16,
+          "predictedGroups": 15
+        }
+      ]
+    }
+  ],
+  "standardTankCandidates": [
+    {
+      "step": 7,
+      "offset": 11,
+      "nextThreeToFour": 33
+    },
+    {
+      "step": 8,
+      "offset": 10,
+      "nextThreeToFour": 35
+    },
+    {
+      "step": 9,
+      "offset": 9,
+      "nextThreeToFour": 37
+    },
+    {
+      "step": 10,
+      "offset": 8,
+      "nextThreeToFour": 39
+    },
+    {
+      "step": 11,
+      "offset": 7,
+      "nextThreeToFour": 41
+    }
+  ]
+}

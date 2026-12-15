@@ -1,0 +1,51 @@
+{
+  "source": {"type":"chat-attachment","pagesPerEstimate":3,"localPdf":null,"catalogDate":"2024-04-14","rateDate":"2025-11-29","note":"Transcribed from all five supplied three-page estimates; no invented file paths or hashes."},
+  "commonInput":{"lawnEnabled":true,"plants":[],"tankTier":"Premium","pumpTier":"Premium","control":"Классический пульт"},
+  "commonSections":{
+    "tank":{"name":"Накопительные емкости","total":53350,"rows":[[1,45000],[1,400],[1,2000],[1,1700],[1,1650],[2,2600]]},
+    "pumpSmall":{"name":"Насосное оборудование","total":88279,"rows":[[1,63679],[1,13100],[1,6000],[1,5500]]},
+    "pumpLarge":{"name":"Насосное оборудование","total":98831,"rows":[[1,74231],[1,13100],[1,6000],[1,5500]]}
+  },
+  "estimates":[
+    {"id":"complex-8","area":8,"shape":"Сложная много посадок","heads":{"rotors":0,"mp":40,"staticNozzles":0},"lines":4,"mainLength":200,"outlets":3,"branchLength":240,"pump":"Насос Espa ASPRI 25 5 M","controllerContains":"X2-401-E","pumpSection":"pumpSmall","materials":354249,"labor":214500,"total":568749,
+      "sections":[
+        {"name":"Система управления","total":32775,"rows":[[4,13777],[1,18998],[1,0]]},
+        {"name":"Спринклерная система","total":92985,"rows":[[40,15413],[40,57358],[40,20214]]},
+        {"name":"Фитинги и короба","total":23983,"rows":[[4,5200],[4,691],[4,892],[4,1390],[4,1790],[4,1237],[4,1546],[8,2183],[32,9053]]},
+        {"name":"Трубы и электрокабель","total":40800,"rows":[[200,15000],[240,13200],[40,2600],[100,10000]]},
+        {"name":"Водяные розетки","total":22077,"rows":[[3,20127],[3,1950]]}
+      ]},
+    {"id":"complex-14","area":14,"shape":"Сложная много посадок","heads":{"rotors":0,"mp":50,"staticNozzles":9},"lines":6,"mainLength":300,"outlets":4,"branchLength":331.5,"pump":"Насос Espa ASPRI 35 4 M","controllerContains":"X2-601-E","pumpSection":"pumpLarge","materials":423610,"labor":289500,"total":713110,
+      "sections":[
+        {"name":"Система управления","total":38141,"rows":[[6,20666],[1,21713],[1,0]]},
+        {"name":"Спринклерная система","total":113569,"rows":[[59,22735],[50,71697],[9,1940],[59,29816]]},
+        {"name":"Фитинги и короба","total":32123,"rows":[[6,7800],[6,1037],[6,1337],[6,2085],[6,2685],[6,1856],[6,2320],[12,3275],[47,13297]]},
+        {"name":"Трубы и электрокабель","total":59633,"rows":[[300,22500],[331.5,18233],[60,3900],[150,15000]]},
+        {"name":"Водяные розетки","total":27964,"rows":[[4,26836],[4,2600]]}
+      ]},
+    {"id":"complex-16","area":16,"shape":"Сложная много посадок","heads":{"rotors":0,"mp":60,"staticNozzles":9},"lines":7,"mainLength":300,"outlets":5,"branchLength":391.5,"pump":"Насос Espa ASPRI 35 4 M","controllerContains":"X2-801-E","pumpSection":"pumpLarge","materials":470356,"labor":328500,"total":798856,
+      "sections":[
+        {"name":"Система управления","total":45127,"rows":[[7,24110],[1,26031],[1,0]]},
+        {"name":"Спринклерная система","total":134490,"rows":[[69,26588],[60,86036],[9,1940],[69,34869]]},
+        {"name":"Фитинги и короба","total":37519,"rows":[[7,9100],[7,1210],[7,1560],[7,2433],[7,3133],[7,2165],[7,2706],[14,3821],[55,15560]]},
+        {"name":"Трубы и электрокабель","total":66083,"rows":[[300,22500],[391.5,21533],[70,4550],[175,17500]]},
+        {"name":"Водяные розетки","total":34955,"rows":[[5,33545],[5,3250]]}
+      ]},
+    {"id":"complex-17","area":17,"shape":"Сложная много посадок","heads":{"rotors":0,"mp":84,"staticNozzles":12},"lines":7,"mainLength":300,"outlets":5,"branchLength":546,"pump":"Насос Espa ASPRI 35 4 M","controllerContains":"X2-801-E","pumpSection":"pumpLarge","materials":571364,"labor":335500,"total":906864,
+      "sections":[
+        {"name":"Система управления","total":45127,"rows":[[7,24110],[1,26031],[1,0]]},
+        {"name":"Спринклерная система","total":187689,"rows":[[96,36992],[84,120451],[12,2587],[96,48514]]},
+        {"name":"Фитинги и короба","total":58412,"rows":[[7,9100],[7,1560],[7,2770],[7,3133],[7,5495],[7,2706],[7,4680],[14,4649],[82,30808]]},
+        {"name":"Трубы и электрокабель","total":93000,"rows":[[300,30000],[546,40950],[70,4550],[175,17500]]},
+        {"name":"Водяные розетки","total":34955,"rows":[[5,33545],[5,3250]]}
+      ]},
+    {"id":"terrain-8","area":8,"shape":"Нестандартный рельеф","heads":{"rotors":0,"mp":20,"staticNozzles":18},"lines":4,"mainLength":200,"outlets":3,"branchLength":183,"pump":"Насос Espa ASPRI 25 5 M","controllerContains":"X2-401-E","pumpSection":"pumpSmall","materials":323969,"labor":214500,"total":538469,
+      "sections":[
+        {"name":"Система управления","total":32775,"rows":[[4,13777],[1,18998],[1,0]]},
+        {"name":"Спринклерная система","total":66405,"rows":[[38,14643],[20,28679],[18,3880],[38,19203]]},
+        {"name":"Фитинги и короба","total":23418,"rows":[[4,5200],[4,691],[4,892],[4,1390],[4,1790],[4,1237],[4,1546],[8,2183],[30,8487]]},
+        {"name":"Трубы и электрокабель","total":37665,"rows":[[200,15000],[183,10065],[40,2600],[100,10000]]},
+        {"name":"Водяные розетки","total":22077,"rows":[[3,20127],[3,1950]]}
+      ]}
+  ]
+}

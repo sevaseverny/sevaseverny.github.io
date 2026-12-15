@@ -10,7 +10,7 @@ const files=['settings-validation','component-formulas','area-formulas','cost-fo
 let engine='globalThis.CalculatorEngine=(()=>{\nconst defaultSettings='+JSON.stringify(settings)+';\n';
 for(const file of files){let source=read('model/'+file+'.mjs');source=source.replace(/^import .* from ['"]([^'"]+)['"].*;\s*$/gm,(line,target)=>{if(target==='../config/calculator-defaults.json'||files.some(f=>target==='./'+f+'.mjs'))return '';throw new Error('Unbundled import '+target);});source=source.replace(/^export function /gm,'function ');if(/^import |^export /m.test(source))throw new Error('Unsupported module declaration: '+file);engine+=source+'\n';}
 engine+='return {defaults:defaultSettings,calculateEstimate,validateSettings,upgradeSettings};\n})();';
-const state=read('admin/state.js'),app=read('admin/extended.js')+'\n'+read('admin/app.js');
+const state=read('admin/state.js'),app=read('admin/product-editor.js')+'\n'+read('admin/extended.js')+'\n'+read('admin/app.js');
 new vm.Script(engine);new vm.Script(state);new vm.Script(app);
 const script=code=>'<script>\n'+code.replace(/<\/script/gi,'<\\/script')+'\n</script>';
 const template=read('admin/template.html');

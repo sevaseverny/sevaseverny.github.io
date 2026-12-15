@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import assert from 'node:assert/strict';
 import {areaPolicy,sectionDiscount,lawnFittings,priceSections} from '../model/cost-formulas.mjs';
+import defaults from '../config/calculator-defaults.json' with {type:'json'};
 const root=path.join(process.argv[2],'data/estimates');
 const es=JSON.parse(fs.readFileSync(path.join(root,'line-items.json'))).estimates;
 const catalog=JSON.parse(fs.readFileSync(path.join(process.argv[2],'model/price-catalog.json')));
@@ -39,7 +40,9 @@ for(const e of es){
  check('price.materials',priced.total,e.materialsTotal,e.sections.at(-1).total.page);
  results.push({id:e.id,checks});
 }
-assert.equal(areaPolicy(7).earthCost,null);
+assert.equal(areaPolicy(7).earthCost,63000);
+const strict=structuredClone(defaults);strict.extrapolation.enabled=false;
+assert.equal(areaPolicy(7,strict).earthCost,63000);
 const all=results.flatMap(r=>r.checks);
 const report={scope:'Cost formulas tested with observed product quantities, head counts and lines. This is NOT end-to-end validation from area alone.',summary:{documents:es.length,checks:all.length,matched:all.filter(c=>c.matches).length,mismatches:all.filter(c=>!c.matches).length},results};
 fs.writeFileSync(path.join(root,'cost-validation.json'),JSON.stringify(report,null,2)+'\n');

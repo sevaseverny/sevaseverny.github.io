@@ -1,6 +1,6 @@
 import {validateSettings,upgradeSettings} from './settings-validation.mjs';
 import defaultSettings from '../config/calculator-defaults.json' with {type:'json'};
-import {lawnQuantities,tankSelection,pumpSelection,controllerSelection} from './area-formulas.mjs';
+import {lawnQuantities,tankSelection,pumpSelection,controllerSelection,extrapolatedLayout} from './area-formulas.mjs';
 import {dripQuantities,sprinklerInfrastructure,infrastructureQuantities} from './component-formulas.mjs';
 import {fittingItems,priceSections,laborCost,roundMoney} from './cost-formulas.mjs';
 
@@ -17,7 +17,11 @@ export function calculateEstimate(config,settings=defaultSettings){
  const heads=lawnQuantities(config,settings);
  if(heads.status==='unresolved')return {status:'incomplete',total:null,gaps:[heads.issue]};
  assumptions.push('Расчётная модель реконструирована по архиву; новые сочетания требуют проверки');
- if(!lawnEnabled&&plants.some(p=>!settings.quantities.noLawnAllowed.includes(p)))return {status:'incomplete',total:null,gaps:['Не настроен полив без газона для выбранных посадок']};
+ if(heads.status==='extrapolated')assumptions.push('Количество дождевателей для выбранной формы масштабировано по площади от ближайшего наблюдения.');
+ if(!lawnEnabled&&plants.some(p=>!settings.quantities.noLawnAllowed.includes(p))){
+  if(!settings.extrapolation?.enabled)return {status:'incomplete',total:null,gaps:['Не настроен полив без газона для выбранных посадок']};
+  assumptions.push('Посадки без газона рассчитаны по типовым нормам; для туй принята условная площадь '+settings.extrapolation.noLawnReferenceArea+' сот.');
+ }
  const drip=dripQuantities(config,settings),hydraulics=sprinklerInfrastructure(heads,settings),lines=hydraulics.lawnLines+drip.dripLines;
  const infrastructure=infrastructureQuantities(lines,settings),sections=[],roles=settings.productRoles;
  const add=(group,id,quantity)=>{
@@ -30,6 +34,7 @@ export function calculateEstimate(config,settings=defaultSettings){
  const tank=tankSelection({area,tier:tankTier},settings),pump=pumpSelection({area,tier:pumpTier},settings),controller=controllerSelection({lines,control},settings);
  for(const [selection,group]of [[tank,'Накопительные емкости'],[pump,'Насосное оборудование'],[controller,'Система управления']]){
   if(selection.status==='unresolved')gaps.push(selection.issue);else for(const p of selection.products)add(group,p.id,p.quantity);
+  if(selection.status==='extrapolated')assumptions.push(group+': применён оценочный диапазон подбора.');
  }
  const accessories=settings.equipmentRules.accessories;
  const addAccessories=(group,key)=>{for(const p of accessories[key])add(group,p.productId,p.quantity);};
@@ -42,8 +47,10 @@ export function calculateEstimate(config,settings=defaultSettings){
  const layout=settings.quantities.layout,known=area<=layout.knownMaxArea;
  const mainCoefficient=known?layout.mainMetersPerSotka:layout.aboveKnownMainMetersPerSotka;
  const outletStep=known?layout.outletAreaStep:layout.aboveKnownOutletAreaStep;
- const mainLength=!lawnEnabled?layout.noLawnMainMeters:mainCoefficient===null?null:layout.mainRoundTo*Math.ceil(mainCoefficient*area/layout.mainRoundTo);
- const outlets=!lawnEnabled?layout.noLawnOutlets:outletStep===null?null:Math.ceil(area/outletStep);
+ const estimatedLayout=extrapolatedLayout(area,settings);
+ const mainLength=!lawnEnabled?layout.noLawnMainMeters:mainCoefficient===null?estimatedLayout?.mainLength??null:layout.mainRoundTo*Math.ceil(mainCoefficient*area/layout.mainRoundTo);
+ const outlets=!lawnEnabled?layout.noLawnOutlets:outletStep===null?estimatedLayout?.outlets??null:Math.ceil(area/outletStep);
+ if(lawnEnabled&&!known&&estimatedLayout&&(mainCoefficient===null||outletStep===null))assumptions.push('Магистраль и розетки рассчитаны интерполяцией между опорными количествами из смет с округлением вверх.');
  if(mainLength===null)gaps.push('Main-pipe length for area >= 4: no dependable formula identified');
  if(outlets===null)gaps.push('Water outlet count for area >= 4: no dependable formula identified');
  if(!known&&(mainCoefficient!==null||outletStep!==null))assumptions.push('Для большой площади применена пользовательская гипотеза магистрали/розеток');
@@ -55,6 +62,7 @@ export function calculateEstimate(config,settings=defaultSettings){
  for(const [key,id]of Object.entries(roles.drip))add('Капельный полив',id,drip[key]);
  const materials=priceSections(sections,settings,area),labor=laborCost({area,lines,hasTank:tankTier!=='отсутствует',hasPump:pumpTier!=='отсутствует'},settings);
  gaps.push(...labor.issues);
- if(pumpTier==='Standard'&&area===0)gaps.push('Standard pump for planting-only configuration is unobserved');
+ if(pumpTier==='Standard'&&area===0){if(settings.extrapolation?.enabled)assumptions.push('Standard-насос для посадок без газона подобран по оценочному малому диапазону.');else gaps.push('Standard pump for planting-only configuration is unobserved');}
+ if(area>0&&settings.extrapolation?.enabled&&!settings.thresholds.earthwork.bands.some(b=>area>=b.from&&area<=b.to&&b.rate!==null))assumptions.push('Земляные работы: оценочный тариф '+settings.extrapolation.earthworkRate+' ₽/сотку.');
  return {status:gaps.length?'incomplete':'candidate-complete',total:gaps.length?null:roundMoney(materials.rawTotal+labor.total,'total',settings),materialsTotal:gaps.length?null:materials.total,knownMaterialsSubtotal:materials.total,labor,sections:materials.sections,quantities:{area,heads,drip,hydraulics,lines,infrastructure,mainLength,outlets},gaps,assumptions};
 }

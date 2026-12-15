@@ -10,7 +10,7 @@ export function areaPolicy(area,settings=defaultSettings){
  const scope=settings.thresholds.area;
  if(!Number.isInteger(area)||area<0||area>scope.max||(area>0&&(area<scope.min||(area-scope.min)%scope.step!==0)))throw new Error('Площадь вне настроенного диапазона');
  const issues=[],earth=settings.thresholds.earthwork.bands.find(b=>area>=b.from&&area<=b.to),travel=settings.thresholds.travel.bands.find(b=>area>=b.from&&area<=b.to);
- const earthRate=area===0?0:earth?.rate??null;
+ const earthRate=area===0?0:earth?.rate??(settings.extrapolation?.enabled?settings.extrapolation.earthworkRate:null);
  if(earthRate===null)issues.push('Не установлен тариф земли для '+area+' соток');
  if(!travel)issues.push('Не установлена доставка рабочих для '+area+' соток');
  const threshold=settings.thresholds.discounts,stage=area>=threshold.secondFromArea?'secondPercent':area>=threshold.firstFromArea?'firstPercent':null;

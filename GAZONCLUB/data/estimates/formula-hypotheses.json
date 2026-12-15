@@ -1,0 +1,1072 @@
+{
+  "scope": "Observed quantities only: original line-items archive and batches 01–06. No engine outputs or stored final totals used for fitting. This is an in-sample hypothesis study, not new independent validation.",
+  "observations": 84,
+  "complexPoints": [
+    {
+      "area": 2,
+      "mp": 20,
+      "static": 0
+    },
+    {
+      "area": 8,
+      "mp": 40,
+      "static": 0
+    },
+    {
+      "area": 12,
+      "mp": 40,
+      "static": 9
+    },
+    {
+      "area": 13,
+      "mp": 50,
+      "static": 9
+    },
+    {
+      "area": 14,
+      "mp": 50,
+      "static": 9
+    },
+    {
+      "area": 16,
+      "mp": 60,
+      "static": 9
+    },
+    {
+      "area": 17,
+      "mp": 84,
+      "static": 12
+    },
+    {
+      "area": 18,
+      "mp": 84,
+      "static": 12
+    },
+    {
+      "area": 19,
+      "mp": 98,
+      "static": 12
+    },
+    {
+      "area": 20,
+      "mp": 98,
+      "static": 12
+    },
+    {
+      "area": 24,
+      "mp": 112,
+      "static": 12
+    },
+    {
+      "area": 25,
+      "mp": 112,
+      "static": 24
+    },
+    {
+      "area": 30,
+      "mp": 126,
+      "static": 24
+    },
+    {
+      "area": 35,
+      "mp": 154,
+      "static": 24
+    },
+    {
+      "area": 40,
+      "mp": 168,
+      "static": 36
+    },
+    {
+      "area": 49,
+      "mp": 210,
+      "static": 36
+    },
+    {
+      "area": 50,
+      "mp": 224,
+      "static": 36
+    }
+  ],
+  "affineCandidates": [
+    {
+      "shape": "Сложная много посадок",
+      "key": "mp",
+      "mode": "small",
+      "points": [
+        {
+          "x": 2,
+          "y": 2
+        },
+        {
+          "x": 8,
+          "y": 4
+        },
+        {
+          "x": 12,
+          "y": 4
+        },
+        {
+          "x": 13,
+          "y": 5
+        },
+        {
+          "x": 14,
+          "y": 5
+        },
+        {
+          "x": 16,
+          "y": 6
+        }
+      ],
+      "ceilAffine": {
+        "feasible": false,
+        "lowerSlopeExclusive": 0.25,
+        "upperSlopeExclusive": 0.25
+      }
+    },
+    {
+      "shape": "Сложная много посадок",
+      "key": "mp",
+      "mode": "large",
+      "points": [
+        {
+          "x": 17,
+          "y": 6
+        },
+        {
+          "x": 18,
+          "y": 6
+        },
+        {
+          "x": 19,
+          "y": 7
+        },
+        {
+          "x": 20,
+          "y": 7
+        },
+        {
+          "x": 24,
+          "y": 8
+        },
+        {
+          "x": 25,
+          "y": 8
+        },
+        {
+          "x": 30,
+          "y": 9
+        },
+        {
+          "x": 35,
+          "y": 11
+        },
+        {
+          "x": 40,
+          "y": 12
+        },
+        {
+          "x": 49,
+          "y": 15
+        },
+        {
+          "x": 50,
+          "y": 16
+        }
+      ],
+      "ceilAffine": {
+        "feasible": false,
+        "lowerSlopeExclusive": 0.3,
+        "upperSlopeExclusive": 0.2727272727272727
+      }
+    },
+    {
+      "shape": "Сложная много посадок",
+      "key": "staticNozzles",
+      "mode": "small",
+      "points": [
+        {
+          "x": 2,
+          "y": 0
+        },
+        {
+          "x": 8,
+          "y": 0
+        },
+        {
+          "x": 12,
+          "y": 1
+        },
+        {
+          "x": 13,
+          "y": 1
+        },
+        {
+          "x": 14,
+          "y": 1
+        },
+        {
+          "x": 16,
+          "y": 1
+        }
+      ],
+      "ceilAffine": {
+        "feasible": true,
+        "k": 0.07142857142857142,
+        "b": -0.7142857142857142,
+        "lowerSlopeExclusive": 0,
+        "upperSlopeExclusive": 0.14285714285714285
+      }
+    },
+    {
+      "shape": "Сложная много посадок",
+      "key": "staticNozzles",
+      "mode": "large",
+      "points": [
+        {
+          "x": 17,
+          "y": 1
+        },
+        {
+          "x": 18,
+          "y": 1
+        },
+        {
+          "x": 19,
+          "y": 1
+        },
+        {
+          "x": 20,
+          "y": 1
+        },
+        {
+          "x": 24,
+          "y": 1
+        },
+        {
+          "x": 25,
+          "y": 2
+        },
+        {
+          "x": 30,
+          "y": 2
+        },
+        {
+          "x": 35,
+          "y": 2
+        },
+        {
+          "x": 40,
+          "y": 3
+        },
+        {
+          "x": 49,
+          "y": 3
+        },
+        {
+          "x": 50,
+          "y": 3
+        }
+      ],
+      "ceilAffine": {
+        "feasible": true,
+        "k": 0.07125000000000001,
+        "b": -0.7456250000000002,
+        "lowerSlopeExclusive": 0.0625,
+        "upperSlopeExclusive": 0.08
+      }
+    },
+    {
+      "shape": "Нестандартный рельеф",
+      "key": "mp",
+      "mode": "small",
+      "points": [
+        {
+          "x": 2,
+          "y": 1
+        },
+        {
+          "x": 8,
+          "y": 2
+        },
+        {
+          "x": 11,
+          "y": 3
+        },
+        {
+          "x": 15,
+          "y": 3
+        },
+        {
+          "x": 16,
+          "y": 4
+        }
+      ],
+      "ceilAffine": {
+        "feasible": true,
+        "k": 0.18681318681318682,
+        "b": 0.10439560439560447,
+        "lowerSlopeExclusive": 0.14285714285714285,
+        "upperSlopeExclusive": 0.23076923076923078
+      }
+    },
+    {
+      "shape": "Нестандартный рельеф",
+      "key": "mp",
+      "mode": "large",
+      "points": [
+        {
+          "x": 17,
+          "y": 4
+        },
+        {
+          "x": 25,
+          "y": 5
+        },
+        {
+          "x": 30,
+          "y": 6
+        },
+        {
+          "x": 50,
+          "y": 10
+        }
+      ],
+      "ceilAffine": {
+        "feasible": true,
+        "k": 0.18606060606060607,
+        "b": 0.09272727272727277,
+        "lowerSlopeExclusive": 0.16,
+        "upperSlopeExclusive": 0.21212121212121213
+      }
+    },
+    {
+      "shape": "Нестандартный рельеф",
+      "key": "staticNozzles",
+      "mode": "small",
+      "points": [
+        {
+          "x": 2,
+          "y": 1
+        },
+        {
+          "x": 8,
+          "y": 2
+        },
+        {
+          "x": 11,
+          "y": 2
+        },
+        {
+          "x": 15,
+          "y": 3
+        },
+        {
+          "x": 16,
+          "y": 3
+        }
+      ],
+      "ceilAffine": {
+        "feasible": true,
+        "k": 0.1456043956043956,
+        "b": 0.1167582417582419,
+        "lowerSlopeExclusive": 0.07692307692307693,
+        "upperSlopeExclusive": 0.21428571428571427
+      }
+    },
+    {
+      "shape": "Нестандартный рельеф",
+      "key": "staticNozzles",
+      "mode": "large",
+      "points": [
+        {
+          "x": 17,
+          "y": 3
+        },
+        {
+          "x": 25,
+          "y": 5
+        },
+        {
+          "x": 30,
+          "y": 5
+        },
+        {
+          "x": 50,
+          "y": 9
+        }
+      ],
+      "ceilAffine": {
+        "feasible": true,
+        "k": 0.17575757575757578,
+        "b": -0.3333333333333339,
+        "lowerSlopeExclusive": 0.15151515151515152,
+        "upperSlopeExclusive": 0.2
+      }
+    }
+  ],
+  "complexStatic": {
+    "formula": "Cs * max(0,ceil((A-offset)/step))",
+    "candidates": [
+      {
+        "step": 13,
+        "offset": 11
+      },
+      {
+        "step": 14,
+        "offset": 10
+      },
+      {
+        "step": 15,
+        "offset": 9
+      }
+    ],
+    "discriminatingAreas": [
+      {
+        "area": 10,
+        "predictions": [
+          0,
+          0,
+          9
+        ]
+      },
+      {
+        "area": 11,
+        "predictions": [
+          0,
+          9,
+          9
+        ]
+      },
+      {
+        "area": 38,
+        "predictions": [
+          36,
+          24,
+          24
+        ]
+      },
+      {
+        "area": 39,
+        "predictions": [
+          36,
+          36,
+          24
+        ]
+      }
+    ]
+  },
+  "terrainCheck": [
+    {
+      "area": 2,
+      "actual": [
+        10,
+        9
+      ],
+      "predicted": [
+        10,
+        9
+      ]
+    },
+    {
+      "area": 8,
+      "actual": [
+        20,
+        18
+      ],
+      "predicted": [
+        20,
+        18
+      ]
+    },
+    {
+      "area": 11,
+      "actual": [
+        30,
+        18
+      ],
+      "predicted": [
+        30,
+        18
+      ]
+    },
+    {
+      "area": 15,
+      "actual": [
+        30,
+        27
+      ],
+      "predicted": [
+        30,
+        27
+      ]
+    },
+    {
+      "area": 16,
+      "actual": [
+        40,
+        27
+      ],
+      "predicted": [
+        40,
+        27
+      ]
+    },
+    {
+      "area": 17,
+      "actual": [
+        56,
+        36
+      ],
+      "predicted": [
+        56,
+        36
+      ]
+    },
+    {
+      "area": 25,
+      "actual": [
+        70,
+        60
+      ],
+      "predicted": [
+        70,
+        60
+      ]
+    },
+    {
+      "area": 30,
+      "actual": [
+        84,
+        60
+      ],
+      "predicted": [
+        84,
+        60
+      ]
+    },
+    {
+      "area": 50,
+      "actual": [
+        140,
+        108
+      ],
+      "predicted": [
+        140,
+        108
+      ]
+    }
+  ],
+  "tanks": {
+    "Premium": {
+      "points": [
+        {
+          "area": 1,
+          "count": 1,
+          "lines": 1
+        },
+        {
+          "area": 2,
+          "count": 1,
+          "lines": 3
+        },
+        {
+          "area": 3,
+          "count": 1,
+          "lines": 3
+        },
+        {
+          "area": 4,
+          "count": 1,
+          "lines": 4
+        },
+        {
+          "area": 10,
+          "count": 1,
+          "lines": 9
+        },
+        {
+          "area": 11,
+          "count": 1,
+          "lines": 5
+        },
+        {
+          "area": 15,
+          "count": 1,
+          "lines": 6
+        },
+        {
+          "area": 16,
+          "count": 1,
+          "lines": 7
+        },
+        {
+          "area": 17,
+          "count": 1,
+          "lines": 7
+        },
+        {
+          "area": 18,
+          "count": 1,
+          "lines": 8
+        },
+        {
+          "area": 19,
+          "count": 2,
+          "lines": 9
+        },
+        {
+          "area": 20,
+          "count": 2,
+          "lines": 9
+        },
+        {
+          "area": 21,
+          "count": 2,
+          "lines": 9
+        },
+        {
+          "area": 24,
+          "count": 2,
+          "lines": 9
+        },
+        {
+          "area": 25,
+          "count": 2,
+          "lines": 10
+        },
+        {
+          "area": 30,
+          "count": 2,
+          "lines": 11
+        },
+        {
+          "area": 31,
+          "count": 3,
+          "lines": 13
+        },
+        {
+          "area": 35,
+          "count": 3,
+          "lines": 13
+        },
+        {
+          "area": 40,
+          "count": 3,
+          "lines": 15
+        },
+        {
+          "area": 49,
+          "count": 3,
+          "lines": 18
+        },
+        {
+          "area": 50,
+          "count": 3,
+          "lines": 19
+        }
+      ],
+      "simpleIntegerSteps": [],
+      "shiftedCandidates": [],
+      "anyRealStep": {
+        "feasible": false,
+        "minimumStepInclusive": 18,
+        "maximumStepExclusive": 15.5
+      },
+      "lineCountCounterexample": [
+        {
+          "lines": 9,
+          "a": "Smeta-avtopoliv-7",
+          "b": "Smeta-avtopoliv-41",
+          "counts": [
+            2,
+            1
+          ]
+        },
+        {
+          "lines": 9,
+          "a": "Smeta-avtopoliv-7",
+          "b": "Smeta-avtopoliv-42",
+          "counts": [
+            2,
+            1
+          ]
+        },
+        {
+          "lines": 9,
+          "a": "Smeta-avtopoliv-7",
+          "b": "Smeta-avtopoliv-43",
+          "counts": [
+            2,
+            1
+          ]
+        }
+      ]
+    },
+    "Standard": {
+      "points": [
+        {
+          "area": 2,
+          "count": 1,
+          "lines": 2
+        },
+        {
+          "area": 12,
+          "count": 1,
+          "lines": 6
+        },
+        {
+          "area": 13,
+          "count": 1,
+          "lines": 7
+        },
+        {
+          "area": 14,
+          "count": 1,
+          "lines": 7
+        },
+        {
+          "area": 16,
+          "count": 1,
+          "lines": 8
+        },
+        {
+          "area": 17,
+          "count": 1,
+          "lines": 7
+        },
+        {
+          "area": 18,
+          "count": 1,
+          "lines": 7
+        },
+        {
+          "area": 19,
+          "count": 2,
+          "lines": 8
+        },
+        {
+          "area": 20,
+          "count": 2,
+          "lines": 8
+        },
+        {
+          "area": 25,
+          "count": 2,
+          "lines": 10
+        },
+        {
+          "area": 30,
+          "count": 3,
+          "lines": 11
+        }
+      ],
+      "simpleIntegerSteps": [],
+      "shiftedCandidates": [
+        {
+          "step": 7,
+          "offset": 11,
+          "nextThreeToFour": 33
+        },
+        {
+          "step": 8,
+          "offset": 10,
+          "nextThreeToFour": 35
+        },
+        {
+          "step": 9,
+          "offset": 9,
+          "nextThreeToFour": 37
+        },
+        {
+          "step": 10,
+          "offset": 8,
+          "nextThreeToFour": 39
+        },
+        {
+          "step": 11,
+          "offset": 7,
+          "nextThreeToFour": 41
+        }
+      ],
+      "anyRealStep": {
+        "feasible": false,
+        "minimumStepInclusive": 18,
+        "maximumStepExclusive": 15
+      },
+      "lineCountCounterexample": [
+        {
+          "lines": 8,
+          "a": "complex-standard-16",
+          "b": "complex-standard-19",
+          "counts": [
+            1,
+            2
+          ]
+        },
+        {
+          "lines": 8,
+          "a": "complex-standard-16",
+          "b": "complex-standard-20",
+          "counts": [
+            1,
+            2
+          ]
+        }
+      ]
+    }
+  },
+  "pumpLineCountConflicts": [
+    {
+      "tier": "Premium",
+      "lines": 9,
+      "a": "Smeta-avtopoliv-7",
+      "b": "Smeta-avtopoliv-41",
+      "amounts": [
+        74231,
+        63679
+      ]
+    },
+    {
+      "tier": "Premium",
+      "lines": 9,
+      "a": "Smeta-avtopoliv-7",
+      "b": "Smeta-avtopoliv-42",
+      "amounts": [
+        74231,
+        63679
+      ]
+    },
+    {
+      "tier": "Premium",
+      "lines": 9,
+      "a": "Smeta-avtopoliv-7",
+      "b": "Smeta-avtopoliv-43",
+      "amounts": [
+        74231,
+        63679
+      ]
+    },
+    {
+      "tier": "Premium",
+      "lines": 6,
+      "a": "Smeta-avtopoliv-10",
+      "b": "Smeta-avtopoliv-31",
+      "amounts": [
+        63679,
+        52126
+      ]
+    },
+    {
+      "tier": "Premium",
+      "lines": 6,
+      "a": "Smeta-avtopoliv-10",
+      "b": "Smeta-avtopoliv-37",
+      "amounts": [
+        63679,
+        52126
+      ]
+    },
+    {
+      "tier": "Premium",
+      "lines": 6,
+      "a": "Smeta-avtopoliv-10",
+      "b": "terrain-15",
+      "amounts": [
+        63679,
+        74231
+      ]
+    },
+    {
+      "tier": "Premium",
+      "lines": 6,
+      "a": "Smeta-avtopoliv-12",
+      "b": "Smeta-avtopoliv-31",
+      "amounts": [
+        63679,
+        52126
+      ]
+    },
+    {
+      "tier": "Premium",
+      "lines": 6,
+      "a": "Smeta-avtopoliv-12",
+      "b": "Smeta-avtopoliv-37",
+      "amounts": [
+        63679,
+        52126
+      ]
+    },
+    {
+      "tier": "Premium",
+      "lines": 6,
+      "a": "Smeta-avtopoliv-12",
+      "b": "terrain-15",
+      "amounts": [
+        63679,
+        74231
+      ]
+    },
+    {
+      "tier": "Premium",
+      "lines": 9,
+      "a": "Smeta-avtopoliv-14",
+      "b": "Smeta-avtopoliv-41",
+      "amounts": [
+        74231,
+        63679
+      ]
+    },
+    {
+      "tier": "Premium",
+      "lines": 9,
+      "a": "Smeta-avtopoliv-14",
+      "b": "Smeta-avtopoliv-42",
+      "amounts": [
+        74231,
+        63679
+      ]
+    },
+    {
+      "tier": "Premium",
+      "lines": 9,
+      "a": "Smeta-avtopoliv-14",
+      "b": "Smeta-avtopoliv-43",
+      "amounts": [
+        74231,
+        63679
+      ]
+    },
+    {
+      "tier": "Premium",
+      "lines": 9,
+      "a": "Smeta-avtopoliv-19",
+      "b": "Smeta-avtopoliv-41",
+      "amounts": [
+        74231,
+        63679
+      ]
+    },
+    {
+      "tier": "Premium",
+      "lines": 9,
+      "a": "Smeta-avtopoliv-19",
+      "b": "Smeta-avtopoliv-42",
+      "amounts": [
+        74231,
+        63679
+      ]
+    },
+    {
+      "tier": "Premium",
+      "lines": 9,
+      "a": "Smeta-avtopoliv-19",
+      "b": "Smeta-avtopoliv-43",
+      "amounts": [
+        74231,
+        63679
+      ]
+    },
+    {
+      "tier": "Premium",
+      "lines": 6,
+      "a": "Smeta-avtopoliv-31",
+      "b": "terrain-15",
+      "amounts": [
+        52126,
+        74231
+      ]
+    },
+    {
+      "tier": "Premium",
+      "lines": 5,
+      "a": "Smeta-avtopoliv-32",
+      "b": "terrain-11",
+      "amounts": [
+        52126,
+        63679
+      ]
+    },
+    {
+      "tier": "Premium",
+      "lines": 5,
+      "a": "Smeta-avtopoliv-33",
+      "b": "terrain-11",
+      "amounts": [
+        52126,
+        63679
+      ]
+    },
+    {
+      "tier": "Premium",
+      "lines": 5,
+      "a": "Smeta-avtopoliv-34",
+      "b": "terrain-11",
+      "amounts": [
+        52126,
+        63679
+      ]
+    },
+    {
+      "tier": "Premium",
+      "lines": 5,
+      "a": "Smeta-avtopoliv-35",
+      "b": "terrain-11",
+      "amounts": [
+        52126,
+        63679
+      ]
+    },
+    {
+      "tier": "Premium",
+      "lines": 5,
+      "a": "Smeta-avtopoliv-36",
+      "b": "terrain-11",
+      "amounts": [
+        52126,
+        63679
+      ]
+    },
+    {
+      "tier": "Premium",
+      "lines": 6,
+      "a": "Smeta-avtopoliv-37",
+      "b": "terrain-15",
+      "amounts": [
+        52126,
+        74231
+      ]
+    },
+    {
+      "tier": "Premium",
+      "lines": 9,
+      "a": "Smeta-avtopoliv-41",
+      "b": "premium-24",
+      "amounts": [
+        63679,
+        74231
+      ]
+    },
+    {
+      "tier": "Premium",
+      "lines": 9,
+      "a": "Smeta-avtopoliv-42",
+      "b": "premium-24",
+      "amounts": [
+        63679,
+        74231
+      ]
+    },
+    {
+      "tier": "Premium",
+      "lines": 9,
+      "a": "Smeta-avtopoliv-43",
+      "b": "premium-24",
+      "amounts": [
+        63679,
+        74231
+      ]
+    }
+  ]
+}

@@ -1,0 +1,748 @@
+{
+  "phase": "before",
+  "note": "Prediction captured before this batch changed the model. Same samples become calibration after update.",
+  "results": [
+    {
+      "id": "complex-8",
+      "input": {
+        "lawnEnabled": true,
+        "plants": [],
+        "tankTier": "Premium",
+        "pumpTier": "Premium",
+        "control": "Классический пульт",
+        "lawnAreaSotka": 8,
+        "shape": "Сложная много посадок"
+      },
+      "predictedTotal": 593508,
+      "expectedTotal": 568749,
+      "difference": 24759,
+      "heads": {
+        "area": 8,
+        "largeDiameter": false,
+        "rotors": 0,
+        "mp": 34,
+        "staticNozzles": 5,
+        "status": "extrapolated"
+      },
+      "differences": [
+        {
+          "label": "mp",
+          "predicted": 34,
+          "expected": 40
+        },
+        {
+          "label": "staticNozzles",
+          "predicted": 5,
+          "expected": 0
+        },
+        {
+          "label": "lines",
+          "predicted": 5,
+          "expected": 4
+        },
+        {
+          "label": "branchLength",
+          "predicted": 221.5,
+          "expected": 240
+        },
+        {
+          "label": "materials",
+          "predicted": 357008,
+          "expected": 354249
+        },
+        {
+          "label": "labor",
+          "predicted": 236500,
+          "expected": 214500
+        },
+        {
+          "label": "total",
+          "predicted": 593508,
+          "expected": 568749
+        },
+        {
+          "label": "Система управления total",
+          "predicted": 38934,
+          "expected": 32775
+        },
+        {
+          "label": "Система управления quantities and row amounts",
+          "predicted": [
+            "1:0",
+            "1:21713",
+            "5:17222"
+          ],
+          "expected": [
+            "1:0",
+            "1:18998",
+            "4:13777"
+          ]
+        },
+        {
+          "label": "Спринклерная система total",
+          "predicted": 84569,
+          "expected": 92985
+        },
+        {
+          "label": "Спринклерная система quantities and row amounts",
+          "predicted": [
+            "34:48754",
+            "39:15028",
+            "39:19709",
+            "5:1078"
+          ],
+          "expected": [
+            "40:15413",
+            "40:20214",
+            "40:57358"
+          ]
+        },
+        {
+          "label": "Фитинги и короба total",
+          "predicted": 26867,
+          "expected": 23983
+        },
+        {
+          "label": "Фитинги и короба quantities and row amounts",
+          "predicted": [
+            "10:2729",
+            "29:8205",
+            "5:1114",
+            "5:1546",
+            "5:1738",
+            "5:1933",
+            "5:2238",
+            "5:6500",
+            "5:864"
+          ],
+          "expected": [
+            "32:9053",
+            "4:1237",
+            "4:1390",
+            "4:1546",
+            "4:1790",
+            "4:5200",
+            "4:691",
+            "4:892",
+            "8:2183"
+          ]
+        },
+        {
+          "label": "Трубы и электрокабель total",
+          "predicted": 42933,
+          "expected": 40800
+        },
+        {
+          "label": "Трубы и электрокабель quantities and row amounts",
+          "predicted": [
+            "125:12500",
+            "200:15000",
+            "221.5:12183",
+            "50:3250"
+          ],
+          "expected": [
+            "100:10000",
+            "200:15000",
+            "240:13200",
+            "40:2600"
+          ]
+        },
+        {
+          "label": "controller",
+          "predicted": false,
+          "expected": true
+        }
+      ]
+    },
+    {
+      "id": "complex-14",
+      "input": {
+        "lawnEnabled": true,
+        "plants": [],
+        "tankTier": "Premium",
+        "pumpTier": "Premium",
+        "control": "Классический пульт",
+        "lawnAreaSotka": 14,
+        "shape": "Сложная много посадок"
+      },
+      "predictedTotal": 714748,
+      "expectedTotal": 713110,
+      "difference": 1638,
+      "heads": {
+        "area": 14,
+        "largeDiameter": false,
+        "rotors": 0,
+        "mp": 48,
+        "staticNozzles": 9,
+        "status": "extrapolated"
+      },
+      "differences": [
+        {
+          "label": "mp",
+          "predicted": 48,
+          "expected": 50
+        },
+        {
+          "label": "outlets",
+          "predicted": 5,
+          "expected": 4
+        },
+        {
+          "label": "branchLength",
+          "predicted": 319.5,
+          "expected": 331.5
+        },
+        {
+          "label": "materials",
+          "predicted": 425248,
+          "expected": 423610
+        },
+        {
+          "label": "total",
+          "predicted": 714748,
+          "expected": 713110
+        },
+        {
+          "label": "Спринклерная система total",
+          "predicted": 109384,
+          "expected": 113569
+        },
+        {
+          "label": "Спринклерная система quantities and row amounts",
+          "predicted": [
+            "48:68829",
+            "57:21964",
+            "57:28805",
+            "9:1940"
+          ],
+          "expected": [
+            "50:71697",
+            "59:22735",
+            "59:29816",
+            "9:1940"
+          ]
+        },
+        {
+          "label": "Фитинги и короба total",
+          "predicted": 31614,
+          "expected": 32123
+        },
+        {
+          "label": "Фитинги и короба quantities and row amounts",
+          "predicted": [
+            "12:3275",
+            "45:12731",
+            "6:1037",
+            "6:1337",
+            "6:1856",
+            "6:2085",
+            "6:2320",
+            "6:2685",
+            "6:7800"
+          ],
+          "expected": [
+            "12:3275",
+            "47:13297",
+            "6:1037",
+            "6:1337",
+            "6:1856",
+            "6:2085",
+            "6:2320",
+            "6:2685",
+            "6:7800"
+          ]
+        },
+        {
+          "label": "Трубы и электрокабель total",
+          "predicted": 58973,
+          "expected": 59633
+        },
+        {
+          "label": "Трубы и электрокабель quantities and row amounts",
+          "predicted": [
+            "150:15000",
+            "300:22500",
+            "319.5:17573",
+            "60:3900"
+          ],
+          "expected": [
+            "150:15000",
+            "300:22500",
+            "331.5:18233",
+            "60:3900"
+          ]
+        },
+        {
+          "label": "Водяные розетки total",
+          "predicted": 34955,
+          "expected": 27964
+        },
+        {
+          "label": "Водяные розетки quantities and row amounts",
+          "predicted": [
+            "5:3250",
+            "5:33545"
+          ],
+          "expected": [
+            "4:2600",
+            "4:26836"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "complex-16",
+      "input": {
+        "lawnEnabled": true,
+        "plants": [],
+        "tankTier": "Premium",
+        "pumpTier": "Premium",
+        "control": "Классический пульт",
+        "lawnAreaSotka": 16,
+        "shape": "Сложная много посадок"
+      },
+      "predictedTotal": 818338,
+      "expectedTotal": 798856,
+      "difference": 19482,
+      "heads": {
+        "area": 16,
+        "largeDiameter": false,
+        "rotors": 0,
+        "mp": 54,
+        "staticNozzles": 10,
+        "status": "extrapolated"
+      },
+      "differences": [
+        {
+          "label": "mp",
+          "predicted": 54,
+          "expected": 60
+        },
+        {
+          "label": "staticNozzles",
+          "predicted": 10,
+          "expected": 9
+        },
+        {
+          "label": "lines",
+          "predicted": 8,
+          "expected": 7
+        },
+        {
+          "label": "branchLength",
+          "predicted": 359,
+          "expected": 391.5
+        },
+        {
+          "label": "materials",
+          "predicted": 464838,
+          "expected": 470356
+        },
+        {
+          "label": "labor",
+          "predicted": 353500,
+          "expected": 328500
+        },
+        {
+          "label": "total",
+          "predicted": 818338,
+          "expected": 798856
+        },
+        {
+          "label": "Система управления total",
+          "predicted": 48227,
+          "expected": 45127
+        },
+        {
+          "label": "Система управления quantities and row amounts",
+          "predicted": [
+            "1:0",
+            "1:26031",
+            "8:27554"
+          ],
+          "expected": [
+            "1:0",
+            "1:26031",
+            "7:24110"
+          ]
+        },
+        {
+          "label": "Спринклерная система total",
+          "predicted": 122933,
+          "expected": 134490
+        },
+        {
+          "label": "Спринклерная система quantities and row amounts",
+          "predicted": [
+            "10:2156",
+            "54:77433",
+            "64:24661",
+            "64:32343"
+          ],
+          "expected": [
+            "60:86036",
+            "69:26588",
+            "69:34869",
+            "9:1940"
+          ]
+        },
+        {
+          "label": "Фитинги и короба total",
+          "predicted": 39096,
+          "expected": 37519
+        },
+        {
+          "label": "Фитинги и короба quantities and row amounts",
+          "predicted": [
+            "16:4367",
+            "48:13580",
+            "8:10400",
+            "8:1383",
+            "8:1783",
+            "8:2474",
+            "8:2780",
+            "8:3093",
+            "8:3581"
+          ],
+          "expected": [
+            "14:3821",
+            "55:15560",
+            "7:1210",
+            "7:1560",
+            "7:2165",
+            "7:2433",
+            "7:2706",
+            "7:3133",
+            "7:9100"
+          ]
+        },
+        {
+          "label": "Трубы и электрокабель total",
+          "predicted": 67445,
+          "expected": 66083
+        },
+        {
+          "label": "Трубы и электрокабель quantities and row amounts",
+          "predicted": [
+            "200:20000",
+            "300:22500",
+            "359:19745",
+            "80:5200"
+          ],
+          "expected": [
+            "175:17500",
+            "300:22500",
+            "391.5:21533",
+            "70:4550"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "complex-17",
+      "input": {
+        "lawnEnabled": true,
+        "plants": [],
+        "tankTier": "Premium",
+        "pumpTier": "Premium",
+        "control": "Классический пульт",
+        "lawnAreaSotka": 17,
+        "shape": "Сложная много посадок"
+      },
+      "predictedTotal": 788656,
+      "expectedTotal": 906864,
+      "difference": -118208,
+      "heads": {
+        "area": 17,
+        "largeDiameter": true,
+        "rotors": 0,
+        "mp": 57,
+        "staticNozzles": 11,
+        "status": "extrapolated"
+      },
+      "differences": [
+        {
+          "label": "mp",
+          "predicted": 57,
+          "expected": 84
+        },
+        {
+          "label": "staticNozzles",
+          "predicted": 11,
+          "expected": 12
+        },
+        {
+          "label": "lines",
+          "predicted": 6,
+          "expected": 7
+        },
+        {
+          "label": "branchLength",
+          "predicted": 380.5,
+          "expected": 546
+        },
+        {
+          "label": "materials",
+          "predicted": 478156,
+          "expected": 571364
+        },
+        {
+          "label": "labor",
+          "predicted": 310500,
+          "expected": 335500
+        },
+        {
+          "label": "total",
+          "predicted": 788656,
+          "expected": 906864
+        },
+        {
+          "label": "Система управления total",
+          "predicted": 38141,
+          "expected": 45127
+        },
+        {
+          "label": "Система управления quantities and row amounts",
+          "predicted": [
+            "1:0",
+            "1:21713",
+            "6:20666"
+          ],
+          "expected": [
+            "1:0",
+            "1:26031",
+            "7:24110"
+          ]
+        },
+        {
+          "label": "Спринклерная система total",
+          "predicted": 130205,
+          "expected": 187689
+        },
+        {
+          "label": "Спринклерная система quantities and row amounts",
+          "predicted": [
+            "11:2371",
+            "57:81735",
+            "68:26203",
+            "68:34364"
+          ],
+          "expected": [
+            "12:2587",
+            "84:120451",
+            "96:36992",
+            "96:48514"
+          ]
+        },
+        {
+          "label": "Фитинги и короба total",
+          "predicted": 45237,
+          "expected": 58412
+        },
+        {
+          "label": "Фитинги и короба quantities and row amounts",
+          "predicted": [
+            "12:3984",
+            "56:21039",
+            "6:1337",
+            "6:2320",
+            "6:2374",
+            "6:2685",
+            "6:4012",
+            "6:4710",
+            "6:7800"
+          ],
+          "expected": [
+            "14:4649",
+            "7:1560",
+            "7:2706",
+            "7:2770",
+            "7:3133",
+            "7:4680",
+            "7:5495",
+            "7:9100",
+            "82:30808"
+          ]
+        },
+        {
+          "label": "Трубы и электрокабель total",
+          "predicted": 77438,
+          "expected": 93000
+        },
+        {
+          "label": "Трубы и электрокабель quantities and row amounts",
+          "predicted": [
+            "150:15000",
+            "300:30000",
+            "380.5:28538",
+            "60:3900"
+          ],
+          "expected": [
+            "175:17500",
+            "300:30000",
+            "546:40950",
+            "70:4550"
+          ]
+        },
+        {
+          "label": "controller",
+          "predicted": false,
+          "expected": true
+        }
+      ]
+    },
+    {
+      "id": "terrain-8",
+      "input": {
+        "lawnEnabled": true,
+        "plants": [],
+        "tankTier": "Premium",
+        "pumpTier": "Premium",
+        "control": "Классический пульт",
+        "lawnAreaSotka": 8,
+        "shape": "Нестандартный рельеф"
+      },
+      "predictedTotal": 768767,
+      "expectedTotal": 538469,
+      "difference": 230298,
+      "heads": {
+        "area": 8,
+        "largeDiameter": false,
+        "rotors": 0,
+        "mp": 40,
+        "staticNozzles": 36,
+        "status": "extrapolated"
+      },
+      "differences": [
+        {
+          "label": "mp",
+          "predicted": 40,
+          "expected": 20
+        },
+        {
+          "label": "staticNozzles",
+          "predicted": 36,
+          "expected": 18
+        },
+        {
+          "label": "lines",
+          "predicted": 8,
+          "expected": 4
+        },
+        {
+          "label": "branchLength",
+          "predicted": 366,
+          "expected": 183
+        },
+        {
+          "label": "materials",
+          "predicted": 457267,
+          "expected": 323969
+        },
+        {
+          "label": "labor",
+          "predicted": 311500,
+          "expected": 214500
+        },
+        {
+          "label": "total",
+          "predicted": 768767,
+          "expected": 538469
+        },
+        {
+          "label": "Система управления total",
+          "predicted": 53586,
+          "expected": 32775
+        },
+        {
+          "label": "Система управления quantities and row amounts",
+          "predicted": [
+            "1:0",
+            "1:26031",
+            "8:27554"
+          ],
+          "expected": [
+            "1:0",
+            "1:18998",
+            "4:13777"
+          ]
+        },
+        {
+          "label": "Спринклерная система total",
+          "predicted": 132810,
+          "expected": 66405
+        },
+        {
+          "label": "Спринклерная система quantities and row amounts",
+          "predicted": [
+            "36:7760",
+            "40:57358",
+            "76:29285",
+            "76:38407"
+          ],
+          "expected": [
+            "18:3880",
+            "20:28679",
+            "38:14643",
+            "38:19203"
+          ]
+        },
+        {
+          "label": "Фитинги и короба total",
+          "predicted": 46835,
+          "expected": 23418
+        },
+        {
+          "label": "Фитинги и короба quantities and row amounts",
+          "predicted": [
+            "16:4367",
+            "60:16975",
+            "8:10400",
+            "8:1383",
+            "8:1783",
+            "8:2474",
+            "8:2780",
+            "8:3093",
+            "8:3581"
+          ],
+          "expected": [
+            "30:8487",
+            "4:1237",
+            "4:1390",
+            "4:1546",
+            "4:1790",
+            "4:5200",
+            "4:691",
+            "4:892",
+            "8:2183"
+          ]
+        },
+        {
+          "label": "Трубы и электрокабель total",
+          "predicted": 60330,
+          "expected": 37665
+        },
+        {
+          "label": "Трубы и электрокабель quantities and row amounts",
+          "predicted": [
+            "200:15000",
+            "200:20000",
+            "366:20130",
+            "80:5200"
+          ],
+          "expected": [
+            "100:10000",
+            "183:10065",
+            "200:15000",
+            "40:2600"
+          ]
+        },
+        {
+          "label": "controller",
+          "predicted": false,
+          "expected": true
+        }
+      ]
+    }
+  ]
+}

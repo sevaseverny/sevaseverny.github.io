@@ -1,11 +1,11 @@
 {
-  "scope": "Inputs-only validation. Incomplete estimates deliberately have null totals. Known quantity checks exclude only explicitly unresolved main pipe and water outlets; no expected totals are passed to the core.",
+  "scope": "Inputs-only validation. Default estimation policy fills unobserved ranges. All quantities and full totals are compared; strict-mode blocking is tested separately. No expected totals are passed to the core.",
   "validation": "Same-archive reconstruction, not independent proof of generalization. Unarchived example is a smoke test only.",
   "summary": {
     "documents": 56,
-    "complete": 33,
-    "fullTotalMatched": 33,
-    "incomplete": 23,
+    "complete": 56,
+    "fullTotalMatched": 56,
+    "incomplete": 0,
     "knownQuantitiesMatched": 56,
     "mismatches": 0
   },
@@ -40,16 +40,13 @@
     {
       "id": "Smeta-avtopoliv-4",
       "source": "docs/Smeta-avtopoliv-4.pdf",
-      "status": "incomplete",
-      "total": null,
+      "status": "candidate-complete",
+      "total": 487253,
       "observedTotal": 487253,
-      "fullTotalMatches": null,
+      "fullTotalMatches": true,
       "knownQuantitiesMatch": true,
       "differences": [],
-      "gaps": [
-        "Main-pipe length for area >= 4: no dependable formula identified",
-        "Water outlet count for area >= 4: no dependable formula identified"
-      ]
+      "gaps": []
     },
     {
       "id": "Smeta-avtopoliv-5",
@@ -76,240 +73,189 @@
     {
       "id": "Smeta-avtopoliv-7",
       "source": "docs/Smeta-avtopoliv-7.pdf",
-      "status": "incomplete",
-      "total": null,
+      "status": "candidate-complete",
+      "total": 1106951,
       "observedTotal": 1106951,
-      "fullTotalMatches": null,
+      "fullTotalMatches": true,
       "knownQuantitiesMatch": true,
       "differences": [],
-      "gaps": [
-        "Main-pipe length for area >= 4: no dependable formula identified",
-        "Water outlet count for area >= 4: no dependable formula identified"
-      ]
+      "gaps": []
     },
     {
       "id": "Smeta-avtopoliv-8",
       "source": "docs/Smeta-avtopoliv-8.pdf",
-      "status": "incomplete",
-      "total": null,
+      "status": "candidate-complete",
+      "total": 2085425,
       "observedTotal": 2085425,
-      "fullTotalMatches": null,
+      "fullTotalMatches": true,
       "knownQuantitiesMatch": true,
       "differences": [],
-      "gaps": [
-        "Main-pipe length for area >= 4: no dependable formula identified",
-        "Water outlet count for area >= 4: no dependable formula identified"
-      ]
+      "gaps": []
     },
     {
       "id": "Smeta-avtopoliv-9",
       "source": "docs/Smeta-avtopoliv-9.pdf",
-      "status": "incomplete",
-      "total": null,
+      "status": "candidate-complete",
+      "total": 2085425,
       "observedTotal": 2085425,
-      "fullTotalMatches": null,
+      "fullTotalMatches": true,
       "knownQuantitiesMatch": true,
       "differences": [],
-      "gaps": [
-        "Main-pipe length for area >= 4: no dependable formula identified",
-        "Water outlet count for area >= 4: no dependable formula identified"
-      ]
+      "gaps": []
     },
     {
       "id": "Smeta-avtopoliv-10",
       "source": "docs/Smeta-avtopoliv-10.pdf",
-      "status": "incomplete",
-      "total": null,
+      "status": "candidate-complete",
+      "total": 688712,
       "observedTotal": 688712,
-      "fullTotalMatches": null,
+      "fullTotalMatches": true,
       "knownQuantitiesMatch": true,
       "differences": [],
-      "gaps": [
-        "Main-pipe length for area >= 4: no dependable formula identified",
-        "Water outlet count for area >= 4: no dependable formula identified"
-      ]
+      "gaps": []
     },
     {
       "id": "Smeta-avtopoliv-11",
       "source": "docs/Smeta-avtopoliv-11.pdf",
-      "status": "incomplete",
-      "total": null,
+      "status": "candidate-complete",
+      "total": 801491,
       "observedTotal": 801491,
-      "fullTotalMatches": null,
+      "fullTotalMatches": true,
       "knownQuantitiesMatch": true,
       "differences": [],
-      "gaps": [
-        "Main-pipe length for area >= 4: no dependable formula identified",
-        "Water outlet count for area >= 4: no dependable formula identified"
-      ]
+      "gaps": []
     },
     {
       "id": "Smeta-avtopoliv-12",
       "source": "docs/Smeta-avtopoliv-12.pdf",
-      "status": "incomplete",
-      "total": null,
+      "status": "candidate-complete",
+      "total": 683645,
       "observedTotal": 683645,
-      "fullTotalMatches": null,
+      "fullTotalMatches": true,
       "knownQuantitiesMatch": true,
       "differences": [],
-      "gaps": [
-        "Main-pipe length for area >= 4: no dependable formula identified",
-        "Water outlet count for area >= 4: no dependable formula identified"
-      ]
+      "gaps": []
     },
     {
       "id": "Smeta-avtopoliv-13",
       "source": "docs/Smeta-avtopoliv-13.pdf",
-      "status": "incomplete",
-      "total": null,
+      "status": "candidate-complete",
+      "total": 858341,
       "observedTotal": 858341,
-      "fullTotalMatches": null,
+      "fullTotalMatches": true,
       "knownQuantitiesMatch": true,
       "differences": [],
-      "gaps": [
-        "Main-pipe length for area >= 4: no dependable formula identified",
-        "Water outlet count for area >= 4: no dependable formula identified"
-      ]
+      "gaps": []
     },
     {
       "id": "Smeta-avtopoliv-14",
       "source": "docs/Smeta-avtopoliv-14.pdf",
-      "status": "incomplete",
-      "total": null,
+      "status": "candidate-complete",
+      "total": 1097186,
       "observedTotal": 1097186,
-      "fullTotalMatches": null,
+      "fullTotalMatches": true,
       "knownQuantitiesMatch": true,
       "differences": [],
-      "gaps": [
-        "Main-pipe length for area >= 4: no dependable formula identified",
-        "Water outlet count for area >= 4: no dependable formula identified"
-      ]
+      "gaps": []
     },
     {
       "id": "Smeta-avtopoliv-15",
       "source": "docs/Smeta-avtopoliv-15.pdf",
-      "status": "incomplete",
-      "total": null,
+      "status": "candidate-complete",
+      "total": 947566,
       "observedTotal": 947566,
-      "fullTotalMatches": null,
+      "fullTotalMatches": true,
       "knownQuantitiesMatch": true,
       "differences": [],
-      "gaps": [
-        "Main-pipe length for area >= 4: no dependable formula identified",
-        "Water outlet count for area >= 4: no dependable formula identified"
-      ]
+      "gaps": []
     },
     {
       "id": "Smeta-avtopoliv-16",
       "source": "docs/Smeta-avtopoliv-16.pdf",
-      "status": "incomplete",
-      "total": null,
+      "status": "candidate-complete",
+      "total": 962332,
       "observedTotal": 962332,
-      "fullTotalMatches": null,
+      "fullTotalMatches": true,
       "knownQuantitiesMatch": true,
       "differences": [],
-      "gaps": [
-        "Main-pipe length for area >= 4: no dependable formula identified",
-        "Water outlet count for area >= 4: no dependable formula identified"
-      ]
+      "gaps": []
     },
     {
       "id": "Smeta-avtopoliv-17",
       "source": "docs/Smeta-avtopoliv-17.pdf",
-      "status": "incomplete",
-      "total": null,
+      "status": "candidate-complete",
+      "total": 1372972,
       "observedTotal": 1372972,
-      "fullTotalMatches": null,
+      "fullTotalMatches": true,
       "knownQuantitiesMatch": true,
       "differences": [],
-      "gaps": [
-        "Main-pipe length for area >= 4: no dependable formula identified",
-        "Water outlet count for area >= 4: no dependable formula identified"
-      ]
+      "gaps": []
     },
     {
       "id": "Smeta-avtopoliv-18",
       "source": "docs/Smeta-avtopoliv-18.pdf",
-      "status": "incomplete",
-      "total": null,
+      "status": "candidate-complete",
+      "total": 1430584,
       "observedTotal": 1430584,
-      "fullTotalMatches": null,
+      "fullTotalMatches": true,
       "knownQuantitiesMatch": true,
       "differences": [],
-      "gaps": [
-        "Main-pipe length for area >= 4: no dependable formula identified",
-        "Water outlet count for area >= 4: no dependable formula identified"
-      ]
+      "gaps": []
     },
     {
       "id": "Smeta-avtopoliv-19",
       "source": "docs/Smeta-avtopoliv-19.pdf",
-      "status": "incomplete",
-      "total": null,
+      "status": "candidate-complete",
+      "total": 1109708,
       "observedTotal": 1109708,
-      "fullTotalMatches": null,
+      "fullTotalMatches": true,
       "knownQuantitiesMatch": true,
       "differences": [],
-      "gaps": [
-        "Main-pipe length for area >= 4: no dependable formula identified",
-        "Water outlet count for area >= 4: no dependable formula identified"
-      ]
+      "gaps": []
     },
     {
       "id": "Smeta-avtopoliv-20",
       "source": "docs/Smeta-avtopoliv-20.pdf",
-      "status": "incomplete",
-      "total": null,
+      "status": "candidate-complete",
+      "total": 1272032,
       "observedTotal": 1272032,
-      "fullTotalMatches": null,
+      "fullTotalMatches": true,
       "knownQuantitiesMatch": true,
       "differences": [],
-      "gaps": [
-        "Main-pipe length for area >= 4: no dependable formula identified",
-        "Water outlet count for area >= 4: no dependable formula identified"
-      ]
+      "gaps": []
     },
     {
       "id": "Smeta-avtopoliv-21",
       "source": "docs/Smeta-avtopoliv-21.pdf",
-      "status": "incomplete",
-      "total": null,
+      "status": "candidate-complete",
+      "total": 1218277,
       "observedTotal": 1218277,
-      "fullTotalMatches": null,
+      "fullTotalMatches": true,
       "knownQuantitiesMatch": true,
       "differences": [],
-      "gaps": [
-        "Main-pipe length for area >= 4: no dependable formula identified",
-        "Water outlet count for area >= 4: no dependable formula identified"
-      ]
+      "gaps": []
     },
     {
       "id": "Smeta-avtopoliv-22",
       "source": "docs/Smeta-avtopoliv-22.pdf",
-      "status": "incomplete",
-      "total": null,
+      "status": "candidate-complete",
+      "total": 1174164,
       "observedTotal": 1174164,
-      "fullTotalMatches": null,
+      "fullTotalMatches": true,
       "knownQuantitiesMatch": true,
       "differences": [],
-      "gaps": [
-        "Main-pipe length for area >= 4: no dependable formula identified",
-        "Water outlet count for area >= 4: no dependable formula identified"
-      ]
+      "gaps": []
     },
     {
       "id": "Smeta-avtopoliv-23",
       "source": "docs/Smeta-avtopoliv-23.pdf",
-      "status": "incomplete",
-      "total": null,
+      "status": "candidate-complete",
+      "total": 1254979,
       "observedTotal": 1254979,
-      "fullTotalMatches": null,
+      "fullTotalMatches": true,
       "knownQuantitiesMatch": true,
       "differences": [],
-      "gaps": [
-        "Main-pipe length for area >= 4: no dependable formula identified",
-        "Water outlet count for area >= 4: no dependable formula identified"
-      ]
+      "gaps": []
     },
     {
       "id": "Smeta-avtopoliv-24",
@@ -501,44 +447,35 @@
     {
       "id": "Smeta-avtopoliv-41",
       "source": "docs/Smeta-avtopoliv-41.pdf",
-      "status": "incomplete",
-      "total": null,
+      "status": "candidate-complete",
+      "total": 919417,
       "observedTotal": 919417,
-      "fullTotalMatches": null,
+      "fullTotalMatches": true,
       "knownQuantitiesMatch": true,
       "differences": [],
-      "gaps": [
-        "Main-pipe length for area >= 4: no dependable formula identified",
-        "Water outlet count for area >= 4: no dependable formula identified"
-      ]
+      "gaps": []
     },
     {
       "id": "Smeta-avtopoliv-42",
       "source": "docs/Smeta-avtopoliv-42.pdf",
-      "status": "incomplete",
-      "total": null,
+      "status": "candidate-complete",
+      "total": 926634,
       "observedTotal": 926634,
-      "fullTotalMatches": null,
+      "fullTotalMatches": true,
       "knownQuantitiesMatch": true,
       "differences": [],
-      "gaps": [
-        "Main-pipe length for area >= 4: no dependable formula identified",
-        "Water outlet count for area >= 4: no dependable formula identified"
-      ]
+      "gaps": []
     },
     {
       "id": "Smeta-avtopoliv-43",
       "source": "docs/Smeta-avtopoliv-43.pdf",
-      "status": "incomplete",
-      "total": null,
+      "status": "candidate-complete",
+      "total": 944873,
       "observedTotal": 944873,
-      "fullTotalMatches": null,
+      "fullTotalMatches": true,
       "knownQuantitiesMatch": true,
       "differences": [],
-      "gaps": [
-        "Main-pipe length for area >= 4: no dependable formula identified",
-        "Water outlet count for area >= 4: no dependable formula identified"
-      ]
+      "gaps": []
     },
     {
       "id": "Smeta-avtopoliv-44",
@@ -664,30 +601,24 @@
     {
       "id": "Smeta-avtopoliv-55",
       "source": "docs/Smeta-avtopoliv-55.pdf",
-      "status": "incomplete",
-      "total": null,
+      "status": "candidate-complete",
+      "total": 883606,
       "observedTotal": 883606,
-      "fullTotalMatches": null,
+      "fullTotalMatches": true,
       "knownQuantitiesMatch": true,
       "differences": [],
-      "gaps": [
-        "Main-pipe length for area >= 4: no dependable formula identified",
-        "Water outlet count for area >= 4: no dependable formula identified"
-      ]
+      "gaps": []
     },
     {
       "id": "Smeta-avtopoliv-56",
       "source": "docs/Smeta-avtopoliv-56.pdf",
-      "status": "incomplete",
-      "total": null,
+      "status": "candidate-complete",
+      "total": 871506,
       "observedTotal": 871506,
-      "fullTotalMatches": null,
+      "fullTotalMatches": true,
       "knownQuantitiesMatch": true,
       "differences": [],
-      "gaps": [
-        "Main-pipe length for area >= 4: no dependable formula identified",
-        "Water outlet count for area >= 4: no dependable formula identified"
-      ]
+      "gaps": []
     },
     {
       "id": "Smeta-avtopoliv",

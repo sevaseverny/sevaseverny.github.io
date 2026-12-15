@@ -4,8 +4,11 @@ export function dripQuantities({lawnAreaSotka,plants=[]},settings=defaultSetting
  const rules=settings.quantities.drip.plantingTypes;
  if(plants.some(p=>!Object.hasOwn(rules,p)))throw new Error('Unknown planting type');
  const sum=key=>plants.reduce((n,p)=>n+(rules[p][key]??0),0);
- if(plants.some(p=>(rules[p].compensatedHosePerLawnSotka??0)>0)&&(!Number.isFinite(lawnAreaSotka)||lawnAreaSotka<=0))throw new Error('Для нормы шланга на сотку нужна площадь');
- const result={dripLines:Number(plants.some(p=>rules[p].sharedLine))+plants.filter(p=>!rules[p].sharedLine).length,compensatedHose:sum('compensatedHose')+sum('compensatedHosePerLawnSotka')*(lawnAreaSotka??0),plantingTypes:plants.length};
+ const effectiveArea=lawnAreaSotka>0?lawnAreaSotka:settings.extrapolation?.enabled?settings.extrapolation.noLawnReferenceArea:0;
+ const needsArea=plants.some(p=>(rules[p].compensatedHosePerLawnSotka??0)>0&&(lawnAreaSotka>0||!Object.hasOwn(rules[p],'compensatedHoseWithoutLawn')));
+ if(needsArea&&(!Number.isFinite(effectiveArea)||effectiveArea<=0))throw new Error('Для нормы шланга на сотку нужна площадь');
+ const compensatedHose=plants.reduce((n,p)=>n+(lawnAreaSotka>0||!Object.hasOwn(rules[p],'compensatedHoseWithoutLawn')?(rules[p].compensatedHose??0)+(rules[p].compensatedHosePerLawnSotka??0)*effectiveArea:rules[p].compensatedHoseWithoutLawn),0);
+ const result={dripLines:Number(plants.some(p=>rules[p].sharedLine))+plants.filter(p=>!rules[p].sharedLine).length,compensatedHose,plantingTypes:plants.length};
  for(const key of ['blankHose','tee16','tee25','elbow16','elbow25','stakes','taps','endCaps'])result[key]=sum(key);
  return result;
 }

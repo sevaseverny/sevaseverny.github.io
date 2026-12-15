@@ -637,6 +637,31 @@
       "active": true,
       "sourceStatus": "archive-confirmed",
       "note": "Default reconstructed from archived estimates"
+    },
+    {
+      "id": "tank-sl-2000",
+      "name": "Емкость SL 2000 литров Polimer group",
+      "currency": "RUB",
+      "basePrice": 42400,
+      "active": true,
+      "sourceStatus": "customer-estimate-15-sotka"
+    },
+    {
+      "id": "pump-aquario-220-10p",
+      "name": "Насос Aquario AMH-220-10P",
+      "currency": "RUB",
+      "basePrice": 29600,
+      "active": true,
+      "sourceStatus": "customer-estimate-15-sotka"
+    },
+    {
+      "id": "controller-phc-2401",
+      "name": "Wi-fi пульт управления Hunter PHC-2401-E наруж (24 зон)",
+      "currency": "USD",
+      "basePrice": 1493.52,
+      "active": true,
+      "sourceStatus": "batch-04-reconstructed",
+      "note": "USD cents reconstructed from displayed row 117931 RUB and discounted section 155866 RUB; not independently verified supplier price"
     }
   ],
   "thresholds": {
@@ -662,44 +687,27 @@
         {
           "from": 1,
           "to": 3,
-          "rate": 10000,
-          "sourceStatus": "archive-confirmed"
+          "rate": 10000
         },
         {
           "from": 4,
-          "to": 4,
-          "rate": 9000,
-          "sourceStatus": "archive-confirmed"
-        },
-        {
-          "from": 5,
-          "to": 7,
-          "rate": null,
-          "sourceStatus": "unresolved"
-        },
-        {
-          "from": 8,
           "to": 8,
-          "rate": 9000,
-          "sourceStatus": "archive-confirmed"
+          "rate": 9000
         },
         {
           "from": 9,
           "to": 20,
-          "rate": 7000,
-          "sourceStatus": "archive-confirmed"
+          "rate": 7000
         },
         {
           "from": 21,
           "to": 30,
-          "rate": 6000,
-          "sourceStatus": "archive-confirmed"
+          "rate": 6000
         },
         {
           "from": 31,
           "to": 50,
-          "rate": 5000,
-          "sourceStatus": "archive-confirmed"
+          "rate": 5000
         }
       ],
       "unit": "₽ / сотка"
@@ -796,7 +804,8 @@
           "elbow25": 4,
           "stakes": 150,
           "taps": 4,
-          "endCaps": 2
+          "endCaps": 2,
+          "compensatedHoseWithoutLawn": 150
         },
         "Клумбы": {
           "sharedLine": false,
@@ -869,6 +878,125 @@
           "rotors": 0,
           "mp": 20,
           "staticNozzles": 0
+        },
+        {
+          "from": 7,
+          "to": 7,
+          "rotors": 0,
+          "mp": 40,
+          "staticNozzles": 0
+        },
+        {
+          "from": 8,
+          "to": 8,
+          "rotors": 0,
+          "mp": 40,
+          "staticNozzles": 0
+        },
+        {
+          "from": 9,
+          "to": 9,
+          "rotors": 0,
+          "mp": 40,
+          "staticNozzles": 9
+        },
+        {
+          "from": 10,
+          "to": 10,
+          "rotors": 0,
+          "mp": 40,
+          "staticNozzles": 9
+        },
+        {
+          "from": 12,
+          "to": 12,
+          "rotors": 0,
+          "mp": 40,
+          "staticNozzles": 9
+        },
+        {
+          "from": 15,
+          "to": 15,
+          "rotors": 0,
+          "mp": 50,
+          "staticNozzles": 9
+        },
+        {
+          "from": 19,
+          "to": 19,
+          "rotors": 0,
+          "mp": 98,
+          "staticNozzles": 12
+        },
+        {
+          "from": 20,
+          "to": 20,
+          "rotors": 0,
+          "mp": 98,
+          "staticNozzles": 12
+        },
+        {
+          "from": 21,
+          "to": 21,
+          "rotors": 0,
+          "mp": 98,
+          "staticNozzles": 12
+        },
+        {
+          "from": 22,
+          "to": 22,
+          "rotors": 0,
+          "mp": 112,
+          "staticNozzles": 12
+        },
+        {
+          "from": 23,
+          "to": 23,
+          "rotors": 0,
+          "mp": 112,
+          "staticNozzles": 12
+        },
+        {
+          "from": 24,
+          "to": 24,
+          "rotors": 0,
+          "mp": 112,
+          "staticNozzles": 12
+        },
+        {
+          "from": 35,
+          "to": 35,
+          "rotors": 0,
+          "mp": 154,
+          "staticNozzles": 24
+        },
+        {
+          "from": 38,
+          "to": 38,
+          "rotors": 0,
+          "mp": 168,
+          "staticNozzles": 24
+        },
+        {
+          "from": 39,
+          "to": 39,
+          "rotors": 0,
+          "mp": 168,
+          "staticNozzles": 24
+        },
+        {
+          "from": 49,
+          "to": 49,
+          "rotors": 0,
+          "mp": 210,
+          "staticNozzles": 36
+        },
+        {
+          "from": 50,
+          "to": 50,
+          "rotors": 0,
+          "mp": 224,
+          "staticNozzles": 36
         }
       ],
       "Нестандартный рельеф": [
@@ -878,11 +1006,47 @@
           "rotors": 0,
           "mp": 10,
           "staticNozzles": 9
+        },
+        {
+          "from": 8,
+          "to": 8,
+          "rotors": 0,
+          "mp": 20,
+          "staticNozzles": 18
+        },
+        {
+          "from": 15,
+          "to": 15,
+          "rotors": 0,
+          "mp": 30,
+          "staticNozzles": 27
+        },
+        {
+          "from": 16,
+          "to": 16,
+          "rotors": 0,
+          "mp": 40,
+          "staticNozzles": 27
+        },
+        {
+          "from": 17,
+          "to": 17,
+          "rotors": 0,
+          "mp": 56,
+          "staticNozzles": 36
+        },
+        {
+          "from": 37,
+          "to": 37,
+          "rotors": 0,
+          "mp": 98,
+          "staticNozzles": 84
         }
       ]
     },
     "noLawnAllowed": [
-      "Кустарники"
+      "Кустарники",
+      "Туи вдоль забора"
     ]
   },
   "discounts": {
@@ -1018,6 +1182,114 @@
           "to": 3,
           "productId": "product-001-емкость-s-1000-литров-polimer-group",
           "quantity": 1
+        },
+        {
+          "from": 7,
+          "to": 7,
+          "productId": "tank-sl-2000",
+          "quantity": 1
+        },
+        {
+          "from": 8,
+          "to": 8,
+          "productId": "tank-sl-2000",
+          "quantity": 1
+        },
+        {
+          "from": 9,
+          "to": 9,
+          "productId": "tank-sl-2000",
+          "quantity": 1
+        },
+        {
+          "from": 10,
+          "to": 10,
+          "productId": "tank-sl-2000",
+          "quantity": 1
+        },
+        {
+          "from": 12,
+          "to": 12,
+          "productId": "tank-sl-2000",
+          "quantity": 1
+        },
+        {
+          "from": 13,
+          "to": 13,
+          "productId": "tank-sl-2000",
+          "quantity": 1
+        },
+        {
+          "from": 14,
+          "to": 14,
+          "productId": "tank-sl-2000",
+          "quantity": 1
+        },
+        {
+          "from": 15,
+          "to": 15,
+          "productId": "tank-sl-2000",
+          "quantity": 1
+        },
+        {
+          "from": 16,
+          "to": 16,
+          "productId": "tank-sl-2000",
+          "quantity": 1
+        },
+        {
+          "from": 17,
+          "to": 17,
+          "productId": "tank-sl-2000",
+          "quantity": 1
+        },
+        {
+          "from": 18,
+          "to": 18,
+          "productId": "tank-sl-2000",
+          "quantity": 1
+        },
+        {
+          "from": 19,
+          "to": 19,
+          "productId": "tank-sl-2000",
+          "quantity": 2
+        },
+        {
+          "from": 20,
+          "to": 20,
+          "productId": "tank-sl-2000",
+          "quantity": 2
+        },
+        {
+          "from": 21,
+          "to": 21,
+          "productId": "tank-sl-2000",
+          "quantity": 2
+        },
+        {
+          "from": 22,
+          "to": 22,
+          "productId": "tank-sl-2000",
+          "quantity": 2
+        },
+        {
+          "from": 23,
+          "to": 23,
+          "productId": "tank-sl-2000",
+          "quantity": 2
+        },
+        {
+          "from": 25,
+          "to": 25,
+          "productId": "tank-sl-2000",
+          "quantity": 2
+        },
+        {
+          "from": 30,
+          "to": 30,
+          "productId": "tank-sl-2000",
+          "quantity": 3
         }
       ]
     },
@@ -1036,8 +1308,32 @@
           "quantity": 1
         },
         {
-          "from": 15,
+          "from": 14,
           "to": 31,
+          "productId": "product-045-насос-espa-aspri-35-4-m",
+          "quantity": 1
+        },
+        {
+          "from": 35,
+          "to": 35,
+          "productId": "product-045-насос-espa-aspri-35-4-m",
+          "quantity": 1
+        },
+        {
+          "from": 38,
+          "to": 38,
+          "productId": "product-045-насос-espa-aspri-35-4-m",
+          "quantity": 1
+        },
+        {
+          "from": 39,
+          "to": 39,
+          "productId": "product-045-насос-espa-aspri-35-4-m",
+          "quantity": 1
+        },
+        {
+          "from": 40,
+          "to": 40,
           "productId": "product-045-насос-espa-aspri-35-4-m",
           "quantity": 1
         },
@@ -1056,9 +1352,123 @@
           "quantity": 1
         },
         {
+          "from": 7,
+          "to": 7,
+          "productId": "product-068-насос-aquario-amh-150-9p",
+          "quantity": 1
+        },
+        {
+          "from": 8,
+          "to": 8,
+          "productId": "product-068-насос-aquario-amh-150-9p",
+          "quantity": 1
+        },
+        {
+          "from": 9,
+          "to": 9,
+          "productId": "product-068-насос-aquario-amh-150-9p",
+          "quantity": 1
+        },
+        {
+          "from": 10,
+          "to": 10,
+          "productId": "product-068-насос-aquario-amh-150-9p",
+          "quantity": 1
+        },
+        {
           "from": 11,
           "to": 11,
           "productId": "product-068-насос-aquario-amh-150-9p",
+          "quantity": 1
+        },
+        {
+          "from": 12,
+          "to": 12,
+          "productId": "product-068-насос-aquario-amh-150-9p",
+          "quantity": 1
+        },
+        {
+          "from": 13,
+          "to": 13,
+          "productId": "pump-aquario-220-10p",
+          "quantity": 1
+        },
+        {
+          "from": 14,
+          "to": 14,
+          "productId": "pump-aquario-220-10p",
+          "quantity": 1
+        },
+        {
+          "from": 15,
+          "to": 15,
+          "productId": "pump-aquario-220-10p",
+          "quantity": 1
+        },
+        {
+          "from": 16,
+          "to": 16,
+          "productId": "pump-aquario-220-10p",
+          "quantity": 1
+        },
+        {
+          "from": 17,
+          "to": 17,
+          "productId": "pump-aquario-220-10p",
+          "quantity": 1
+        },
+        {
+          "from": 18,
+          "to": 18,
+          "productId": "pump-aquario-220-10p",
+          "quantity": 1
+        },
+        {
+          "from": 19,
+          "to": 19,
+          "productId": "pump-aquario-220-10p",
+          "quantity": 1
+        },
+        {
+          "from": 20,
+          "to": 20,
+          "productId": "pump-aquario-220-10p",
+          "quantity": 1
+        },
+        {
+          "from": 21,
+          "to": 21,
+          "productId": "pump-aquario-220-10p",
+          "quantity": 1
+        },
+        {
+          "from": 22,
+          "to": 22,
+          "productId": "pump-aquario-220-10p",
+          "quantity": 1
+        },
+        {
+          "from": 23,
+          "to": 23,
+          "productId": "pump-aquario-220-10p",
+          "quantity": 1
+        },
+        {
+          "from": 25,
+          "to": 25,
+          "productId": "pump-aquario-220-10p",
+          "quantity": 1
+        },
+        {
+          "from": 30,
+          "to": 30,
+          "productId": "pump-aquario-220-10p",
+          "quantity": 1
+        },
+        {
+          "from": 37,
+          "to": 37,
+          "productId": "pump-aquario-220-10p",
           "quantity": 1
         }
       ]
@@ -1093,6 +1503,10 @@
         {
           "capacity": 12,
           "productId": "product-064-wi-fi-пульт-управления-hunter-phc-1201-e-н"
+        },
+        {
+          "capacity": 24,
+          "productId": "controller-phc-2401"
         }
       ],
       "wireless": [
@@ -1117,7 +1531,8 @@
       "wirelessSplitRemainders": [
         3,
         5
-      ]
+      ],
+      "classicBalancedRepeat": true
     },
     "accessories": {
       "tank": [
@@ -1241,5 +1656,259 @@
       "headElbow": "product-050-угол-pn-16-32х3-4-в",
       "headTee": "product-051-тройник-pn-16-32х3-4-вх32"
     }
-  }
+  },
+  "extrapolation": {
+    "enabled": true,
+    "sourceStatus": "user-authorized-estimation-2026-12-14",
+    "description": "Оценочная модель: линейная интерполяция количеств между наблюдениями; масштабирование форм по площади; явные диапазоны подбора оборудования. Не исходный алгоритм и не гидравлический проект.",
+    "shapeScalePower": 1,
+    "noLawnReferenceArea": 2,
+    "wifiRepeat": true,
+    "maxLines": 200,
+    "earthworkRate": 9000,
+    "layoutAnchors": [
+      {
+        "area": 1,
+        "mainMeters": 50,
+        "outlets": 1
+      },
+      {
+        "area": 2,
+        "mainMeters": 50,
+        "outlets": 1
+      },
+      {
+        "area": 3,
+        "mainMeters": 100,
+        "outlets": 2
+      },
+      {
+        "area": 4,
+        "mainMeters": 150,
+        "outlets": 2
+      },
+      {
+        "area": 8,
+        "mainMeters": 200,
+        "outlets": 3
+      },
+      {
+        "area": 9,
+        "mainMeters": 200,
+        "outlets": 4
+      },
+      {
+        "area": 10,
+        "mainMeters": 200,
+        "outlets": 4
+      },
+      {
+        "area": 11,
+        "mainMeters": 250,
+        "outlets": 4
+      },
+      {
+        "area": 12,
+        "mainMeters": 250,
+        "outlets": 4
+      },
+      {
+        "area": 13,
+        "mainMeters": 250,
+        "outlets": 4
+      },
+      {
+        "area": 14,
+        "mainMeters": 300,
+        "outlets": 4
+      },
+      {
+        "area": 15,
+        "mainMeters": 300,
+        "outlets": 5
+      },
+      {
+        "area": 16,
+        "mainMeters": 300,
+        "outlets": 5
+      },
+      {
+        "area": 17,
+        "mainMeters": 300,
+        "outlets": 5
+      },
+      {
+        "area": 18,
+        "mainMeters": 350,
+        "outlets": 5
+      },
+      {
+        "area": 19,
+        "mainMeters": 350,
+        "outlets": 5
+      },
+      {
+        "area": 20,
+        "mainMeters": 350,
+        "outlets": 5
+      },
+      {
+        "area": 21,
+        "mainMeters": 400,
+        "outlets": 6
+      },
+      {
+        "area": 22,
+        "mainMeters": 400,
+        "outlets": 6
+      },
+      {
+        "area": 23,
+        "mainMeters": 400,
+        "outlets": 7
+      },
+      {
+        "area": 24,
+        "mainMeters": 400,
+        "outlets": 7
+      },
+      {
+        "area": 25,
+        "mainMeters": 450,
+        "outlets": 7
+      },
+      {
+        "area": 30,
+        "mainMeters": 500,
+        "outlets": 7
+      },
+      {
+        "area": 31,
+        "mainMeters": 500,
+        "outlets": 7
+      },
+      {
+        "area": 35,
+        "mainMeters": 550,
+        "outlets": 8
+      },
+      {
+        "area": 37,
+        "mainMeters": 550,
+        "outlets": 8
+      },
+      {
+        "area": 38,
+        "mainMeters": 600,
+        "outlets": 8
+      },
+      {
+        "area": 39,
+        "mainMeters": 600,
+        "outlets": 9
+      },
+      {
+        "area": 40,
+        "mainMeters": 600,
+        "outlets": 9
+      },
+      {
+        "area": 50,
+        "mainMeters": 700,
+        "outlets": 10
+      }
+    ],
+    "equipment": {
+      "tank": {
+        "standard": [
+          {
+            "from": 0,
+            "to": 3,
+            "productId": "product-001-емкость-s-1000-литров-polimer-group",
+            "quantity": 1
+          },
+          {
+            "from": 4,
+            "to": 18,
+            "productId": "product-043-емкость-r-2000-литров-polimer-group",
+            "quantity": 1
+          },
+          {
+            "from": 19,
+            "to": 30,
+            "productId": "product-043-емкость-r-2000-литров-polimer-group",
+            "quantity": 2
+          },
+          {
+            "from": 31,
+            "to": 50,
+            "productId": "product-043-емкость-r-2000-литров-polimer-group",
+            "quantity": 3
+          }
+        ],
+        "economy": [
+          {
+            "from": 19,
+            "to": 30,
+            "productId": "product-069-емкость-g-2000-литров-polimer-group",
+            "quantity": 2
+          },
+          {
+            "from": 31,
+            "to": 50,
+            "productId": "product-069-емкость-g-2000-литров-polimer-group",
+            "quantity": 3
+          }
+        ]
+      },
+      "pump": {
+        "premium": [
+          {
+            "from": 5,
+            "to": 7,
+            "productId": "product-055-насос-espa-aspri-25-5-m",
+            "quantity": 1
+          },
+          {
+            "from": 12,
+            "to": 14,
+            "productId": "product-045-насос-espa-aspri-35-4-m",
+            "quantity": 1
+          },
+          {
+            "from": 32,
+            "to": 49,
+            "productId": "product-054-насос-espa-aspri-35-5-m",
+            "quantity": 1
+          }
+        ],
+        "standard": [
+          {
+            "from": 0,
+            "to": 4,
+            "productId": "product-066-насос-aquario-amh-125-6p",
+            "quantity": 1
+          },
+          {
+            "from": 5,
+            "to": 50,
+            "productId": "product-068-насос-aquario-amh-150-9p",
+            "quantity": 1
+          }
+        ]
+      }
+    },
+    "complexShape": {
+      "mpAreaStep": 4,
+      "mpZoneOffset": 2,
+      "staticOffset": 9,
+      "staticAreaStep": 15
+    },
+    "terrainShape": {
+      "areaStep": 6,
+      "largeExtraMpZones": 0,
+      "mpAreaStep": 5
+    }
+  },
+  "calculationRevision": 11
 }

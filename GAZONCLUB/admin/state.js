@@ -34,7 +34,7 @@ function createAdminState(defaults,storage,validate,calculate,migrate=value=>val
    }else{const value=get(defaults,path);if(value===undefined)throw new Error('Нет заводского значения');put(draft,path,structuredClone(value));}
   },
   resetSection(section){
-   const paths={products:[['products']],rules:[['equipmentRules'],['productRoles'],['thresholds','area'],['thresholds','sprinklerDiameter']],quantity:[['quantities']],labor:[['labor'],['thresholds','earthwork'],['thresholds','travel']],discounts:[['discounts'],['thresholds','discounts']],rates:[['rates'],['money']]};
+   const paths={products:[['products']],rules:[['equipmentRules'],['productRoles'],['thresholds','area'],['thresholds','sprinklerDiameter']],quantity:[['quantities'],['extrapolation']],labor:[['labor'],['thresholds','earthwork'],['thresholds','travel']],discounts:[['discounts'],['thresholds','discounts']],rates:[['rates'],['money']]};
    if(!paths[section])throw new Error('Неизвестный раздел');
    if(section==='products'){
     // Keep custom positions referenced by rules; do not create dangling IDs.

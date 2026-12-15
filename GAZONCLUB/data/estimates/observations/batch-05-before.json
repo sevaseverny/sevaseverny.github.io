@@ -1,0 +1,645 @@
+{
+  "phase": "before",
+  "note": "Shipped-model predictions before corrections; proposed 5/6 terrain hypothesis was stated before receiving PDFs",
+  "candidate": [
+    {
+      "id": "terrain-11",
+      "predeclaredHypothesis": "MP ceil(area/5); static ceil(area/6)",
+      "heads": [
+        0,
+        30,
+        18
+      ],
+      "expected": [
+        0,
+        30,
+        18
+      ]
+    },
+    {
+      "id": "terrain-25",
+      "predeclaredHypothesis": "MP ceil(area/5); static ceil(area/6)",
+      "heads": [
+        0,
+        70,
+        60
+      ],
+      "expected": [
+        0,
+        70,
+        60
+      ]
+    }
+  ],
+  "results": [
+    {
+      "id": "terrain-11",
+      "input": {
+        "lawnEnabled": true,
+        "lawnAreaSotka": 11,
+        "plants": [],
+        "shape": "Нестандартный рельеф",
+        "tankTier": "Premium",
+        "pumpTier": "Premium",
+        "control": "Классический пульт"
+      },
+      "predictedTotal": 542846,
+      "expectedTotal": 603157,
+      "difference": -60311,
+      "differences": [
+        {
+          "label": "heads",
+          "actual": [
+            0,
+            20,
+            18
+          ],
+          "expected": [
+            0,
+            30,
+            18
+          ]
+        },
+        {
+          "label": "lines",
+          "actual": 4,
+          "expected": 5
+        },
+        {
+          "label": "branchLength",
+          "actual": 183,
+          "expected": 243
+        },
+        {
+          "label": "materials",
+          "actual": 321346,
+          "expected": 359657
+        },
+        {
+          "label": "labor",
+          "actual": 221500,
+          "expected": 243500
+        },
+        {
+          "label": "total",
+          "actual": 542846,
+          "expected": 603157
+        },
+        {
+          "label": "Система управления total",
+          "actual": 29498,
+          "expected": 35041
+        },
+        {
+          "label": "Система управления rows",
+          "actual": [
+            "[1,0]",
+            "[1,18998]",
+            "[4,13777]"
+          ],
+          "expected": [
+            "[1,0]",
+            "[1,21713]",
+            "[5,17222]"
+          ]
+        },
+        {
+          "label": "Спринклерная система total",
+          "actual": 59765,
+          "expected": 80686
+        },
+        {
+          "label": "Спринклерная система rows",
+          "actual": [
+            "[18,3880]",
+            "[20,28679]",
+            "[38,14643]",
+            "[38,19203]"
+          ],
+          "expected": [
+            "[18,3880]",
+            "[30,43018]",
+            "[48,18496]",
+            "[48,24257]"
+          ]
+        },
+        {
+          "label": "Фитинги и короба total",
+          "actual": 21076,
+          "expected": 26472
+        },
+        {
+          "label": "Фитинги и короба rows",
+          "actual": [
+            "[30,8487]",
+            "[4,1237]",
+            "[4,1390]",
+            "[4,1546]",
+            "[4,1790]",
+            "[4,5200]",
+            "[4,691]",
+            "[4,892]",
+            "[8,2183]"
+          ],
+          "expected": [
+            "[10,2729]",
+            "[38,10751]",
+            "[5,1114]",
+            "[5,1546]",
+            "[5,1738]",
+            "[5,1933]",
+            "[5,2238]",
+            "[5,6500]",
+            "[5,864]"
+          ]
+        },
+        {
+          "label": "Трубы и электрокабель total",
+          "actual": 41415,
+          "expected": 47865
+        },
+        {
+          "label": "Трубы и электрокабель rows",
+          "actual": [
+            "[100,10000]",
+            "[183,10065]",
+            "[250,18750]",
+            "[40,2600]"
+          ],
+          "expected": [
+            "[125,12500]",
+            "[243,13365]",
+            "[250,18750]",
+            "[50,3250]"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "terrain-25",
+      "input": {
+        "lawnEnabled": true,
+        "lawnAreaSotka": 25,
+        "plants": [],
+        "shape": "Нестандартный рельеф",
+        "tankTier": "Premium",
+        "pumpTier": "Premium",
+        "control": "Классический пульт"
+      },
+      "predictedTotal": 1224394,
+      "expectedTotal": 1172113,
+      "difference": 52281,
+      "differences": [
+        {
+          "label": "heads",
+          "actual": [
+            0,
+            84,
+            60
+          ],
+          "expected": [
+            0,
+            70,
+            60
+          ]
+        },
+        {
+          "label": "lines",
+          "actual": 11,
+          "expected": 10
+        },
+        {
+          "label": "branchLength",
+          "actual": 714,
+          "expected": 630
+        },
+        {
+          "label": "materials",
+          "actual": 778894,
+          "expected": 728613
+        },
+        {
+          "label": "labor",
+          "actual": 445500,
+          "expected": 443500
+        },
+        {
+          "label": "total",
+          "actual": 1224394,
+          "expected": 1172113
+        },
+        {
+          "label": "Система управления total",
+          "actual": 74625,
+          "expected": 71525
+        },
+        {
+          "label": "Система управления rows",
+          "actual": [
+            "[1,0]",
+            "[1,45029]",
+            "[11,37887]"
+          ],
+          "expected": [
+            "[1,0]",
+            "[1,45029]",
+            "[10,34443]"
+          ]
+        },
+        {
+          "label": "Спринклерная система total",
+          "actual": 235479,
+          "expected": 206189
+        },
+        {
+          "label": "Спринклерная система rows",
+          "actual": [
+            "[144,55488]",
+            "[144,72771]",
+            "[60,12934]",
+            "[84,120451]"
+          ],
+          "expected": [
+            "[130,50093]",
+            "[130,65696]",
+            "[60,12934]",
+            "[70,100376]"
+          ]
+        },
+        {
+          "label": "Фитинги и короба total",
+          "actual": 89471,
+          "expected": 81030
+        },
+        {
+          "label": "Фитинги и короба rows",
+          "actual": [
+            "[11,14300]",
+            "[11,2452]",
+            "[11,4253]",
+            "[11,4353]",
+            "[11,4923]",
+            "[11,7355]",
+            "[11,8636]",
+            "[122,45836]",
+            "[22,7305]"
+          ],
+          "expected": [
+            "[10,13000]",
+            "[10,2229]",
+            "[10,3866]",
+            "[10,3957]",
+            "[10,4476]",
+            "[10,6686]",
+            "[10,7851]",
+            "[110,41328]",
+            "[20,6641]"
+          ]
+        },
+        {
+          "label": "Трубы и электрокабель total",
+          "actual": 133200,
+          "expected": 123750
+        },
+        {
+          "label": "Трубы и электрокабель rows",
+          "actual": [
+            "[110,7150]",
+            "[275,27500]",
+            "[450,45000]",
+            "[714,53550]"
+          ],
+          "expected": [
+            "[100,6500]",
+            "[250,25000]",
+            "[450,45000]",
+            "[630,47250]"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "complex-40",
+      "input": {
+        "lawnEnabled": true,
+        "lawnAreaSotka": 40,
+        "plants": [],
+        "shape": "Сложная много посадок",
+        "tankTier": "Premium",
+        "pumpTier": "Premium",
+        "control": "Классический пульт"
+      },
+      "predictedTotal": 1700717,
+      "expectedTotal": 1658231,
+      "difference": 42486,
+      "differences": [
+        {
+          "label": "materials",
+          "actual": 1108217,
+          "expected": 1065731
+        },
+        {
+          "label": "total",
+          "actual": 1700717,
+          "expected": 1658231
+        },
+        {
+          "label": "Насосное оборудование total",
+          "actual": 109020,
+          "expected": 98831
+        },
+        {
+          "label": "Насосное оборудование rows",
+          "actual": [
+            "[1,13100]",
+            "[1,5500]",
+            "[1,6000]",
+            "[1,84420]"
+          ],
+          "expected": [
+            "[1,13100]",
+            "[1,5500]",
+            "[1,6000]",
+            "[1,74231]"
+          ]
+        },
+        {
+          "label": "Система управления total",
+          "actual": 120465,
+          "expected": 88168
+        },
+        {
+          "label": "Система управления rows",
+          "actual": [
+            "[1,0]",
+            "[15,51665]",
+            "[2,90059]"
+          ],
+          "expected": [
+            "[1,0]",
+            "[15,51665]",
+            "[2,52062]"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "complex-standard-19",
+      "input": {
+        "lawnEnabled": true,
+        "lawnAreaSotka": 19,
+        "plants": [],
+        "shape": "Сложная много посадок",
+        "tankTier": "Standard",
+        "pumpTier": "Standard",
+        "control": "Классический пульт"
+      },
+      "predictedTotal": 917283,
+      "expectedTotal": 989515,
+      "difference": -72232,
+      "differences": [
+        {
+          "label": "heads",
+          "actual": [
+            0,
+            84,
+            12
+          ],
+          "expected": [
+            0,
+            98,
+            12
+          ]
+        },
+        {
+          "label": "lines",
+          "actual": 7,
+          "expected": 8
+        },
+        {
+          "label": "branchLength",
+          "actual": 546,
+          "expected": 630
+        },
+        {
+          "label": "materials",
+          "actual": 567783,
+          "expected": 615015
+        },
+        {
+          "label": "labor",
+          "actual": 349500,
+          "expected": 374500
+        },
+        {
+          "label": "total",
+          "actual": 917283,
+          "expected": 989515
+        },
+        {
+          "label": "Накопительные емкости total",
+          "actual": 98350,
+          "expected": 93150
+        },
+        {
+          "label": "Накопительные емкости rows",
+          "actual": [
+            "[1,1650]",
+            "[1,1700]",
+            "[1,2000]",
+            "[1,400]",
+            "[2,2600]",
+            "[2,90000]"
+          ],
+          "expected": [
+            "[1,1650]",
+            "[1,1700]",
+            "[1,2000]",
+            "[1,400]",
+            "[2,2600]",
+            "[2,84800]"
+          ]
+        },
+        {
+          "label": "Насосное оборудование total",
+          "actual": 45250,
+          "expected": 47400
+        },
+        {
+          "label": "Насосное оборудование rows",
+          "actual": [
+            "[1,27450]",
+            "[1,5500]",
+            "[1,6000]",
+            "[1,6300]"
+          ],
+          "expected": [
+            "[1,29600]",
+            "[1,5500]",
+            "[1,6000]",
+            "[1,6300]"
+          ]
+        },
+        {
+          "label": "Система управления total",
+          "actual": 45127,
+          "expected": 48227
+        },
+        {
+          "label": "Система управления rows",
+          "actual": [
+            "[1,0]",
+            "[1,26031]",
+            "[7,24110]"
+          ],
+          "expected": [
+            "[1,0]",
+            "[1,26031]",
+            "[8,27554]"
+          ]
+        },
+        {
+          "label": "Спринклерная система total",
+          "actual": 187689,
+          "expected": 216980
+        },
+        {
+          "label": "Спринклерная система rows",
+          "actual": [
+            "[12,2587]",
+            "[84,120451]",
+            "[96,36992]",
+            "[96,48514]"
+          ],
+          "expected": [
+            "[110,42387]",
+            "[110,55589]",
+            "[12,2587]",
+            "[98,140526]"
+          ]
+        },
+        {
+          "label": "Фитинги и короба total",
+          "actual": 58412,
+          "expected": 66853
+        },
+        {
+          "label": "Фитинги и короба rows",
+          "actual": [
+            "[14,4649]",
+            "[7,1560]",
+            "[7,2706]",
+            "[7,2770]",
+            "[7,3133]",
+            "[7,4680]",
+            "[7,5495]",
+            "[7,9100]",
+            "[82,30808]"
+          ],
+          "expected": [
+            "[16,5313]",
+            "[8,10400]",
+            "[8,1783]",
+            "[8,3093]",
+            "[8,3166]",
+            "[8,3581]",
+            "[8,5349]",
+            "[8,6281]",
+            "[94,35316]"
+          ]
+        },
+        {
+          "label": "Трубы и электрокабель total",
+          "actual": 98000,
+          "expected": 107450
+        },
+        {
+          "label": "Трубы и электрокабель rows",
+          "actual": [
+            "[175,17500]",
+            "[350,35000]",
+            "[546,40950]",
+            "[70,4550]"
+          ],
+          "expected": [
+            "[200,20000]",
+            "[350,35000]",
+            "[630,47250]",
+            "[80,5200]"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "complex-standard-20",
+      "input": {
+        "lawnEnabled": true,
+        "lawnAreaSotka": 20,
+        "plants": [],
+        "shape": "Сложная много посадок",
+        "tankTier": "Standard",
+        "pumpTier": "Standard",
+        "control": "Классический пульт"
+      },
+      "predictedTotal": 999565,
+      "expectedTotal": 996515,
+      "difference": 3050,
+      "differences": [
+        {
+          "label": "materials",
+          "actual": 618065,
+          "expected": 615015
+        },
+        {
+          "label": "total",
+          "actual": 999565,
+          "expected": 996515
+        },
+        {
+          "label": "Накопительные емкости total",
+          "actual": 98350,
+          "expected": 93150
+        },
+        {
+          "label": "Накопительные емкости rows",
+          "actual": [
+            "[1,1650]",
+            "[1,1700]",
+            "[1,2000]",
+            "[1,400]",
+            "[2,2600]",
+            "[2,90000]"
+          ],
+          "expected": [
+            "[1,1650]",
+            "[1,1700]",
+            "[1,2000]",
+            "[1,400]",
+            "[2,2600]",
+            "[2,84800]"
+          ]
+        },
+        {
+          "label": "Насосное оборудование total",
+          "actual": 45250,
+          "expected": 47400
+        },
+        {
+          "label": "Насосное оборудование rows",
+          "actual": [
+            "[1,27450]",
+            "[1,5500]",
+            "[1,6000]",
+            "[1,6300]"
+          ],
+          "expected": [
+            "[1,29600]",
+            "[1,5500]",
+            "[1,6000]",
+            "[1,6300]"
+          ]
+        }
+      ]
+    }
+  ]
+}

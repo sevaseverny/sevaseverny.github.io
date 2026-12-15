@@ -38,6 +38,17 @@ html{scroll-behavior:smooth}
 .container .contacts .invitation-link{box-sizing:border-box;width:auto;height:78px;padding:0 30px;border-radius:999px;text-indent:0;align-items:center;justify-content:center;color:#fff;text-decoration:none;white-space:nowrap;font-size:17px}
 @media(max-width:1280px){.container .contacts .invitation-link{height:64px;padding:0 26px;font-size:16px}}
 @media(max-width:800px){.container .contacts .invitation-link{height:52px;padding:0 22px;font-size:15px}}
+.hero-socials,.hero-actions{display:flex;align-items:center;justify-content:center;gap:10px;flex-shrink:0}
+.container .contacts{box-sizing:border-box;max-width:100%}
+.container .contacts button.invitation-link{font-family:inherit;cursor:pointer}
+.sponsorship-dialog{position:fixed;inset:auto 32px 32px auto;box-sizing:border-box;width:560px;max-width:calc(100% - 64px);max-height:calc(100dvh - 64px);margin:0;padding:48px;border:0;background:#f7ead7;color:#580b1b;overflow:auto;font-family:'Sweet Sans Pro:Regular',sans-serif}
+@media(max-width:640px){.sponsorship-dialog{inset:auto 16px 16px 16px;width:auto;max-width:none;max-height:calc(100dvh - 32px)}}
+.sponsorship-dialog::backdrop{background:rgba(15,3,9,.2)}
+.sponsorship-heading{font-family:'Sweet Sans Pro:Regular',sans-serif;font-size:42px;font-weight:400;line-height:1.12;letter-spacing:-1.4px;margin:0 32px 28px 0;color:#580b1b}
+.sponsorship-close{position:absolute;top:14px;right:14px;display:flex;align-items:center;justify-content:center;width:40px;height:40px;padding:0;border:0;background:transparent;color:#580b1b;font:32px/1 'Sweet Sans Pro:Regular',sans-serif;cursor:pointer}
+.sponsorship-dialog .sponsorship-form{grid-template-columns:minmax(0,1fr)}
+html:has(.sponsorship-dialog[open]){overflow:hidden}
+@media(max-width:600px){.container .contacts{flex-direction:column;gap:12px}.hero-actions{flex-direction:column;gap:12px}.container .contacts .hero-actions .invitation-link{width:100%}.sponsorship-dialog{padding:40px 24px 28px}.sponsorship-heading{font-size:34px}.sponsorship-form .rsvp-submit{white-space:normal;line-height:1.5}}
 :focus-visible{outline:3px solid #e7af3c;outline-offset:4px}
 #content{background:#f7ead7;color:#580b1b}
 #content h1,#content .text{color:#580b1b}
@@ -136,10 +147,15 @@ html{scroll-behavior:smooth}
           <div class="motto-social">
             <div class="motto"><span>DAVOS NIGHTCAP</span><small class="hero-details">Thursday, 21 January 2027<br>10:00 PM till 2:00 AM<br>Grandhotel Belvédère, Davos</small></div>
             <div class="contacts">
-              <a href="mailto:anna@astragroup.ch" class="icon icon-mail" aria-label="Email"><img src="img/icon_mail.svg" width="48" height="48" alt="" /></a>
-              <a href="https://t.me/agoryach" class="icon icon-tg" aria-label="Telegram"><img src="img/icon_tg.svg" width="48" height="48" alt="" /></a>
-              <a href="https://wa.me/32491228645" class="icon icon-wa" aria-label="WhatsApp"><img src="img/icon_wapp.svg" width="48" height="48" alt="" /></a>
-              <a href="#rsvp" class="icon invitation-link">Request an invitation</a>
+              <div class="hero-socials">
+                <a href="mailto:anna@astragroup.ch" class="icon icon-mail" aria-label="Email"><img src="img/icon_mail.svg" width="48" height="48" alt="" /></a>
+                <a href="https://t.me/agoryach" class="icon icon-tg" aria-label="Telegram"><img src="img/icon_tg.svg" width="48" height="48" alt="" /></a>
+                <a href="https://wa.me/32491228645" class="icon icon-wa" aria-label="WhatsApp"><img src="img/icon_wapp.svg" width="48" height="48" alt="" /></a>
+              </div>
+              <div class="hero-actions">
+                <a href="#rsvp" class="icon invitation-link">Request an invitation</a>
+                <button type="button" class="icon invitation-link" id="sponsorship-open" aria-haspopup="dialog" aria-controls="sponsorship-dialog">Sponsorship</button>
+              </div>
             </div>
             <div class="hero-partners" aria-label="Event partners">
               <img class="partner-rehydra" src="img/rehydra.png" alt="ReHydra" width="320" height="148" />
@@ -297,6 +313,23 @@ html{scroll-behavior:smooth}
 
 
 
+<dialog class="sponsorship-dialog" id="sponsorship-dialog" aria-labelledby="sponsorship-heading">
+  <button type="button" class="sponsorship-close" id="sponsorship-close" aria-label="Close sponsorship form">×</button>
+  <h2 class="sponsorship-heading" id="sponsorship-heading">Sponsorship</h2>
+  <form class="rsvp-form sponsorship-form" id="sponsorship-form" aria-describedby="sponsorship-status">
+    <label class="rsvp-field" for="sponsorship-name">Full Name
+      <input id="sponsorship-name" name="fullName" autocomplete="name" placeholder="Your full name" required maxlength="200">
+    </label>
+    <label class="rsvp-field" for="sponsorship-company">Company
+      <input id="sponsorship-company" name="company" autocomplete="organization" placeholder="Name of your Company" required maxlength="200">
+    </label>
+    <label class="rsvp-field" for="sponsorship-email">Business Email
+      <input id="sponsorship-email" name="businessEmail" type="email" autocomplete="email" placeholder="you@company.com" required maxlength="254">
+    </label>
+    <button class="rsvp-submit" type="submit">Request Sponsorship Opportunities</button>
+    <p class="rsvp-status" id="sponsorship-status" role="status">Preview only — submissions are not sent yet.</p>
+  </form>
+</dialog>
 <dialog class="media-viewer" id="viewer" aria-label="Event photo gallery">
 <button id="viewer-close" aria-label="Close gallery">×</button><img id="viewer-image" alt=""><div class="viewer-controls"><button id="viewer-prev" aria-label="Previous photo">←</button><span id="viewer-caption"></span><button id="viewer-next" aria-label="Next photo">→</button></div></dialog>
 <script>
@@ -307,6 +340,11 @@ document.getElementById('viewer-close').onclick=()=>viewer.close();document.getE
 viewer.addEventListener('click',e=>{if(e.target===viewer)viewer.close()});document.addEventListener('keydown',e=>{if(viewer.open){if(e.key==='ArrowLeft')showPhoto(active-1);if(e.key==='ArrowRight')showPhoto(active+1)}});
 const control=document.getElementById('control'),burger=document.getElementById('burger');control.onchange=()=>burger.setAttribute('aria-expanded',String(control.checked));burger.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();control.checked=!control.checked;control.dispatchEvent(new Event('change'))}});document.addEventListener('click',e=>{if(!document.getElementById('menu-controls').contains(e.target)){control.checked=false;control.dispatchEvent(new Event('change'))}});document.addEventListener('keydown',e=>{if(e.key==='Escape'){control.checked=false;control.dispatchEvent(new Event('change'))}});
 document.getElementById('rsvp-form').addEventListener('submit',event=>{event.preventDefault();document.getElementById('rsvp-status').textContent='The form is filled out. This is a preview: your RSVP has not been sent. Registration will work once the submission service is connected.';});
+const sponsorshipDialog=document.getElementById('sponsorship-dialog');
+document.getElementById('sponsorship-open').addEventListener('click',()=>sponsorshipDialog.showModal());
+document.getElementById('sponsorship-close').addEventListener('click',()=>sponsorshipDialog.close());
+sponsorshipDialog.addEventListener('click',event=>{if(event.target===sponsorshipDialog){const bounds=sponsorshipDialog.getBoundingClientRect();if(event.clientX<bounds.left||event.clientX>bounds.right||event.clientY<bounds.top||event.clientY>bounds.bottom)sponsorshipDialog.close();}});
+document.getElementById('sponsorship-form').addEventListener('submit',event=>{event.preventDefault();document.getElementById('sponsorship-status').textContent='This is a preview: your sponsorship request has not been sent. Submissions will work once the service is connected.';});
 const heroVideo=document.querySelector('.video-background');if(matchMedia('(prefers-reduced-motion: reduce)').matches){heroVideo.autoplay=false;heroVideo.pause()}
 </script></body>
 </html>

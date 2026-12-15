@@ -28,12 +28,22 @@ try{
  await js("document.querySelector('#next').click();document.querySelector('#next').click();document.querySelector('#next').click();document.querySelector('#next').click();");await wait("document.querySelector('#questionnaire').hidden===true");
  assert((await evaluate("document.querySelector('#result').textContent")).replace(/\s/g,' ').includes('355 512'));
  await js("document.querySelector('#restart').click();document.querySelector('#area').value='4';for(let i=0;i<5;i++)document.querySelector('#next').click();");await wait("document.querySelector('#result').hidden===false");
- assert((await evaluate("document.querySelector('#result').textContent")).includes('Полный итог пока не рассчитан'));
+ assert((await evaluate("document.querySelector('#result').textContent")).includes('Предварительная смета'));
+ await js(`document.querySelector('#restart').click();document.querySelector('#area').value='15';document.querySelector('[name=plants][value="Клумбы"]').click();document.querySelector('#next').click();document.querySelector('[name=shape][value="Сложная много посадок"]').click();document.querySelector('#next').click();document.querySelector('[name=tankTier][value=Standard]').click();document.querySelector('#next').click();document.querySelector('[name=pumpTier][value=Standard]').click();document.querySelector('#next').click();document.querySelector('[name=control][value="Классический пульт"]').click();document.querySelector('#next').click();`);
+ assert((await evaluate("document.querySelector('#result .total').textContent")).replace(/\s/g,' ').includes('732 869'));
+ assert(!(await evaluate("document.querySelector('#result').textContent")).includes('Полный итог пока не рассчитан'));
+ await page('Emulation.setDeviceMetricsOverride',{width:390,height:844,deviceScaleFactor:1,mobile:true});
+ await page('Page.captureScreenshot',{format:'png',captureBeyondViewport:true}).then(r=>fs.writeFileSync(path.join(temporary,'customer-estimate-mobile.png'),Buffer.from(r.data,'base64')));
+ await js(`document.querySelector('#restart').click();document.querySelector('#area').value='12';document.querySelector('[name=plants][value="Клумбы"]').click();document.querySelector('#next').click();document.querySelector('[name=shape][value="Сложная много посадок"]').click();document.querySelector('#next').click();document.querySelector('[name=tankTier][value=Standard]').click();document.querySelector('#next').click();document.querySelector('[name=pumpTier][value=Standard]').click();document.querySelector('#next').click();document.querySelector('[name=control][value="Классический пульт"]').click();document.querySelector('#next').click();`);
+ assert((await evaluate("document.querySelector('#result .total').textContent")).replace(/\s/g,' ').includes('634 224'));
+ assert((await evaluate("document.querySelector('#result').textContent")).includes('Емкость SL 2000'));
+ const batch=JSON.parse(fs.readFileSync(path.join(workspace,'data/estimates/observations/batch-02-shapes-standard.json')));
+ for(const e of batch.estimates){const input={...batch.commonInput,lawnAreaSotka:e.area,shape:e.shape,plants:e.plants,tankTier:e.tier,pumpTier:e.tier};assert.equal(await evaluate(`CalculatorEngine.calculateEstimate(${JSON.stringify(input)}).total`),e.total);}
  await js("document.querySelector('#restart').click();document.querySelector('[name=lawn]').click();document.querySelector('#next').click();");
  assert((await evaluate("document.querySelector('#error').textContent")).includes('Выберите газон'));
  await js("document.querySelector('[name=lawn]').click();document.querySelector('#area').value='3';document.querySelector('#next').click();document.querySelector('#back').click();");
  assert.equal(await evaluate("document.querySelector('#area').value"),'3');
- await js("const custom=structuredClone(CalculatorEngine.defaults);custom.products.find(p=>p.name==='Насос Espa ASPRI 25 4 M').name='Проверка настроек';localStorage.setItem('gazonclub-calculator-config-v1',JSON.stringify(custom));");
+ await js("const custom=structuredClone(CalculatorEngine.defaults);delete custom.extrapolation;custom.products.find(p=>p.name==='Насос Espa ASPRI 25 4 M').name='Проверка настроек';localStorage.setItem('gazonclub-calculator-config-v1',JSON.stringify(custom));");
  await page('Page.reload',{});await wait("document.querySelector('#area')!==null");
  await js("for(let i=0;i<5;i++)document.querySelector('#next').click();");
  assert((await evaluate("document.querySelector('#result').textContent")).includes('Проверка настроек'));
@@ -44,6 +54,6 @@ try{
  const width=await evaluate('({viewport:innerWidth,document:document.documentElement.scrollWidth})');assert(width.document<=width.viewport+1,'Page overflows mobile viewport');
  assert.equal(runtimeErrors.length,0,'Uncaught browser errors');
  await page('Page.captureScreenshot',{format:'png'}).then(r=>fs.writeFileSync(path.join(temporary,'calculator-mobile.png'),Buffer.from(r.data,'base64')));
- console.log(JSON.stringify({status:'PASS',browser:'Chrome headless, isolated temporary profile',checks:['five-step navigation','baseline estimate','incomplete large-area warning','empty targets rejected','back preserves answers','saved admin settings used','invalid settings fallback','mobile page width','no uncaught JS errors'],temporaryDirectory:temporary},null,2));
+ console.log(JSON.stringify({status:'PASS',browser:'Chrome headless, isolated temporary profile',checks:['five-step navigation','baseline estimate','large-area estimate','customer screenshot configuration with numeric total','empty targets rejected','back preserves answers','saved admin settings used','invalid settings fallback','mobile page width','no uncaught JS errors'],temporaryDirectory:temporary},null,2));
  await send('Browser.close',{}).catch(()=>{});
 }finally{if(socket)socket.close();child.kill('SIGTERM');}

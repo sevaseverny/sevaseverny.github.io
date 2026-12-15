@@ -1,0 +1,54 @@
+{
+ "source":{"type":"chat-attachment","pagesPerEstimate":3,"localPdf":null,"catalogDate":"2024-04-14","rateDate":"2025-11-29"},
+ "commonInput":{"lawnEnabled":true,"control":"Классический пульт"},
+ "commonSections":{
+  "tankPremium":{"name":"Накопительные емкости","total":53350,"rows":[[1,45000],[1,400],[1,2000],[1,1700],[1,1650],[2,2600]]},
+  "tankStandard":{"name":"Накопительные емкости","total":50750,"rows":[[1,42400],[1,400],[1,2000],[1,1700],[1,1650],[2,2600]]},
+  "pumpPremium":{"name":"Насосное оборудование","total":98831,"rows":[[1,74231],[1,13100],[1,6000],[1,5500]]},
+  "pumpStandard150":{"name":"Насосное оборудование","total":45250,"rows":[[1,27450],[1,6300],[1,6000],[1,5500]]},
+  "pumpStandard220":{"name":"Насосное оборудование","total":47400,"rows":[[1,29600],[1,6300],[1,6000],[1,5500]]},
+  "drip":{"name":"Капельный полив","total":13933,"rows":[[10,910],[50,7278],[6,928],[4,1390],[12,1365],[4,655],[50,1410],[4,593],[2,138]]}
+ },
+ "estimates":[
+  {"id":"terrain-15","area":15,"shape":"Нестандартный рельеф","plants":[],"tier":"Premium","heads":{"rotors":0,"mp":30,"staticNozzles":27},"lines":6,"mainLength":300,"outlets":5,"branchLength":274.5,"pump":"Насос Espa ASPRI 35 4 M","tankContains":"R 2000","controllerContains":"X2-601-E","commonSections":["tankPremium","pumpPremium"],"materials":403035,"labor":296500,"total":699535,
+   "sections":[
+    {"name":"Система управления","total":38141,"rows":[[6,20666],[1,21713],[1,0]]},
+    {"name":"Спринклерная система","total":89647,"rows":[[57,21964],[30,43018],[27,5820],[57,28805]]},
+    {"name":"Фитинги и короба","total":31614,"rows":[[6,7800],[6,1037],[6,1337],[6,2085],[6,2685],[6,1856],[6,2320],[12,3275],[45,12731]]},
+    {"name":"Трубы и электрокабель","total":56498,"rows":[[300,22500],[274.5,15098],[60,3900],[150,15000]]},
+    {"name":"Водяные розетки","total":34955,"rows":[[5,33545],[5,3250]]}
+   ]},
+  {"id":"terrain-17","area":17,"shape":"Нестандартный рельеф","plants":[],"tier":"Premium","heads":{"rotors":0,"mp":56,"staticNozzles":36},"lines":7,"mainLength":300,"outlets":5,"branchLength":462,"pump":"Насос Espa ASPRI 35 4 M","tankContains":"R 2000","controllerContains":"X2-801-E","commonSections":["tankPremium","pumpPremium"],"materials":529026,"labor":335500,"total":864526,
+   "sections":[
+    {"name":"Система управления","total":45127,"rows":[[7,24110],[1,26031],[1,0]]},
+    {"name":"Спринклерная система","total":153004,"rows":[[92,35451],[56,80301],[36,7760],[92,46493]]},
+    {"name":"Фитинги и короба","total":57059,"rows":[[7,9100],[7,1560],[7,2770],[7,3133],[7,5495],[7,2706],[7,4680],[14,4649],[78,29305]]},
+    {"name":"Трубы и электрокабель","total":86700,"rows":[[300,30000],[462,34650],[70,4550],[175,17500]]},
+    {"name":"Водяные розетки","total":34955,"rows":[[5,33545],[5,3250]]}
+   ]},
+  {"id":"complex-standard-12","area":12,"shape":"Сложная много посадок","plants":["Клумбы"],"tier":"Standard","heads":{"rotors":0,"mp":40,"staticNozzles":9},"lines":6,"mainLength":250,"outlets":4,"branchLength":271.5,"pump":"Насос Aquario AMH-150-9P","tankContains":"SL 2000","controllerContains":"X2-601-E","commonSections":["tankStandard","pumpStandard150","drip"],"materials":358724,"labor":275500,"total":634224,
+   "sections":[
+    {"name":"Система управления","total":46002,"rows":[[5,17222],[1,12179],[1,21713],[1,0]]},
+    {"name":"Спринклерная система","total":92647,"rows":[[49,18881],[40,57358],[9,1940],[49,24762]]},
+    {"name":"Фитинги и короба","total":29595,"rows":[[6,7800],[6,1037],[6,1337],[6,2085],[6,2685],[6,1856],[6,2320],[10,2729],[39,11034]]},
+    {"name":"Трубы и электрокабель","total":52583,"rows":[[250,18750],[271.5,14933],[60,3900],[150,15000]]},
+    {"name":"Водяные розетки","total":27964,"rows":[[4,26836],[4,2600]]}
+   ]},
+  {"id":"complex-standard-14","area":14,"shape":"Сложная много посадок","plants":["Клумбы"],"tier":"Standard","heads":{"rotors":0,"mp":50,"staticNozzles":9},"lines":7,"mainLength":300,"outlets":4,"branchLength":331.5,"pump":"Насос Aquario AMH-220-10P","tankContains":"SL 2000","controllerContains":"X2-801-E","commonSections":["tankStandard","pumpStandard220","drip"],"materials":404378,"labor":314500,"total":718878,
+   "sections":[
+    {"name":"Система управления","total":52988,"rows":[[6,20666],[1,12179],[1,26031],[1,0]]},
+    {"name":"Спринклерная система","total":113569,"rows":[[59,22735],[50,71697],[9,1940],[59,29816]]},
+    {"name":"Фитинги и короба","total":34991,"rows":[[7,9100],[7,1210],[7,1560],[7,2433],[7,3133],[7,2165],[7,2706],[12,3275],[47,13297]]},
+    {"name":"Трубы и электрокабель","total":62783,"rows":[[300,22500],[331.5,18233],[70,4550],[175,17500]]},
+    {"name":"Водяные розетки","total":27964,"rows":[[4,26836],[4,2600]]}
+   ]},
+  {"id":"complex-standard-16","area":16,"shape":"Сложная много посадок","plants":["Клумбы"],"tier":"Standard","heads":{"rotors":0,"mp":60,"staticNozzles":9},"lines":8,"mainLength":300,"outlets":5,"branchLength":391.5,"pump":"Насос Aquario AMH-220-10P","tankContains":"SL 2000","controllerContains":"X2-801-E","commonSections":["tankStandard","pumpStandard220","drip"],"materials":447237,"labor":353500,"total":800737,
+   "sections":[
+    {"name":"Система управления","total":56088,"rows":[[7,24110],[1,12179],[1,26031],[1,0]]},
+    {"name":"Спринклерная система","total":134490,"rows":[[69,26588],[60,86036],[9,1940],[69,34869]]},
+    {"name":"Фитинги и короба","total":40387,"rows":[[8,10400],[8,1383],[8,1783],[8,2780],[8,3581],[8,2474],[8,3093],[14,3821],[55,15560]]},
+    {"name":"Трубы и электрокабель","total":69233,"rows":[[300,22500],[391.5,21533],[80,5200],[200,20000]]},
+    {"name":"Водяные розетки","total":34955,"rows":[[5,33545],[5,3250]]}
+   ]}
+ ]
+}

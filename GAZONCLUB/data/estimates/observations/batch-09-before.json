@@ -1,0 +1,1423 @@
+{
+  "note": "Unmodified model predictions. Reference summaries transcribed from all three pages of each supplied PDF; not a complete row fixture.",
+  "results": [
+    {
+      "input": {
+        "lawnEnabled": true,
+        "lawnAreaSotka": 8,
+        "plants": [],
+        "shape": "Сложная много посадок",
+        "tankTier": "Standard",
+        "pumpTier": "Standard",
+        "control": "Беспроводной пульт"
+      },
+      "expected": {
+        "area": 8,
+        "total": 531683,
+        "materials": 317183,
+        "labor": 214500,
+        "mp": 40,
+        "staticNozzles": 0,
+        "lines": 4,
+        "branch": 240,
+        "main": 200,
+        "outlets": 3
+      },
+      "actual": {
+        "area": 8,
+        "total": 534283,
+        "materials": 319783,
+        "labor": 214500,
+        "mp": 40,
+        "staticNozzles": 0,
+        "lines": 4,
+        "branch": 240,
+        "main": 200,
+        "outlets": 3
+      },
+      "differences": [
+        {
+          "field": "total",
+          "expected": 531683,
+          "actual": 534283
+        },
+        {
+          "field": "materials",
+          "expected": 317183,
+          "actual": 319783
+        }
+      ],
+      "modelSnapshot": {
+        "status": "candidate-complete",
+        "total": 534283,
+        "materialsTotal": 319783,
+        "knownMaterialsSubtotal": 319783,
+        "labor": {
+          "total": 214500,
+          "tariffs": {
+            "assembly": 76000,
+            "commissioning": 24000,
+            "tankBinding": 8000,
+            "pumpBinding": 10000,
+            "controllerSetup": 10000,
+            "waterConnection": 5000,
+            "equipmentDelivery": 5000
+          },
+          "areaCosts": {
+            "earthRate": 9000,
+            "earthCost": 72000,
+            "travelDays": 3,
+            "travelRate": 1000,
+            "travelCost": 3000,
+            "mainDiscount": 0,
+            "secondaryDiscount": 0,
+            "issues": []
+          },
+          "consumables": 1500,
+          "issues": []
+        },
+        "sections": [
+          {
+            "name": "Накопительные емкости",
+            "products": [
+              {
+                "id": "product-043-емкость-r-2000-литров-polimer-group",
+                "name": "Емкость R 2000 литров Polimer group",
+                "quantity": 1,
+                "rawUnitPrice": 45000,
+                "rawAmount": 45000,
+                "displayedUnitPrice": 45000,
+                "displayedAmount": 45000
+              },
+              {
+                "id": "product-002-врезка-1",
+                "name": "Врезка 1\"",
+                "quantity": 1,
+                "rawUnitPrice": 400,
+                "rawAmount": 400,
+                "displayedUnitPrice": 400,
+                "displayedAmount": 400
+              },
+              {
+                "id": "product-003-комплект-фитингов",
+                "name": "Комплект фитингов",
+                "quantity": 1,
+                "rawUnitPrice": 2000,
+                "rawAmount": 2000,
+                "displayedUnitPrice": 2000,
+                "displayedAmount": 2000
+              },
+              {
+                "id": "product-004-поплавковый-клапан",
+                "name": "Поплавковый клапан",
+                "quantity": 1,
+                "rawUnitPrice": 1700,
+                "rawAmount": 1700,
+                "displayedUnitPrice": 1700,
+                "displayedAmount": 1700
+              },
+              {
+                "id": "product-005-фильтр-1",
+                "name": "Фильтр 1\"",
+                "quantity": 1,
+                "rawUnitPrice": 1650,
+                "rawAmount": 1650,
+                "displayedUnitPrice": 1650,
+                "displayedAmount": 1650
+              },
+              {
+                "id": "product-006-шаровой-кран-1-вв",
+                "name": "Шаровой кран 1\"ВВ",
+                "quantity": 2,
+                "rawUnitPrice": 1300,
+                "rawAmount": 2600,
+                "displayedUnitPrice": 1300,
+                "displayedAmount": 2600
+              }
+            ],
+            "discountPercent": 0,
+            "rawAmount": 53350,
+            "displayedAmount": 53350
+          },
+          {
+            "name": "Насосное оборудование",
+            "products": [
+              {
+                "id": "product-068-насос-aquario-amh-150-9p",
+                "name": "Насос Aquario AMH-150-9P",
+                "quantity": 1,
+                "rawUnitPrice": 27450,
+                "rawAmount": 27450,
+                "displayedUnitPrice": 27450,
+                "displayedAmount": 27450
+              },
+              {
+                "id": "product-067-aquario-presscontrol-type-iv-3-0",
+                "name": "Aquario PRESSCONTROL TYPE-IV/3.0",
+                "quantity": 1,
+                "rawUnitPrice": 6300,
+                "rawAmount": 6300,
+                "displayedUnitPrice": 6300,
+                "displayedAmount": 6300
+              },
+              {
+                "id": "product-009-защитный-метал-шкаф-для-насоса-и-комплекту",
+                "name": "Защитный метал. шкаф для насоса и комплектующие",
+                "quantity": 1,
+                "rawUnitPrice": 6000,
+                "rawAmount": 6000,
+                "displayedUnitPrice": 6000,
+                "displayedAmount": 6000
+              },
+              {
+                "id": "product-010-комплект-обвязки-насосной-станции-и-узел-п",
+                "name": "Комплект обвязки насосной станции и узел продувки",
+                "quantity": 1,
+                "rawUnitPrice": 5500,
+                "rawAmount": 5500,
+                "displayedUnitPrice": 5500,
+                "displayedAmount": 5500
+              }
+            ],
+            "discountPercent": 0,
+            "rawAmount": 45250,
+            "displayedAmount": 45250
+          },
+          {
+            "name": "Система управления",
+            "products": [
+              {
+                "id": "product-060-пульт-управления-hunter-беспроводной-на-ба",
+                "name": "Пульт управления Hunter (беспроводной на батарейках 9V) Node-400 (4 зон)",
+                "quantity": 1,
+                "rawUnitPrice": 27560.721960000003,
+                "rawAmount": 27560.721960000003,
+                "displayedUnitPrice": 27561,
+                "displayedAmount": 27561
+              },
+              {
+                "id": "product-013-датчик-дождя-hunter-rain-clik-в-подарок",
+                "name": "Датчик дождя Hunter RAIN CLIK В ПОДАРОК!!!",
+                "quantity": 1,
+                "rawUnitPrice": 0,
+                "rawAmount": 0,
+                "displayedUnitPrice": 0,
+                "displayedAmount": 0
+              },
+              {
+                "id": "product-011-электромагнитный-клапан-hunter-pgv-101-gb",
+                "name": "Электромагнитный клапан Hunter PGV-101-GB",
+                "quantity": 4,
+                "rawUnitPrice": 3444.3006299999997,
+                "rawAmount": 13777.202519999999,
+                "displayedUnitPrice": 3444,
+                "displayedAmount": 13777
+              }
+            ],
+            "discountPercent": 0,
+            "rawAmount": 41337.92448,
+            "displayedAmount": 41338
+          },
+          {
+            "name": "Спринклерная система",
+            "products": [
+              {
+                "id": "product-015-спринклер-статический-hunter-pros-04",
+                "name": "Спринклер статический Hunter PROS-04",
+                "quantity": 40,
+                "rawUnitPrice": 385.33212,
+                "rawAmount": 15413.2848,
+                "displayedUnitPrice": 385,
+                "displayedAmount": 15413
+              },
+              {
+                "id": "product-016-сопло-ротатор-hunter-мр-в-ассортименте",
+                "name": "Сопло ротатор Hunter МР в ассортименте",
+                "quantity": 40,
+                "rawUnitPrice": 1433.94084,
+                "rawAmount": 57357.6336,
+                "displayedUnitPrice": 1434,
+                "displayedAmount": 57358
+              },
+              {
+                "id": "product-017-гибкая-подводка-дождевателя-в-сборе-3-4-1-",
+                "name": "Гибкая подводка дождевателя в сборе (3/4*1/2, 30 см), HUNTER",
+                "quantity": 40,
+                "rawUnitPrice": 505.35360000000003,
+                "rawAmount": 20214.144,
+                "displayedUnitPrice": 505,
+                "displayedAmount": 20214
+              }
+            ],
+            "discountPercent": 0,
+            "rawAmount": 92985.0624,
+            "displayedAmount": 92985
+          },
+          {
+            "name": "Фитинги и короба",
+            "products": [
+              {
+                "id": "product-019-клапанный-бокс-юниор",
+                "name": "Клапанный бокс Юниор",
+                "quantity": 4,
+                "rawUnitPrice": 1300,
+                "rawAmount": 5200,
+                "displayedUnitPrice": 1300,
+                "displayedAmount": 5200
+              },
+              {
+                "id": "product-020-муфта-pn-16-25х1-н",
+                "name": "Муфта PN-16 25х1\"Н",
+                "quantity": 4,
+                "rawUnitPrice": 172.84262,
+                "rawAmount": 691.37048,
+                "displayedUnitPrice": 173,
+                "displayedAmount": 691
+              },
+              {
+                "id": "product-021-муфта-pn-16-32х1-н",
+                "name": "Муфта PN-16 32х1\"Н",
+                "quantity": 4,
+                "rawUnitPrice": 222.87601000000004,
+                "rawAmount": 891.5040400000001,
+                "displayedUnitPrice": 223,
+                "displayedAmount": 892
+              },
+              {
+                "id": "product-022-тройник-pn-16-25х25х25",
+                "name": "Тройник PN-16 25х25х25",
+                "quantity": 4,
+                "rawUnitPrice": 347.504636,
+                "rawAmount": 1390.018544,
+                "displayedUnitPrice": 348,
+                "displayedAmount": 1390
+              },
+              {
+                "id": "product-023-тройник-pn-16-32х32х32",
+                "name": "Тройник PN-16 32х32х32",
+                "quantity": 4,
+                "rawUnitPrice": 447.571416,
+                "rawAmount": 1790.285664,
+                "displayedUnitPrice": 448,
+                "displayedAmount": 1790
+              },
+              {
+                "id": "product-024-угол-pn-16-25х25",
+                "name": "Угол PN-16 25х25",
+                "quantity": 4,
+                "rawUnitPrice": 309.29732,
+                "rawAmount": 1237.18928,
+                "displayedUnitPrice": 309,
+                "displayedAmount": 1237
+              },
+              {
+                "id": "product-025-угол-pn-16-32х32",
+                "name": "Угол PN-16 32х32",
+                "quantity": 4,
+                "rawUnitPrice": 386.62165000000005,
+                "rawAmount": 1546.4866000000002,
+                "displayedUnitPrice": 387,
+                "displayedAmount": 1546
+              },
+              {
+                "id": "product-026-угол-pn-16-25х3-4-в",
+                "name": "Угол PN-16 25х3/4\"В",
+                "quantity": 8,
+                "rawUnitPrice": 272.9094,
+                "rawAmount": 2183.2752,
+                "displayedUnitPrice": 273,
+                "displayedAmount": 2183
+              },
+              {
+                "id": "product-027-тройник-pn-16-25х3-4-вх25",
+                "name": "Тройник PN-16 25х3/4\"Вх25",
+                "quantity": 32,
+                "rawUnitPrice": 282.916078,
+                "rawAmount": 9053.314496,
+                "displayedUnitPrice": 283,
+                "displayedAmount": 9053
+              }
+            ],
+            "discountPercent": 0,
+            "rawAmount": 23983.444304,
+            "displayedAmount": 23983
+          },
+          {
+            "name": "Трубы и электрокабель",
+            "products": [
+              {
+                "id": "product-028-труба-пнд-32мм-магистральная",
+                "name": "Труба ПНД 32мм (магистральная)",
+                "quantity": 200,
+                "rawUnitPrice": 75,
+                "rawAmount": 15000,
+                "displayedUnitPrice": 75,
+                "displayedAmount": 15000
+              },
+              {
+                "id": "product-029-труба-пнд-25мм",
+                "name": "Труба ПНД 25мм",
+                "quantity": 240,
+                "rawUnitPrice": 55,
+                "rawAmount": 13200,
+                "displayedUnitPrice": 55,
+                "displayedAmount": 13200
+              },
+              {
+                "id": "product-030-контрольный-кабель-кввг-1-5мм-2",
+                "name": "Контрольный кабель КВВГ 1,5мм²*2",
+                "quantity": 40,
+                "rawUnitPrice": 65,
+                "rawAmount": 2600,
+                "displayedUnitPrice": 65,
+                "displayedAmount": 2600
+              },
+              {
+                "id": "product-031-контрольный-кабель-кввг-1-5мм-4",
+                "name": "Контрольный кабель КВВГ 1,5мм²*4",
+                "quantity": 100,
+                "rawUnitPrice": 100,
+                "rawAmount": 10000,
+                "displayedUnitPrice": 100,
+                "displayedAmount": 10000
+              }
+            ],
+            "discountPercent": 0,
+            "rawAmount": 40800,
+            "displayedAmount": 40800
+          },
+          {
+            "name": "Водяные розетки",
+            "products": [
+              {
+                "id": "product-032-водозаборная-розетка",
+                "name": "Водозаборная розетка",
+                "quantity": 3,
+                "rawUnitPrice": 6709.02275,
+                "rawAmount": 20127.06825,
+                "displayedUnitPrice": 6709,
+                "displayedAmount": 20127
+              },
+              {
+                "id": "product-033-комплект-подключения-гидранта",
+                "name": "Комплект подключения гидранта",
+                "quantity": 3,
+                "rawUnitPrice": 650,
+                "rawAmount": 1950,
+                "displayedUnitPrice": 650,
+                "displayedAmount": 1950
+              }
+            ],
+            "discountPercent": 0,
+            "rawAmount": 22077.06825,
+            "displayedAmount": 22077
+          }
+        ],
+        "quantities": {
+          "area": 8,
+          "heads": {
+            "area": 8,
+            "largeDiameter": false,
+            "rotors": 0,
+            "mp": 40,
+            "staticNozzles": 0,
+            "status": "candidate-shape-formula"
+          },
+          "drip": {
+            "dripLines": 0,
+            "compensatedHose": 0,
+            "plantingTypes": 0,
+            "blankHose": 0,
+            "tee16": 0,
+            "tee25": 0,
+            "elbow16": 0,
+            "elbow25": 0,
+            "stakes": 0,
+            "taps": 0,
+            "endCaps": 0
+          },
+          "hydraulics": {
+            "lawnLines": 4,
+            "distributionPipe": 240,
+            "staticBodies": 40,
+            "smallSwingJoints": 40,
+            "largeSwingJoints": 0
+          },
+          "lines": 4,
+          "infrastructure": {
+            "cable2": 40,
+            "cable4": 100,
+            "valveBoxes": 4
+          },
+          "mainLength": 200,
+          "outlets": 3
+        },
+        "gaps": [],
+        "assumptions": [
+          "Расчётная модель реконструирована по архиву; новые сочетания требуют проверки",
+          "Накопительные емкости: применён оценочный диапазон подбора.",
+          "Насосное оборудование: применён оценочный диапазон подбора.",
+          "Магистраль и розетки рассчитаны интерполяцией между опорными количествами из смет с округлением вверх."
+        ]
+      }
+    },
+    {
+      "input": {
+        "lawnEnabled": true,
+        "lawnAreaSotka": 9,
+        "plants": [],
+        "shape": "Сложная много посадок",
+        "tankTier": "Standard",
+        "pumpTier": "Standard",
+        "control": "Беспроводной пульт"
+      },
+      "expected": {
+        "area": 9,
+        "total": 593090,
+        "materials": 365590,
+        "labor": 227500,
+        "mp": 40,
+        "staticNozzles": 9,
+        "lines": 5,
+        "branch": 271.5,
+        "main": 200,
+        "outlets": 4
+      },
+      "actual": {
+        "area": 9,
+        "total": 532643,
+        "materials": 327143,
+        "labor": 205500,
+        "mp": 40,
+        "staticNozzles": 0,
+        "lines": 4,
+        "branch": 240,
+        "main": 200,
+        "outlets": 4
+      },
+      "differences": [
+        {
+          "field": "total",
+          "expected": 593090,
+          "actual": 532643
+        },
+        {
+          "field": "materials",
+          "expected": 365590,
+          "actual": 327143
+        },
+        {
+          "field": "labor",
+          "expected": 227500,
+          "actual": 205500
+        },
+        {
+          "field": "staticNozzles",
+          "expected": 9,
+          "actual": 0
+        },
+        {
+          "field": "lines",
+          "expected": 5,
+          "actual": 4
+        },
+        {
+          "field": "branch",
+          "expected": 271.5,
+          "actual": 240
+        }
+      ],
+      "modelSnapshot": {
+        "status": "candidate-complete",
+        "total": 532643,
+        "materialsTotal": 327143,
+        "knownMaterialsSubtotal": 327143,
+        "labor": {
+          "total": 205500,
+          "tariffs": {
+            "assembly": 76000,
+            "commissioning": 24000,
+            "tankBinding": 8000,
+            "pumpBinding": 10000,
+            "controllerSetup": 10000,
+            "waterConnection": 5000,
+            "equipmentDelivery": 5000
+          },
+          "areaCosts": {
+            "earthRate": 7000,
+            "earthCost": 63000,
+            "travelDays": 3,
+            "travelRate": 1000,
+            "travelCost": 3000,
+            "mainDiscount": 0,
+            "secondaryDiscount": 0,
+            "issues": []
+          },
+          "consumables": 1500,
+          "issues": []
+        },
+        "sections": [
+          {
+            "name": "Накопительные емкости",
+            "products": [
+              {
+                "id": "product-043-емкость-r-2000-литров-polimer-group",
+                "name": "Емкость R 2000 литров Polimer group",
+                "quantity": 1,
+                "rawUnitPrice": 45000,
+                "rawAmount": 45000,
+                "displayedUnitPrice": 45000,
+                "displayedAmount": 45000
+              },
+              {
+                "id": "product-002-врезка-1",
+                "name": "Врезка 1\"",
+                "quantity": 1,
+                "rawUnitPrice": 400,
+                "rawAmount": 400,
+                "displayedUnitPrice": 400,
+                "displayedAmount": 400
+              },
+              {
+                "id": "product-003-комплект-фитингов",
+                "name": "Комплект фитингов",
+                "quantity": 1,
+                "rawUnitPrice": 2000,
+                "rawAmount": 2000,
+                "displayedUnitPrice": 2000,
+                "displayedAmount": 2000
+              },
+              {
+                "id": "product-004-поплавковый-клапан",
+                "name": "Поплавковый клапан",
+                "quantity": 1,
+                "rawUnitPrice": 1700,
+                "rawAmount": 1700,
+                "displayedUnitPrice": 1700,
+                "displayedAmount": 1700
+              },
+              {
+                "id": "product-005-фильтр-1",
+                "name": "Фильтр 1\"",
+                "quantity": 1,
+                "rawUnitPrice": 1650,
+                "rawAmount": 1650,
+                "displayedUnitPrice": 1650,
+                "displayedAmount": 1650
+              },
+              {
+                "id": "product-006-шаровой-кран-1-вв",
+                "name": "Шаровой кран 1\"ВВ",
+                "quantity": 2,
+                "rawUnitPrice": 1300,
+                "rawAmount": 2600,
+                "displayedUnitPrice": 1300,
+                "displayedAmount": 2600
+              }
+            ],
+            "discountPercent": 0,
+            "rawAmount": 53350,
+            "displayedAmount": 53350
+          },
+          {
+            "name": "Насосное оборудование",
+            "products": [
+              {
+                "id": "product-068-насос-aquario-amh-150-9p",
+                "name": "Насос Aquario AMH-150-9P",
+                "quantity": 1,
+                "rawUnitPrice": 27450,
+                "rawAmount": 27450,
+                "displayedUnitPrice": 27450,
+                "displayedAmount": 27450
+              },
+              {
+                "id": "product-067-aquario-presscontrol-type-iv-3-0",
+                "name": "Aquario PRESSCONTROL TYPE-IV/3.0",
+                "quantity": 1,
+                "rawUnitPrice": 6300,
+                "rawAmount": 6300,
+                "displayedUnitPrice": 6300,
+                "displayedAmount": 6300
+              },
+              {
+                "id": "product-009-защитный-метал-шкаф-для-насоса-и-комплекту",
+                "name": "Защитный метал. шкаф для насоса и комплектующие",
+                "quantity": 1,
+                "rawUnitPrice": 6000,
+                "rawAmount": 6000,
+                "displayedUnitPrice": 6000,
+                "displayedAmount": 6000
+              },
+              {
+                "id": "product-010-комплект-обвязки-насосной-станции-и-узел-п",
+                "name": "Комплект обвязки насосной станции и узел продувки",
+                "quantity": 1,
+                "rawUnitPrice": 5500,
+                "rawAmount": 5500,
+                "displayedUnitPrice": 5500,
+                "displayedAmount": 5500
+              }
+            ],
+            "discountPercent": 0,
+            "rawAmount": 45250,
+            "displayedAmount": 45250
+          },
+          {
+            "name": "Система управления",
+            "products": [
+              {
+                "id": "product-060-пульт-управления-hunter-беспроводной-на-ба",
+                "name": "Пульт управления Hunter (беспроводной на батарейках 9V) Node-400 (4 зон)",
+                "quantity": 1,
+                "rawUnitPrice": 27560.721960000003,
+                "rawAmount": 27560.721960000003,
+                "displayedUnitPrice": 27561,
+                "displayedAmount": 27561
+              },
+              {
+                "id": "product-013-датчик-дождя-hunter-rain-clik-в-подарок",
+                "name": "Датчик дождя Hunter RAIN CLIK В ПОДАРОК!!!",
+                "quantity": 1,
+                "rawUnitPrice": 0,
+                "rawAmount": 0,
+                "displayedUnitPrice": 0,
+                "displayedAmount": 0
+              },
+              {
+                "id": "product-011-электромагнитный-клапан-hunter-pgv-101-gb",
+                "name": "Электромагнитный клапан Hunter PGV-101-GB",
+                "quantity": 4,
+                "rawUnitPrice": 3444.3006299999997,
+                "rawAmount": 13777.202519999999,
+                "displayedUnitPrice": 3444,
+                "displayedAmount": 13777
+              }
+            ],
+            "discountPercent": 0,
+            "rawAmount": 41337.92448,
+            "displayedAmount": 41338
+          },
+          {
+            "name": "Спринклерная система",
+            "products": [
+              {
+                "id": "product-015-спринклер-статический-hunter-pros-04",
+                "name": "Спринклер статический Hunter PROS-04",
+                "quantity": 40,
+                "rawUnitPrice": 385.33212,
+                "rawAmount": 15413.2848,
+                "displayedUnitPrice": 385,
+                "displayedAmount": 15413
+              },
+              {
+                "id": "product-016-сопло-ротатор-hunter-мр-в-ассортименте",
+                "name": "Сопло ротатор Hunter МР в ассортименте",
+                "quantity": 40,
+                "rawUnitPrice": 1433.94084,
+                "rawAmount": 57357.6336,
+                "displayedUnitPrice": 1434,
+                "displayedAmount": 57358
+              },
+              {
+                "id": "product-017-гибкая-подводка-дождевателя-в-сборе-3-4-1-",
+                "name": "Гибкая подводка дождевателя в сборе (3/4*1/2, 30 см), HUNTER",
+                "quantity": 40,
+                "rawUnitPrice": 505.35360000000003,
+                "rawAmount": 20214.144,
+                "displayedUnitPrice": 505,
+                "displayedAmount": 20214
+              }
+            ],
+            "discountPercent": 0,
+            "rawAmount": 92985.0624,
+            "displayedAmount": 92985
+          },
+          {
+            "name": "Фитинги и короба",
+            "products": [
+              {
+                "id": "product-019-клапанный-бокс-юниор",
+                "name": "Клапанный бокс Юниор",
+                "quantity": 4,
+                "rawUnitPrice": 1300,
+                "rawAmount": 5200,
+                "displayedUnitPrice": 1300,
+                "displayedAmount": 5200
+              },
+              {
+                "id": "product-020-муфта-pn-16-25х1-н",
+                "name": "Муфта PN-16 25х1\"Н",
+                "quantity": 4,
+                "rawUnitPrice": 172.84262,
+                "rawAmount": 691.37048,
+                "displayedUnitPrice": 173,
+                "displayedAmount": 691
+              },
+              {
+                "id": "product-021-муфта-pn-16-32х1-н",
+                "name": "Муфта PN-16 32х1\"Н",
+                "quantity": 4,
+                "rawUnitPrice": 222.87601000000004,
+                "rawAmount": 891.5040400000001,
+                "displayedUnitPrice": 223,
+                "displayedAmount": 892
+              },
+              {
+                "id": "product-022-тройник-pn-16-25х25х25",
+                "name": "Тройник PN-16 25х25х25",
+                "quantity": 4,
+                "rawUnitPrice": 347.504636,
+                "rawAmount": 1390.018544,
+                "displayedUnitPrice": 348,
+                "displayedAmount": 1390
+              },
+              {
+                "id": "product-023-тройник-pn-16-32х32х32",
+                "name": "Тройник PN-16 32х32х32",
+                "quantity": 4,
+                "rawUnitPrice": 447.571416,
+                "rawAmount": 1790.285664,
+                "displayedUnitPrice": 448,
+                "displayedAmount": 1790
+              },
+              {
+                "id": "product-024-угол-pn-16-25х25",
+                "name": "Угол PN-16 25х25",
+                "quantity": 4,
+                "rawUnitPrice": 309.29732,
+                "rawAmount": 1237.18928,
+                "displayedUnitPrice": 309,
+                "displayedAmount": 1237
+              },
+              {
+                "id": "product-025-угол-pn-16-32х32",
+                "name": "Угол PN-16 32х32",
+                "quantity": 4,
+                "rawUnitPrice": 386.62165000000005,
+                "rawAmount": 1546.4866000000002,
+                "displayedUnitPrice": 387,
+                "displayedAmount": 1546
+              },
+              {
+                "id": "product-026-угол-pn-16-25х3-4-в",
+                "name": "Угол PN-16 25х3/4\"В",
+                "quantity": 8,
+                "rawUnitPrice": 272.9094,
+                "rawAmount": 2183.2752,
+                "displayedUnitPrice": 273,
+                "displayedAmount": 2183
+              },
+              {
+                "id": "product-027-тройник-pn-16-25х3-4-вх25",
+                "name": "Тройник PN-16 25х3/4\"Вх25",
+                "quantity": 32,
+                "rawUnitPrice": 282.916078,
+                "rawAmount": 9053.314496,
+                "displayedUnitPrice": 283,
+                "displayedAmount": 9053
+              }
+            ],
+            "discountPercent": 0,
+            "rawAmount": 23983.444304,
+            "displayedAmount": 23983
+          },
+          {
+            "name": "Трубы и электрокабель",
+            "products": [
+              {
+                "id": "product-028-труба-пнд-32мм-магистральная",
+                "name": "Труба ПНД 32мм (магистральная)",
+                "quantity": 200,
+                "rawUnitPrice": 75,
+                "rawAmount": 15000,
+                "displayedUnitPrice": 75,
+                "displayedAmount": 15000
+              },
+              {
+                "id": "product-029-труба-пнд-25мм",
+                "name": "Труба ПНД 25мм",
+                "quantity": 240,
+                "rawUnitPrice": 55,
+                "rawAmount": 13200,
+                "displayedUnitPrice": 55,
+                "displayedAmount": 13200
+              },
+              {
+                "id": "product-030-контрольный-кабель-кввг-1-5мм-2",
+                "name": "Контрольный кабель КВВГ 1,5мм²*2",
+                "quantity": 40,
+                "rawUnitPrice": 65,
+                "rawAmount": 2600,
+                "displayedUnitPrice": 65,
+                "displayedAmount": 2600
+              },
+              {
+                "id": "product-031-контрольный-кабель-кввг-1-5мм-4",
+                "name": "Контрольный кабель КВВГ 1,5мм²*4",
+                "quantity": 100,
+                "rawUnitPrice": 100,
+                "rawAmount": 10000,
+                "displayedUnitPrice": 100,
+                "displayedAmount": 10000
+              }
+            ],
+            "discountPercent": 0,
+            "rawAmount": 40800,
+            "displayedAmount": 40800
+          },
+          {
+            "name": "Водяные розетки",
+            "products": [
+              {
+                "id": "product-032-водозаборная-розетка",
+                "name": "Водозаборная розетка",
+                "quantity": 4,
+                "rawUnitPrice": 6709.02275,
+                "rawAmount": 26836.091,
+                "displayedUnitPrice": 6709,
+                "displayedAmount": 26836
+              },
+              {
+                "id": "product-033-комплект-подключения-гидранта",
+                "name": "Комплект подключения гидранта",
+                "quantity": 4,
+                "rawUnitPrice": 650,
+                "rawAmount": 2600,
+                "displayedUnitPrice": 650,
+                "displayedAmount": 2600
+              }
+            ],
+            "discountPercent": 0,
+            "rawAmount": 29436.091,
+            "displayedAmount": 29436
+          }
+        ],
+        "quantities": {
+          "area": 9,
+          "heads": {
+            "area": 9,
+            "largeDiameter": false,
+            "rotors": 0,
+            "mp": 40,
+            "staticNozzles": 0,
+            "status": "candidate-shape-formula"
+          },
+          "drip": {
+            "dripLines": 0,
+            "compensatedHose": 0,
+            "plantingTypes": 0,
+            "blankHose": 0,
+            "tee16": 0,
+            "tee25": 0,
+            "elbow16": 0,
+            "elbow25": 0,
+            "stakes": 0,
+            "taps": 0,
+            "endCaps": 0
+          },
+          "hydraulics": {
+            "lawnLines": 4,
+            "distributionPipe": 240,
+            "staticBodies": 40,
+            "smallSwingJoints": 40,
+            "largeSwingJoints": 0
+          },
+          "lines": 4,
+          "infrastructure": {
+            "cable2": 40,
+            "cable4": 100,
+            "valveBoxes": 4
+          },
+          "mainLength": 200,
+          "outlets": 4
+        },
+        "gaps": [],
+        "assumptions": [
+          "Расчётная модель реконструирована по архиву; новые сочетания требуют проверки",
+          "Накопительные емкости: применён оценочный диапазон подбора.",
+          "Насосное оборудование: применён оценочный диапазон подбора.",
+          "Магистраль и розетки рассчитаны интерполяцией между опорными количествами из смет с округлением вверх."
+        ]
+      }
+    },
+    {
+      "input": {
+        "lawnEnabled": true,
+        "lawnAreaSotka": 10,
+        "plants": [],
+        "shape": "Сложная много посадок",
+        "tankTier": "Standard",
+        "pumpTier": "Standard",
+        "control": "Беспроводной пульт"
+      },
+      "expected": {
+        "area": 10,
+        "total": 600090,
+        "materials": 365590,
+        "labor": 234500,
+        "mp": 40,
+        "staticNozzles": 9,
+        "lines": 5,
+        "branch": 271.5,
+        "main": 200,
+        "outlets": 4
+      },
+      "actual": {
+        "area": 10,
+        "total": 602690,
+        "materials": 368190,
+        "labor": 234500,
+        "mp": 40,
+        "staticNozzles": 9,
+        "lines": 5,
+        "branch": 271.5,
+        "main": 200,
+        "outlets": 4
+      },
+      "differences": [
+        {
+          "field": "total",
+          "expected": 600090,
+          "actual": 602690
+        },
+        {
+          "field": "materials",
+          "expected": 365590,
+          "actual": 368190
+        }
+      ],
+      "modelSnapshot": {
+        "status": "candidate-complete",
+        "total": 602690,
+        "materialsTotal": 368190,
+        "knownMaterialsSubtotal": 368190,
+        "labor": {
+          "total": 234500,
+          "tariffs": {
+            "assembly": 95000,
+            "commissioning": 30000,
+            "tankBinding": 6000,
+            "pumpBinding": 9000,
+            "controllerSetup": 10000,
+            "waterConnection": 5000,
+            "equipmentDelivery": 5000
+          },
+          "areaCosts": {
+            "earthRate": 7000,
+            "earthCost": 70000,
+            "travelDays": 3,
+            "travelRate": 1000,
+            "travelCost": 3000,
+            "mainDiscount": 0,
+            "secondaryDiscount": 0,
+            "issues": []
+          },
+          "consumables": 1500,
+          "issues": []
+        },
+        "sections": [
+          {
+            "name": "Накопительные емкости",
+            "products": [
+              {
+                "id": "product-043-емкость-r-2000-литров-polimer-group",
+                "name": "Емкость R 2000 литров Polimer group",
+                "quantity": 1,
+                "rawUnitPrice": 45000,
+                "rawAmount": 45000,
+                "displayedUnitPrice": 45000,
+                "displayedAmount": 45000
+              },
+              {
+                "id": "product-002-врезка-1",
+                "name": "Врезка 1\"",
+                "quantity": 1,
+                "rawUnitPrice": 400,
+                "rawAmount": 400,
+                "displayedUnitPrice": 400,
+                "displayedAmount": 400
+              },
+              {
+                "id": "product-003-комплект-фитингов",
+                "name": "Комплект фитингов",
+                "quantity": 1,
+                "rawUnitPrice": 2000,
+                "rawAmount": 2000,
+                "displayedUnitPrice": 2000,
+                "displayedAmount": 2000
+              },
+              {
+                "id": "product-004-поплавковый-клапан",
+                "name": "Поплавковый клапан",
+                "quantity": 1,
+                "rawUnitPrice": 1700,
+                "rawAmount": 1700,
+                "displayedUnitPrice": 1700,
+                "displayedAmount": 1700
+              },
+              {
+                "id": "product-005-фильтр-1",
+                "name": "Фильтр 1\"",
+                "quantity": 1,
+                "rawUnitPrice": 1650,
+                "rawAmount": 1650,
+                "displayedUnitPrice": 1650,
+                "displayedAmount": 1650
+              },
+              {
+                "id": "product-006-шаровой-кран-1-вв",
+                "name": "Шаровой кран 1\"ВВ",
+                "quantity": 2,
+                "rawUnitPrice": 1300,
+                "rawAmount": 2600,
+                "displayedUnitPrice": 1300,
+                "displayedAmount": 2600
+              }
+            ],
+            "discountPercent": 0,
+            "rawAmount": 53350,
+            "displayedAmount": 53350
+          },
+          {
+            "name": "Насосное оборудование",
+            "products": [
+              {
+                "id": "product-068-насос-aquario-amh-150-9p",
+                "name": "Насос Aquario AMH-150-9P",
+                "quantity": 1,
+                "rawUnitPrice": 27450,
+                "rawAmount": 27450,
+                "displayedUnitPrice": 27450,
+                "displayedAmount": 27450
+              },
+              {
+                "id": "product-067-aquario-presscontrol-type-iv-3-0",
+                "name": "Aquario PRESSCONTROL TYPE-IV/3.0",
+                "quantity": 1,
+                "rawUnitPrice": 6300,
+                "rawAmount": 6300,
+                "displayedUnitPrice": 6300,
+                "displayedAmount": 6300
+              },
+              {
+                "id": "product-009-защитный-метал-шкаф-для-насоса-и-комплекту",
+                "name": "Защитный метал. шкаф для насоса и комплектующие",
+                "quantity": 1,
+                "rawUnitPrice": 6000,
+                "rawAmount": 6000,
+                "displayedUnitPrice": 6000,
+                "displayedAmount": 6000
+              },
+              {
+                "id": "product-010-комплект-обвязки-насосной-станции-и-узел-п",
+                "name": "Комплект обвязки насосной станции и узел продувки",
+                "quantity": 1,
+                "rawUnitPrice": 5500,
+                "rawAmount": 5500,
+                "displayedUnitPrice": 5500,
+                "displayedAmount": 5500
+              }
+            ],
+            "discountPercent": 0,
+            "rawAmount": 45250,
+            "displayedAmount": 45250
+          },
+          {
+            "name": "Система управления",
+            "products": [
+              {
+                "id": "product-060-пульт-управления-hunter-беспроводной-на-ба",
+                "name": "Пульт управления Hunter (беспроводной на батарейках 9V) Node-400 (4 зон)",
+                "quantity": 1,
+                "rawUnitPrice": 27560.721960000003,
+                "rawAmount": 27560.721960000003,
+                "displayedUnitPrice": 27561,
+                "displayedAmount": 27561
+              },
+              {
+                "id": "product-061-пульт-управления-hunter-беспроводной-на-ба",
+                "name": "Пульт управления Hunter (беспроводной на батарейках 9V) Node-100 (1 зон)",
+                "quantity": 1,
+                "rawUnitPrice": 17051.735925,
+                "rawAmount": 17051.735925,
+                "displayedUnitPrice": 17052,
+                "displayedAmount": 17052
+              },
+              {
+                "id": "product-013-датчик-дождя-hunter-rain-clik-в-подарок",
+                "name": "Датчик дождя Hunter RAIN CLIK В ПОДАРОК!!!",
+                "quantity": 1,
+                "rawUnitPrice": 0,
+                "rawAmount": 0,
+                "displayedUnitPrice": 0,
+                "displayedAmount": 0
+              },
+              {
+                "id": "product-011-электромагнитный-клапан-hunter-pgv-101-gb",
+                "name": "Электромагнитный клапан Hunter PGV-101-GB",
+                "quantity": 5,
+                "rawUnitPrice": 3444.3006299999997,
+                "rawAmount": 17221.503149999997,
+                "displayedUnitPrice": 3444,
+                "displayedAmount": 17222
+              }
+            ],
+            "discountPercent": 0,
+            "rawAmount": 61833.961035,
+            "displayedAmount": 61834
+          },
+          {
+            "name": "Спринклерная система",
+            "products": [
+              {
+                "id": "product-015-спринклер-статический-hunter-pros-04",
+                "name": "Спринклер статический Hunter PROS-04",
+                "quantity": 49,
+                "rawUnitPrice": 385.33212,
+                "rawAmount": 18881.273879999997,
+                "displayedUnitPrice": 385,
+                "displayedAmount": 18881
+              },
+              {
+                "id": "product-016-сопло-ротатор-hunter-мр-в-ассортименте",
+                "name": "Сопло ротатор Hunter МР в ассортименте",
+                "quantity": 40,
+                "rawUnitPrice": 1433.94084,
+                "rawAmount": 57357.6336,
+                "displayedUnitPrice": 1434,
+                "displayedAmount": 57358
+              },
+              {
+                "id": "product-044-сопло-статическое-hunter-в-ассортименте",
+                "name": "Сопло статическое Hunter в ассортименте",
+                "quantity": 9,
+                "rawUnitPrice": 215.564895,
+                "rawAmount": 1940.084055,
+                "displayedUnitPrice": 216,
+                "displayedAmount": 1940
+              },
+              {
+                "id": "product-017-гибкая-подводка-дождевателя-в-сборе-3-4-1-",
+                "name": "Гибкая подводка дождевателя в сборе (3/4*1/2, 30 см), HUNTER",
+                "quantity": 49,
+                "rawUnitPrice": 505.35360000000003,
+                "rawAmount": 24762.3264,
+                "displayedUnitPrice": 505,
+                "displayedAmount": 24762
+              }
+            ],
+            "discountPercent": 0,
+            "rawAmount": 102941.317935,
+            "displayedAmount": 102941
+          },
+          {
+            "name": "Фитинги и короба",
+            "products": [
+              {
+                "id": "product-019-клапанный-бокс-юниор",
+                "name": "Клапанный бокс Юниор",
+                "quantity": 5,
+                "rawUnitPrice": 1300,
+                "rawAmount": 6500,
+                "displayedUnitPrice": 1300,
+                "displayedAmount": 6500
+              },
+              {
+                "id": "product-020-муфта-pn-16-25х1-н",
+                "name": "Муфта PN-16 25х1\"Н",
+                "quantity": 5,
+                "rawUnitPrice": 172.84262,
+                "rawAmount": 864.2131,
+                "displayedUnitPrice": 173,
+                "displayedAmount": 864
+              },
+              {
+                "id": "product-021-муфта-pn-16-32х1-н",
+                "name": "Муфта PN-16 32х1\"Н",
+                "quantity": 5,
+                "rawUnitPrice": 222.87601000000004,
+                "rawAmount": 1114.3800500000002,
+                "displayedUnitPrice": 223,
+                "displayedAmount": 1114
+              },
+              {
+                "id": "product-022-тройник-pn-16-25х25х25",
+                "name": "Тройник PN-16 25х25х25",
+                "quantity": 5,
+                "rawUnitPrice": 347.504636,
+                "rawAmount": 1737.5231800000001,
+                "displayedUnitPrice": 348,
+                "displayedAmount": 1738
+              },
+              {
+                "id": "product-023-тройник-pn-16-32х32х32",
+                "name": "Тройник PN-16 32х32х32",
+                "quantity": 5,
+                "rawUnitPrice": 447.571416,
+                "rawAmount": 2237.8570799999998,
+                "displayedUnitPrice": 448,
+                "displayedAmount": 2238
+              },
+              {
+                "id": "product-024-угол-pn-16-25х25",
+                "name": "Угол PN-16 25х25",
+                "quantity": 5,
+                "rawUnitPrice": 309.29732,
+                "rawAmount": 1546.4866000000002,
+                "displayedUnitPrice": 309,
+                "displayedAmount": 1546
+              },
+              {
+                "id": "product-025-угол-pn-16-32х32",
+                "name": "Угол PN-16 32х32",
+                "quantity": 5,
+                "rawUnitPrice": 386.62165000000005,
+                "rawAmount": 1933.1082500000002,
+                "displayedUnitPrice": 387,
+                "displayedAmount": 1933
+              },
+              {
+                "id": "product-026-угол-pn-16-25х3-4-в",
+                "name": "Угол PN-16 25х3/4\"В",
+                "quantity": 10,
+                "rawUnitPrice": 272.9094,
+                "rawAmount": 2729.094,
+                "displayedUnitPrice": 273,
+                "displayedAmount": 2729
+              },
+              {
+                "id": "product-027-тройник-pn-16-25х3-4-вх25",
+                "name": "Тройник PN-16 25х3/4\"Вх25",
+                "quantity": 39,
+                "rawUnitPrice": 282.916078,
+                "rawAmount": 11033.727042,
+                "displayedUnitPrice": 283,
+                "displayedAmount": 11034
+              }
+            ],
+            "discountPercent": 0,
+            "rawAmount": 29696.389302000003,
+            "displayedAmount": 29696
+          },
+          {
+            "name": "Трубы и электрокабель",
+            "products": [
+              {
+                "id": "product-028-труба-пнд-32мм-магистральная",
+                "name": "Труба ПНД 32мм (магистральная)",
+                "quantity": 200,
+                "rawUnitPrice": 75,
+                "rawAmount": 15000,
+                "displayedUnitPrice": 75,
+                "displayedAmount": 15000
+              },
+              {
+                "id": "product-029-труба-пнд-25мм",
+                "name": "Труба ПНД 25мм",
+                "quantity": 271.5,
+                "rawUnitPrice": 55,
+                "rawAmount": 14932.5,
+                "displayedUnitPrice": 55,
+                "displayedAmount": 14933
+              },
+              {
+                "id": "product-030-контрольный-кабель-кввг-1-5мм-2",
+                "name": "Контрольный кабель КВВГ 1,5мм²*2",
+                "quantity": 50,
+                "rawUnitPrice": 65,
+                "rawAmount": 3250,
+                "displayedUnitPrice": 65,
+                "displayedAmount": 3250
+              },
+              {
+                "id": "product-031-контрольный-кабель-кввг-1-5мм-4",
+                "name": "Контрольный кабель КВВГ 1,5мм²*4",
+                "quantity": 125,
+                "rawUnitPrice": 100,
+                "rawAmount": 12500,
+                "displayedUnitPrice": 100,
+                "displayedAmount": 12500
+              }
+            ],
+            "discountPercent": 0,
+            "rawAmount": 45682.5,
+            "displayedAmount": 45683
+          },
+          {
+            "name": "Водяные розетки",
+            "products": [
+              {
+                "id": "product-032-водозаборная-розетка",
+                "name": "Водозаборная розетка",
+                "quantity": 4,
+                "rawUnitPrice": 6709.02275,
+                "rawAmount": 26836.091,
+                "displayedUnitPrice": 6709,
+                "displayedAmount": 26836
+              },
+              {
+                "id": "product-033-комплект-подключения-гидранта",
+                "name": "Комплект подключения гидранта",
+                "quantity": 4,
+                "rawUnitPrice": 650,
+                "rawAmount": 2600,
+                "displayedUnitPrice": 650,
+                "displayedAmount": 2600
+              }
+            ],
+            "discountPercent": 0,
+            "rawAmount": 29436.091,
+            "displayedAmount": 29436
+          }
+        ],
+        "quantities": {
+          "area": 10,
+          "heads": {
+            "area": 10,
+            "largeDiameter": false,
+            "rotors": 0,
+            "mp": 40,
+            "staticNozzles": 9,
+            "status": "candidate-shape-formula"
+          },
+          "drip": {
+            "dripLines": 0,
+            "compensatedHose": 0,
+            "plantingTypes": 0,
+            "blankHose": 0,
+            "tee16": 0,
+            "tee25": 0,
+            "elbow16": 0,
+            "elbow25": 0,
+            "stakes": 0,
+            "taps": 0,
+            "endCaps": 0
+          },
+          "hydraulics": {
+            "lawnLines": 5,
+            "distributionPipe": 271.5,
+            "staticBodies": 49,
+            "smallSwingJoints": 49,
+            "largeSwingJoints": 0
+          },
+          "lines": 5,
+          "infrastructure": {
+            "cable2": 50,
+            "cable4": 125,
+            "valveBoxes": 5
+          },
+          "mainLength": 200,
+          "outlets": 4
+        },
+        "gaps": [],
+        "assumptions": [
+          "Расчётная модель реконструирована по архиву; новые сочетания требуют проверки",
+          "Накопительные емкости: применён оценочный диапазон подбора.",
+          "Насосное оборудование: применён оценочный диапазон подбора.",
+          "Магистраль и розетки рассчитаны интерполяцией между опорными количествами из смет с округлением вверх."
+        ]
+      }
+    }
+  ]
+}

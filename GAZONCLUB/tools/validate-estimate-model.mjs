@@ -25,10 +25,11 @@ for(const e of es){
 // An unarchived combination runs through the same arithmetic path.
 const unseen=calculateEstimate({lawnEnabled:true,lawnAreaSotka:3,plants:['Кустарники','Клумбы'],shape:'Простая прямоугольная',tankTier:'Economy',pumpTier:'отсутствует',control:'Wi-fi пульт Smart System'});
 assert.equal(unseen.status,'candidate-complete');assert.equal(unseen.quantities.drip.compensatedHose,150);assert.equal(unseen.quantities.lines,4);assert.equal(typeof unseen.total,'number');
-const unknown=calculateEstimate({lawnEnabled:true,lawnAreaSotka:7,plants:[],shape:'Простая прямоугольная',tankTier:'Premium',pumpTier:'Premium',control:'Классический пульт'});
+const strict=structuredClone((await import('../config/calculator-defaults.json',{with:{type:'json'}})).default);strict.extrapolation.enabled=false;
+const unknown=calculateEstimate({lawnEnabled:true,lawnAreaSotka:7,plants:[],shape:'Простая прямоугольная',tankTier:'Premium',pumpTier:'Premium',control:'Классический пульт'},strict);
 assert.equal(unknown.total,null);assert(unknown.gaps.length>=3);
 const summary={documents:results.length,complete:results.filter(r=>r.status==='candidate-complete').length,fullTotalMatched:results.filter(r=>r.fullTotalMatches===true).length,incomplete:results.filter(r=>r.status!=='candidate-complete').length,knownQuantitiesMatched:results.filter(r=>r.knownQuantitiesMatch).length,mismatches:results.filter(r=>r.differences.length).length};
-const report={scope:'Inputs-only validation. Incomplete estimates deliberately have null totals. Known quantity checks exclude only explicitly unresolved main pipe and water outlets; no expected totals are passed to the core.',validation:'Same-archive reconstruction, not independent proof of generalization. Unarchived example is a smoke test only.',summary,unarchivedSmokeTest:{config:'3 sotka, shrubs+flowers, Economy tank, no pump, Wi-Fi',total:unseen.total,externalVerification:false},results};
+const report={scope:'Inputs-only validation. Default estimation policy fills unobserved ranges. All quantities and full totals are compared; strict-mode blocking is tested separately. No expected totals are passed to the core.',validation:'Same-archive reconstruction, not independent proof of generalization. Unarchived example is a smoke test only.',summary,unarchivedSmokeTest:{config:'3 sotka, shrubs+flowers, Economy tank, no pump, Wi-Fi',total:unseen.total,externalVerification:false},results};
 fs.writeFileSync(path.join(root,'end-to-end-validation.json'),JSON.stringify(report,null,2)+'\n');
 console.log(JSON.stringify({summary,differences:results.filter(r=>r.differences.length),unarchivedSmokeTest:report.unarchivedSmokeTest},null,2));
 if(summary.mismatches)process.exitCode=1;

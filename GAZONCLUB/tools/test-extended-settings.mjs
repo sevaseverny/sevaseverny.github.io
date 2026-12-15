@@ -27,7 +27,7 @@ assert.equal(rows(calculateEstimate(input,s)).find(p=>p.id===s.productRoles.mp).
 s=clone();s.money.mode='down';assert(calculateEstimate(input,s).total<=base.total);
 s=clone();s.discounts.sectionGroups['Насосное оборудование']='mainEquipment';s.thresholds.discounts.firstFromArea=2;
 assert.equal(calculateEstimate(input,s).sections.find(x=>x.name==='Насосное оборудование').discountPercent,10);
-s=clone();s.quantities.noLawnAllowed=[];assert.equal(calculateEstimate({...input,lawnEnabled:false,lawnAreaSotka:null,plants:['Кустарники']},s).total,null);
+s=clone();s.extrapolation.enabled=false;s.quantities.noLawnAllowed=[];assert.equal(calculateEstimate({...input,lawnEnabled:false,lawnAreaSotka:null,plants:['Кустарники']},s).total,null);
 s=clone();s.productRoles.rotor=s.productRoles.mp;const r=calculateEstimate(input,s);assert(!rows(r).some(p=>p.id===defaults.productRoles.rotor));
 s=clone();s.equipmentRules.controllers.wifi=[];assert.equal(calculateEstimate(input,s).total,null);
 s=clone();s.thresholds.travel.bands=[];assert.equal(calculateEstimate(input,s).labor.total,null);
